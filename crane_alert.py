@@ -87,3 +87,7 @@ def main() -> None:
     print(f"Total alerts sent: {sent_count}")
     if sent_count:
         save_seen(seen)
+
+
+if __name__ == "__main__":
+    main()
