@@ -8,7 +8,7 @@ EBIRD_API_KEY = os.environ["EBIRD_API_KEY"]
 NTFY_TOPIC = os.environ["NTFY_TOPIC"]
 
 SPECIES_CODE = "sancra"  # Sandhill Crane
-DAYS_BACK = 1  # Check sightings from the past 24 hours
+DAYS_BACK = 7  # Look back a week; seen_cranes.json prevents repeat alerts
 STATE_FILE = Path(__file__).with_name("seen_cranes.json")
 
 # Watchpoints along the I-75 flyway (50 km is the eBird API max radius)
@@ -75,12 +75,15 @@ def main() -> None:
 
     for wp in WATCHPOINTS:
         observations = fetch_recent_cranes(wp["lat"], wp["lng"], wp["dist"])
+        print(f"{wp['name']}: {len(observations)} observation(s) in the last {DAYS_BACK} day(s)")
         for obs in observations:
             sub_id = obs.get("subId")
             if sub_id and sub_id not in seen:
                 send_alert(obs, wp["name"])
+                print(f"  Alert sent: {obs.get('howMany', '?')} at {obs.get('locName', '?')} ({sub_id})")
                 seen.add(sub_id)
                 sent_count += 1
 
+    print(f"Total alerts sent: {sent_count}")
     if sent_count:
         save_seen(seen)
