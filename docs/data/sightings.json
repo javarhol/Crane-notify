@@ -1816,5 +1816,95 @@
   "loc": "Lake Horton",
   "lat": 33.3251,
   "lng": -84.4161
+ },
+ {
+  "subId": "S416087358",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 07:02",
+  "count": 7,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S416075740",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 07:10",
+  "count": 1,
+  "loc": "cottage walk",
+  "lat": 29.5862,
+  "lng": -82.444
+ },
+ {
+  "subId": "S416089990",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 08:32",
+  "count": 4,
+  "loc": "Watermelon Pond (boat launch area)",
+  "lat": 29.5561,
+  "lng": -82.6064
+ },
+ {
+  "subId": "S416111062",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 10:18",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S416102831",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 10:20",
+  "count": 5,
+  "loc": "Swisher Lakes Trail",
+  "lat": 29.7228,
+  "lng": -81.955
+ },
+ {
+  "subId": "S416123797",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 10:31",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S416104524",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 10:35",
+  "count": 3,
+  "loc": "569 Priddy Ln, Birchwood US-TN 35.38982, -84.99096",
+  "lat": 35.3898,
+  "lng": -84.991
+ },
+ {
+  "subId": "S416110400",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 10:46",
+  "count": 1000,
+  "loc": "37308, Birchwood US-TN 35.40003, -84.98979",
+  "lat": 35.4,
+  "lng": -84.9898
+ },
+ {
+  "subId": "S416119464",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 11:38",
+  "count": 300,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416126603",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 12:12",
+  "count": 20,
+  "loc": "6601\u20136603 Blythe Ferry Ln, Birchwood US-TN 35.40926, -85.00862",
+  "lat": 35.4093,
+  "lng": -85.0086
  }
 ]
