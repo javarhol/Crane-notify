@@ -1,0 +1,1811 @@
+[
+ {
+  "subId": "S409308825",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-09 07:14",
+  "count": 4,
+  "loc": "Gainsville Country Club",
+  "lat": 29.5841,
+  "lng": -82.37
+ },
+ {
+  "subId": "S409272745",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-09 08:27",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve State Park, Gainesville US-FL 29.61527, -82.33584",
+  "lat": 29.6153,
+  "lng": -82.3358
+ },
+ {
+  "subId": "S409299196",
+  "zone": "Chattanooga",
+  "date": "2026-11-09 10:50",
+  "count": 2,
+  "loc": "NE 25th St, Cleveland US-TN 35.15827, -84.84473",
+  "lat": 35.1583,
+  "lng": -84.8447
+ },
+ {
+  "subId": "S409413074",
+  "zone": "Kennesaw State",
+  "date": "2026-11-09 13:45",
+  "count": 30,
+  "loc": "US-GA-Marietta-2397 Westport Cir SW - 33.9127x-84.6228",
+  "lat": 33.9127,
+  "lng": -84.6228
+ },
+ {
+  "subId": "S409480742",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-10 06:39",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--campground",
+  "lat": 29.5268,
+  "lng": -82.2945
+ },
+ {
+  "subId": "S409498499",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-10 06:57",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62022, -82.32833",
+  "lat": 29.6202,
+  "lng": -82.3283
+ },
+ {
+  "subId": "S410239681",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-10 06:57",
+  "count": 3,
+  "loc": "Gainesville County Club",
+  "lat": 29.5845,
+  "lng": -82.3705
+ },
+ {
+  "subId": "S410045925",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-10 09:47",
+  "count": 2,
+  "loc": "Gainesville Country Club",
+  "lat": 29.5846,
+  "lng": -82.371
+ },
+ {
+  "subId": "S409709869",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-11 07:38",
+  "count": 2,
+  "loc": "Gainesville Country Club",
+  "lat": 29.5848,
+  "lng": -82.3711
+ },
+ {
+  "subId": "S409768500",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-11 10:17",
+  "count": 2,
+  "loc": "6900 Lakeshore Dr, Gainesville US-FL 29.63548, -82.24528",
+  "lat": 29.6355,
+  "lng": -82.2453
+ },
+ {
+  "subId": "S409741217",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-11 10:19",
+  "count": 4,
+  "loc": "Carter Pond",
+  "lat": 29.217,
+  "lng": -82.2937
+ },
+ {
+  "subId": "S409801528",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-11 14:05",
+  "count": 2,
+  "loc": "SE 11th Ave, Bradford County, FL",
+  "lat": 29.8245,
+  "lng": -82.0674
+ },
+ {
+  "subId": "S410745173",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-12 06:40",
+  "count": 4,
+  "loc": "Vulcan Grandin Sand Mine (Restricted Access)",
+  "lat": 29.7204,
+  "lng": -81.9446
+ },
+ {
+  "subId": "S409968665",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-12 07:00",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62018, -82.32838",
+  "lat": 29.6202,
+  "lng": -82.3284
+ },
+ {
+  "subId": "S409977764",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-12 08:18",
+  "count": 2,
+  "loc": "Lake Hampton Public Boat Ramp",
+  "lat": 29.8642,
+  "lng": -82.1621
+ },
+ {
+  "subId": "S414179404",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-12 08:23",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Lake Trail",
+  "lat": 29.5376,
+  "lng": -82.2938
+ },
+ {
+  "subId": "S410074533",
+  "zone": "Chattanooga",
+  "date": "2026-11-12 12:44",
+  "count": 6,
+  "loc": "1170 S McDonald Rd SW, McDonald US-TN 35.08666, -84.99776",
+  "lat": 35.0867,
+  "lng": -84.9978
+ },
+ {
+  "subId": "S410171136",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-13 06:59",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62018, -82.32838",
+  "lat": 29.6202,
+  "lng": -82.3284
+ },
+ {
+  "subId": "S410156921",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-13 08:05",
+  "count": 2,
+  "loc": "28722 NW 122nd St, Alachua US-FL 29.90238, -82.47888",
+  "lat": 29.9024,
+  "lng": -82.4789
+ },
+ {
+  "subId": "S410208673",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-13 08:30",
+  "count": 4,
+  "loc": "La Chua Trail",
+  "lat": 29.6097,
+  "lng": -82.3092
+ },
+ {
+  "subId": "S410211299",
+  "zone": "Kennesaw State",
+  "date": "2026-11-13 11:03",
+  "count": 8,
+  "loc": "3275 Somerset Trace SE, Marietta US-GA 33.94244, -84.45808",
+  "lat": 33.9424,
+  "lng": -84.4581
+ },
+ {
+  "subId": "S410868596",
+  "zone": "Chattanooga",
+  "date": "2026-11-13 20:17",
+  "count": 8,
+  "loc": "Neighborhood (Northshore)",
+  "lat": 35.0658,
+  "lng": -85.3025
+ },
+ {
+  "subId": "S410450112",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-14 08:01",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve State Park Trail, Micanopy US-FL (29.5719,-82.2797)",
+  "lat": 29.5719,
+  "lng": -82.2797
+ },
+ {
+  "subId": "S410471514",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-14 08:55",
+  "count": 3,
+  "loc": "Chapmans Pond and Nature Trails",
+  "lat": 29.6185,
+  "lng": -82.4188
+ },
+ {
+  "subId": "S410541934",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-14 13:57",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61973, -82.32821",
+  "lat": 29.6197,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S410582077",
+  "zone": "Kennesaw State",
+  "date": "2026-11-14 16:30",
+  "count": 6,
+  "loc": "Cauble Park",
+  "lat": 34.0596,
+  "lng": -84.6803
+ },
+ {
+  "subId": "S410765565",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-15 08:27",
+  "count": 1,
+  "loc": "San Felasco Hammock Preserve SP--US 441 trailhead",
+  "lat": 29.7717,
+  "lng": -82.4716
+ },
+ {
+  "subId": "S411062352",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-15 10:59",
+  "count": 1,
+  "loc": "Crones Cradle Conserve",
+  "lat": 29.467,
+  "lng": -82.0519
+ },
+ {
+  "subId": "S410747173",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-15 11:00",
+  "count": 2,
+  "loc": "21368\u201321530 US-301 S, Hawthorne US-F",
+  "lat": 29.4594,
+  "lng": -82.1095
+ },
+ {
+  "subId": "S410808622",
+  "zone": "Atlanta",
+  "date": "2026-11-15 14:22",
+  "count": null,
+  "loc": "1270 Cahaba Dr SW, Atlanta US-GA 33.72018, -84.44800",
+  "lat": 33.7202,
+  "lng": -84.448
+ },
+ {
+  "subId": "S410835781",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-15 14:27",
+  "count": 2,
+  "loc": "Payne\u2019s prairie swamp overlook",
+  "lat": 29.5741,
+  "lng": -82.3348
+ },
+ {
+  "subId": "S410846339",
+  "zone": "Chattanooga",
+  "date": "2026-11-15 14:41",
+  "count": 39,
+  "loc": "The Last Resort at Little Flat",
+  "lat": 35.3805,
+  "lng": -85.2576
+ },
+ {
+  "subId": "S410992790",
+  "zone": "Chattanooga",
+  "date": "2026-11-15 16:30",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4114,
+  "lng": -84.9934
+ },
+ {
+  "subId": "S411171696",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-16 08:00",
+  "count": 3,
+  "loc": "Swisher Lakes Trail",
+  "lat": 29.7228,
+  "lng": -81.955
+ },
+ {
+  "subId": "S410952566",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-16 08:27",
+  "count": 2,
+  "loc": "SR-20 W, Hawthorne US-FL 29.62503, -81.96028",
+  "lat": 29.625,
+  "lng": -81.9603
+ },
+ {
+  "subId": "S411063441",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-16 15:22",
+  "count": 2,
+  "loc": "Mike Roess Gold Head State Park, Keystone Heights US-FL 29.82103, -81.94495",
+  "lat": 29.821,
+  "lng": -81.945
+ },
+ {
+  "subId": "S411180337",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-17 09:34",
+  "count": 8,
+  "loc": "5759 Avenue F, McIntosh US-FL 29.45031, -82.21864",
+  "lat": 29.4503,
+  "lng": -82.2186
+ },
+ {
+  "subId": "S411468011",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-18 08:27",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Alachua Co.",
+  "lat": 29.4596,
+  "lng": -82.0737
+ },
+ {
+  "subId": "S411387208",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-18 08:36",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Marion Co.",
+  "lat": 29.4376,
+  "lng": -82.0606
+ },
+ {
+  "subId": "S411405683",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-18 11:50",
+  "count": 3,
+  "loc": "Century Town Center",
+  "lat": 29.6312,
+  "lng": -82.3823
+ },
+ {
+  "subId": "S411566237",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-19 09:05",
+  "count": 3,
+  "loc": "Home & around",
+  "lat": 29.5317,
+  "lng": -82.4276
+ },
+ {
+  "subId": "S411838318",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-20 13:05",
+  "count": 4,
+  "loc": "Winn Dixie, SR-100, Keystone Heights, FL",
+  "lat": 29.7935,
+  "lng": -82.0464
+ },
+ {
+  "subId": "S412600174",
+  "zone": "Chattanooga",
+  "date": "2026-11-21 11:15",
+  "count": 37,
+  "loc": "Hiwassee Wildlife Refuge--Hiwassee Island",
+  "lat": 35.4149,
+  "lng": -85.0006
+ },
+ {
+  "subId": "S412149601",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-21 12:41",
+  "count": 1,
+  "loc": "32608, Gainesville US-FL (29.6050,-82.3514)",
+  "lat": 29.605,
+  "lng": -82.3514
+ },
+ {
+  "subId": "S412134362",
+  "zone": "Chattanooga",
+  "date": "2026-11-21 13:38",
+  "count": 16,
+  "loc": "Blythe Ferry Ln. Bridge",
+  "lat": 35.3439,
+  "lng": -84.9365
+ },
+ {
+  "subId": "S412341043",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 06:59",
+  "count": 3,
+  "loc": "Moccasin Pond (private)",
+  "lat": 29.6456,
+  "lng": -82.2495
+ },
+ {
+  "subId": "S412354164",
+  "zone": "Kennesaw State",
+  "date": "2026-11-22 08:05",
+  "count": 6,
+  "loc": "Etowah River Park",
+  "lat": 34.2462,
+  "lng": -84.4766
+ },
+ {
+  "subId": "S412382985",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 08:05",
+  "count": 1,
+  "loc": "Price's Scrub Greenway",
+  "lat": 29.4652,
+  "lng": -82.2807
+ },
+ {
+  "subId": "S412380159",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 09:55",
+  "count": 1,
+  "loc": "3440 SW 40th Blvd, Gainesville US-FL 29.62156, -82.38816",
+  "lat": 29.6216,
+  "lng": -82.3882
+ },
+ {
+  "subId": "S412434673",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 11:34",
+  "count": 5,
+  "loc": "Kanapaha Botanical Garden",
+  "lat": 29.6128,
+  "lng": -82.4088
+ },
+ {
+  "subId": "S412459569",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 13:43",
+  "count": 1,
+  "loc": "Devil's Millhopper Geological SP",
+  "lat": 29.7064,
+  "lng": -82.3948
+ },
+ {
+  "subId": "S412488074",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-22 15:45",
+  "count": null,
+  "loc": "Barr Hammock Preserve--Levy Loop",
+  "lat": 29.5163,
+  "lng": -82.3067
+ },
+ {
+  "subId": "S414247915",
+  "zone": "Chattanooga",
+  "date": "2026-11-23 02:00",
+  "count": 10,
+  "loc": "TN--Hendon Rd. (central, Hendon)",
+  "lat": 35.4227,
+  "lng": -85.2416
+ },
+ {
+  "subId": "S412861530",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-23 15:58",
+  "count": 12,
+  "loc": "World Equestrian Center, Ocala US-FL (29.2105,-82.2600)",
+  "lat": 29.2105,
+  "lng": -82.26
+ },
+ {
+  "subId": "S413323878",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-24 09:05",
+  "count": 2,
+  "loc": "Clay Electric Pond",
+  "lat": 29.6894,
+  "lng": -82.4626
+ },
+ {
+  "subId": "S412903746",
+  "zone": "Chattanooga",
+  "date": "2026-11-24 09:45",
+  "count": 1,
+  "loc": "US-TN-Collegedale-5275 Tallant Rd - 35.0542x-85.0432",
+  "lat": 35.0542,
+  "lng": -85.0432
+ },
+ {
+  "subId": "S412949578",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-24 11:20",
+  "count": 2,
+  "loc": "Paynes Prairie-441 Causeway, G'ville, FL",
+  "lat": 29.5949,
+  "lng": -82.3221
+ },
+ {
+  "subId": "S412891321",
+  "zone": "Kennesaw State",
+  "date": "2026-11-24 12:06",
+  "count": null,
+  "loc": "Acworth yard",
+  "lat": 34.062,
+  "lng": -84.6763
+ },
+ {
+  "subId": "S413106628",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 08:12",
+  "count": null,
+  "loc": "Sequatchie River Blueway and Old York Hwy.",
+  "lat": 35.3598,
+  "lng": -85.3724
+ },
+ {
+  "subId": "S413147148",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 10:12",
+  "count": 1,
+  "loc": "426 Sam Lewis Road, Ringgold, Georgia, US (34.96, -85.039)",
+  "lat": 34.9602,
+  "lng": -85.0393
+ },
+ {
+  "subId": "S413108787",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-25 10:29",
+  "count": 2,
+  "loc": "San Felasco Hammock Preserve SP",
+  "lat": 29.7392,
+  "lng": -82.4463
+ },
+ {
+  "subId": "S413110727",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 11:16",
+  "count": 26,
+  "loc": "TN-111 Scenic Overlook",
+  "lat": 35.3668,
+  "lng": -85.3318
+ },
+ {
+  "subId": "S413102266",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 11:52",
+  "count": 16,
+  "loc": "677 Shahan Ln, Birchwood US-TN 35.37965, -85.01331",
+  "lat": 35.3797,
+  "lng": -85.0133
+ },
+ {
+  "subId": "S413103119",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 13:27",
+  "count": 5,
+  "loc": "Western SLOPE Of White Oak Mountain Near House",
+  "lat": 35.0548,
+  "lng": -85.0642
+ },
+ {
+  "subId": "S413102249",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 13:45",
+  "count": 70,
+  "loc": "Georgetown, TN",
+  "lat": 35.2611,
+  "lng": -85.0136
+ },
+ {
+  "subId": "S413123737",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 13:45",
+  "count": 216,
+  "loc": "Bullington Road SW",
+  "lat": 35.1058,
+  "lng": -84.9429
+ },
+ {
+  "subId": "S413133072",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 15:25",
+  "count": 2,
+  "loc": "Fiery Gizzard SP--Foster Falls",
+  "lat": 35.1812,
+  "lng": -85.6753
+ },
+ {
+  "subId": "S413137816",
+  "zone": "Chattanooga",
+  "date": "2026-11-25 16:46",
+  "count": 100,
+  "loc": "Chickamauga Lake--Savannah Bay",
+  "lat": 35.1542,
+  "lng": -85.059
+ },
+ {
+  "subId": "S413278526",
+  "zone": "Chattanooga",
+  "date": "2026-11-26 08:22",
+  "count": 4,
+  "loc": "7310 Nightfall Cir, Ooltewah US-TN 35.15565, -85.03667",
+  "lat": 35.1556,
+  "lng": -85.0367
+ },
+ {
+  "subId": "S413464029",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-26 10:22",
+  "count": 2,
+  "loc": "Heagy Burry Park",
+  "lat": 29.427,
+  "lng": -82.2082
+ },
+ {
+  "subId": "S413294988",
+  "zone": "Chattanooga",
+  "date": "2026-11-26 10:58",
+  "count": 7,
+  "loc": "Chester Frost Park, Chattanooga US-TN 35.18272, -85.14100",
+  "lat": 35.1827,
+  "lng": -85.141
+ },
+ {
+  "subId": "S413291066",
+  "zone": "Kennesaw State",
+  "date": "2026-11-26 12:17",
+  "count": null,
+  "loc": "Home (Station at Prominence)",
+  "lat": 34.1837,
+  "lng": -84.5245
+ },
+ {
+  "subId": "S413330062",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-26 13:29",
+  "count": 2,
+  "loc": "Lake Butler Park",
+  "lat": 30.026,
+  "lng": -82.3395
+ },
+ {
+  "subId": "S413559481",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-27 16:14",
+  "count": null,
+  "loc": "32696, Williston US-FL 29.37993, -82.43090",
+  "lat": 29.3799,
+  "lng": -82.4309
+ },
+ {
+  "subId": "S413664140",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 06:55",
+  "count": null,
+  "loc": "32696, Williston US-FL 29.38010, -82.43382",
+  "lat": 29.3801,
+  "lng": -82.4338
+ },
+ {
+  "subId": "S413764133",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 06:58",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Camps Canal",
+  "lat": 29.5768,
+  "lng": -82.2558
+ },
+ {
+  "subId": "S414006735",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 07:11",
+  "count": 6,
+  "loc": "Watermelon Pond WEA",
+  "lat": 29.5804,
+  "lng": -82.6071
+ },
+ {
+  "subId": "S413671052",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 08:05",
+  "count": 2,
+  "loc": "Newnans Lake SF\u2014Pithlachocco Trail Pier",
+  "lat": 29.6637,
+  "lng": -82.2384
+ },
+ {
+  "subId": "S413739255",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 08:34",
+  "count": 3,
+  "loc": "Newnans Lake SF--West Trail",
+  "lat": 29.6638,
+  "lng": -82.2523
+ },
+ {
+  "subId": "S413743029",
+  "zone": "Chattanooga",
+  "date": "2026-11-28 12:19",
+  "count": null,
+  "loc": "Oak Haven Fields",
+  "lat": 35.0179,
+  "lng": -85.0897
+ },
+ {
+  "subId": "S413809350",
+  "zone": "Kennesaw State",
+  "date": "2026-11-28 14:17",
+  "count": 30,
+  "loc": "4517 Winn St, Acworth US-GA 34.06444, -84.67498",
+  "lat": 34.0644,
+  "lng": -84.675
+ },
+ {
+  "subId": "S413776962",
+  "zone": "Chattanooga",
+  "date": "2026-11-28 14:21",
+  "count": 3,
+  "loc": "Crescentview Farms (restricted access)",
+  "lat": 35.325,
+  "lng": -84.9698
+ },
+ {
+  "subId": "S413787063",
+  "zone": "Kennesaw State",
+  "date": "2026-11-28 14:57",
+  "count": 38,
+  "loc": "Roswell Junction",
+  "lat": 34.0082,
+  "lng": -84.3597
+ },
+ {
+  "subId": "S413807871",
+  "zone": "Atlanta",
+  "date": "2026-11-28 16:13",
+  "count": 25,
+  "loc": "Chamdun Place",
+  "lat": 33.9046,
+  "lng": -84.3121
+ },
+ {
+  "subId": "S413812870",
+  "zone": "Atlanta",
+  "date": "2026-11-28 16:31",
+  "count": 15,
+  "loc": "My Home on Windsor Dr.",
+  "lat": 33.3991,
+  "lng": -84.4301
+ },
+ {
+  "subId": "S413817635",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-28 16:39",
+  "count": 1,
+  "loc": "Orange Lake--Sportsmans Cove",
+  "lat": 29.4493,
+  "lng": -82.2096
+ },
+ {
+  "subId": "S413981063",
+  "zone": "Kennesaw State",
+  "date": "2026-11-29 07:56",
+  "count": 2,
+  "loc": "Embassy Suites, Chastain Road, Kennesaw, Georgia, US (34.038, -84.569)",
+  "lat": 34.0378,
+  "lng": -84.569
+ },
+ {
+  "subId": "S414041795",
+  "zone": "Kennesaw State",
+  "date": "2026-11-29 08:14",
+  "count": 3,
+  "loc": "Cottages of Roswell",
+  "lat": 34.0455,
+  "lng": -84.3644
+ },
+ {
+  "subId": "S414366544",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-29 08:43",
+  "count": 3,
+  "loc": "Depot Park",
+  "lat": 29.6426,
+  "lng": -82.3231
+ },
+ {
+  "subId": "S413981228",
+  "zone": "Chattanooga",
+  "date": "2026-11-29 09:27",
+  "count": 7,
+  "loc": "Chickamauga Lake--Blythe Ferry Boat Ramp",
+  "lat": 35.4095,
+  "lng": -85.0088
+ },
+ {
+  "subId": "S414024844",
+  "zone": "Chattanooga",
+  "date": "2026-11-29 10:35",
+  "count": 4,
+  "loc": "ENK residence Lexie Ln, Ooltewah US-TN",
+  "lat": 35.1543,
+  "lng": -85.0482
+ },
+ {
+  "subId": "S414011562",
+  "zone": "Atlanta",
+  "date": "2026-11-29 10:57",
+  "count": 25,
+  "loc": "239 Water Oaks Ct, Hampton US-GA 33.47201, -84.28707",
+  "lat": 33.472,
+  "lng": -84.2871
+ },
+ {
+  "subId": "S414050401",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-29 12:32",
+  "count": 1,
+  "loc": "Tuscawilla Prairie",
+  "lat": 29.5003,
+  "lng": -82.2685
+ },
+ {
+  "subId": "S414109607",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-29 13:24",
+  "count": 3,
+  "loc": "Yardbirds",
+  "lat": 29.663,
+  "lng": -82.4051
+ },
+ {
+  "subId": "S414114224",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-29 16:43",
+  "count": 2,
+  "loc": "Newnans Lake--Earl P. Powers Park",
+  "lat": 29.618,
+  "lng": -82.2512
+ },
+ {
+  "subId": "S414228070",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-30 06:55",
+  "count": 2,
+  "loc": "Marjorie A. Hoy Memorial Park at Orange Lake Overlook",
+  "lat": 29.4389,
+  "lng": -82.2181
+ },
+ {
+  "subId": "S414265320",
+  "zone": "Atlanta",
+  "date": "2026-11-30 08:00",
+  "count": 60,
+  "loc": "Clayton Co. Water Authority--E.L. Huie Ponds (limited access)",
+  "lat": 33.4769,
+  "lng": -84.3369
+ },
+ {
+  "subId": "S414204810",
+  "zone": "Kennesaw State",
+  "date": "2026-11-30 08:03",
+  "count": 45,
+  "loc": "Eastvalley Dr at Dale Dr",
+  "lat": 33.9458,
+  "lng": -84.4749
+ },
+ {
+  "subId": "S414198893",
+  "zone": "Atlanta",
+  "date": "2026-11-30 08:14",
+  "count": 50,
+  "loc": "Westminster--Kingfisher Pond Rewilding Project/Stone Chapel",
+  "lat": 33.8419,
+  "lng": -84.4374
+ },
+ {
+  "subId": "S414275898",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-30 11:00",
+  "count": 3,
+  "loc": "Lochloosa Park",
+  "lat": 29.506,
+  "lng": -82.1016
+ },
+ {
+  "subId": "S414237658",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-30 11:51",
+  "count": 16,
+  "loc": "Brewer\u2019s Blackbird",
+  "lat": 29.4108,
+  "lng": -82.1726
+ },
+ {
+  "subId": "S414258634",
+  "zone": "Kennesaw State",
+  "date": "2026-11-30 12:50",
+  "count": 500,
+  "loc": "My yard",
+  "lat": 33.9651,
+  "lng": -84.6661
+ },
+ {
+  "subId": "S414247818",
+  "zone": "Kennesaw State",
+  "date": "2026-11-30 13:08",
+  "count": 75,
+  "loc": "Kunz Residence on Crestwind",
+  "lat": 33.9803,
+  "lng": -84.6628
+ },
+ {
+  "subId": "S414266095",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-30 14:57",
+  "count": 14,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20348, -82.26512 Topiary Pond",
+  "lat": 29.2035,
+  "lng": -82.2651
+ },
+ {
+  "subId": "S414314256",
+  "zone": "Chattanooga",
+  "date": "2026-11-30 16:41",
+  "count": 6,
+  "loc": "200 N Forest Ave, Lookout Mountain US-TN 34.99638, -85.34754",
+  "lat": 34.9964,
+  "lng": -85.3475
+ },
+ {
+  "subId": "S414428165",
+  "zone": "Univ. of Florida",
+  "date": "2026-11-30 16:55",
+  "count": 2,
+  "loc": "Newnans Lake--Palm Point Park",
+  "lat": 29.6364,
+  "lng": -82.2382
+ },
+ {
+  "subId": "S414388839",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 06:57",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62015, -82.32824",
+  "lat": 29.6201,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S414415265",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 07:14",
+  "count": 3,
+  "loc": "Newnans Lake SF--East Trail (Pithlachocco Trail)",
+  "lat": 29.6612,
+  "lng": -82.2545
+ },
+ {
+  "subId": "S414494001",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 07:48",
+  "count": 1,
+  "loc": "83rd St Bike Trails, Gainesville, FL",
+  "lat": 29.6958,
+  "lng": -82.4345
+ },
+ {
+  "subId": "S414411129",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 12:42",
+  "count": 27,
+  "loc": "New Fort Micanopy",
+  "lat": 29.4997,
+  "lng": -82.2833
+ },
+ {
+  "subId": "S414411490",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 12:43",
+  "count": 5,
+  "loc": "3700 SE Hawthorne Rd, Gainesville US-FL (29.6391,-82.2784)",
+  "lat": 29.6391,
+  "lng": -82.2784
+ },
+ {
+  "subId": "S414450726",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 15:03",
+  "count": 1,
+  "loc": "Airbnb",
+  "lat": 29.804,
+  "lng": -82.4969
+ },
+ {
+  "subId": "S414441621",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 15:14",
+  "count": 3,
+  "loc": "The Oaks Mall, Gainesville US-FL (29.6591,-82.4118)",
+  "lat": 29.6591,
+  "lng": -82.4118
+ },
+ {
+  "subId": "S414448174",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-01 16:26",
+  "count": 3,
+  "loc": "2260 SE Keystone Ave, Keystone Heights US-FL 29.80487, -82.06849",
+  "lat": 29.8049,
+  "lng": -82.0685
+ },
+ {
+  "subId": "S414561558",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-02 07:00",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62023, -82.32825",
+  "lat": 29.6202,
+  "lng": -82.3283
+ },
+ {
+  "subId": "S414560772",
+  "zone": "Chattanooga",
+  "date": "2026-12-02 08:31",
+  "count": 2,
+  "loc": "Old York Highway East, Dunlap",
+  "lat": 35.3595,
+  "lng": -85.3719
+ },
+ {
+  "subId": "S414567058",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-02 08:55",
+  "count": 3,
+  "loc": "Paynes Prairie Preserve State Park, Micanopy US-FL 29.55247, -82.28775",
+  "lat": 29.5525,
+  "lng": -82.2878
+ },
+ {
+  "subId": "S414578919",
+  "zone": "Chattanooga",
+  "date": "2026-12-02 10:42",
+  "count": 39,
+  "loc": "DeFriese Road",
+  "lat": 35.3584,
+  "lng": -84.9863
+ },
+ {
+  "subId": "S414593947",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-02 10:49",
+  "count": 1,
+  "loc": "La Chua Trail, Gainesville, Florida, US (29.61, -82.304)",
+  "lat": 29.6096,
+  "lng": -82.3043
+ },
+ {
+  "subId": "S415056398",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-02 11:34",
+  "count": 3,
+  "loc": "NW 198th St and US 301 - Starke, FL",
+  "lat": 30.0046,
+  "lng": -82.091
+ },
+ {
+  "subId": "S414601026",
+  "zone": "Chattanooga",
+  "date": "2026-12-02 12:15",
+  "count": 48,
+  "loc": "Cherokee Removal Memorial Park overlook",
+  "lat": 35.41,
+  "lng": -85.0063
+ },
+ {
+  "subId": "S414604063",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-02 12:59",
+  "count": 2,
+  "loc": "WEC Northwest Pond (Milo's)",
+  "lat": 29.2093,
+  "lng": -82.2667
+ },
+ {
+  "subId": "S414812656",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 07:46",
+  "count": 9,
+  "loc": "Barr Hammock Preserve--Levy Loop Trail",
+  "lat": 29.5166,
+  "lng": -82.3062
+ },
+ {
+  "subId": "S414770038",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 09:26",
+  "count": 1,
+  "loc": "Turkey Creek Subdivision",
+  "lat": 29.7579,
+  "lng": -82.4142
+ },
+ {
+  "subId": "S414763044",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 09:43",
+  "count": 2,
+  "loc": "Vet School Parking Lot",
+  "lat": 29.6336,
+  "lng": -82.3481
+ },
+ {
+  "subId": "S414796256",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 10:05",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.619,
+  "lng": -82.3262
+ },
+ {
+  "subId": "S414817326",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 13:59",
+  "count": 10,
+  "loc": "Katharine Ordway Preserve",
+  "lat": 29.703,
+  "lng": -82.0234
+ },
+ {
+  "subId": "S414813566",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 14:51",
+  "count": 6,
+  "loc": "Lake Geneva",
+  "lat": 29.7793,
+  "lng": -82.0265
+ },
+ {
+  "subId": "S414846134",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-03 15:33",
+  "count": 2,
+  "loc": "Lake Santa Fe",
+  "lat": 29.7393,
+  "lng": -82.0765
+ },
+ {
+  "subId": "S414946964",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 07:30",
+  "count": 2,
+  "loc": "San Felasco Hammock Preserve SP--Blue Trail",
+  "lat": 29.718,
+  "lng": -82.4564
+ },
+ {
+  "subId": "S414960440",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 08:46",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6194,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S414957787",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 10:08",
+  "count": 1,
+  "loc": "Bivens Rim Forest Conservation Area",
+  "lat": 29.6294,
+  "lng": -82.3509
+ },
+ {
+  "subId": "S414973937",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 10:20",
+  "count": 2,
+  "loc": "280 SE 31st Way, Melrose,",
+  "lat": 29.7634,
+  "lng": -82.0507
+ },
+ {
+  "subId": "S415009297",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 10:55",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S414986244",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 12:53",
+  "count": 7,
+  "loc": "720 CR-219A, Hawthorne US-FL 29.64549, -82.09416",
+  "lat": 29.6455,
+  "lng": -82.0942
+ },
+ {
+  "subId": "S415061087",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 13:30",
+  "count": 9,
+  "loc": "SW 250th ST (near Watermelon WEA)",
+  "lat": 29.5733,
+  "lng": -82.6064
+ },
+ {
+  "subId": "S415030085",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 16:06",
+  "count": 4,
+  "loc": "5628 NW 57th Way, Gainesville US-FL 29.70713, -82.40452",
+  "lat": 29.7071,
+  "lng": -82.4045
+ },
+ {
+  "subId": "S415044012",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-04 16:20",
+  "count": 6,
+  "loc": "+Firefly Fortress (private)",
+  "lat": 29.6158,
+  "lng": -82.2983
+ },
+ {
+  "subId": "S415149945",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-05 07:20",
+  "count": 2,
+  "loc": "Home",
+  "lat": 29.7138,
+  "lng": -82.0567
+ },
+ {
+  "subId": "S415316168",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-05 07:39",
+  "count": 30,
+  "loc": "Orange Lake",
+  "lat": 29.4597,
+  "lng": -82.1756
+ },
+ {
+  "subId": "S415220140",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-05 09:46",
+  "count": 12,
+  "loc": "3024\u20133166 W Highway 318, Citra US-FL 29.41061, -82.17806",
+  "lat": 29.4106,
+  "lng": -82.1781
+ },
+ {
+  "subId": "S415264356",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-05 13:58",
+  "count": 2,
+  "loc": "University of Florida--Beef Teaching Unit",
+  "lat": 29.6175,
+  "lng": -82.3551
+ },
+ {
+  "subId": "S415430980",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-05 15:26",
+  "count": 15,
+  "loc": "7824\u20138026 SW 250th St, Newberry US-FL 29.58007, -82.60710",
+  "lat": 29.5801,
+  "lng": -82.6071
+ },
+ {
+  "subId": "S415311432",
+  "zone": "Chattanooga",
+  "date": "2026-12-05 16:27",
+  "count": 12,
+  "loc": "Cherokee Trail of Tears SP",
+  "lat": 35.4084,
+  "lng": -85.006
+ },
+ {
+  "subId": "S415464617",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 07:46",
+  "count": 4,
+  "loc": "Long Lake, Hawthorne US-FL 29.66881, -81.99549",
+  "lat": 29.6688,
+  "lng": -81.9955
+ },
+ {
+  "subId": "S415503262",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 07:57",
+  "count": 3,
+  "loc": "Butler Plaza Retention Ponds",
+  "lat": 29.6297,
+  "lng": -82.385
+ },
+ {
+  "subId": "S415468522",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 08:02",
+  "count": null,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S415502752",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 08:46",
+  "count": 1,
+  "loc": "Turkey Creek Preserve",
+  "lat": 29.7395,
+  "lng": -82.4103
+ },
+ {
+  "subId": "S415518733",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 09:10",
+  "count": 3,
+  "loc": "Hague Dairy (UF Dairy Unit)",
+  "lat": 29.7786,
+  "lng": -82.4163
+ },
+ {
+  "subId": "S415508035",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 09:54",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--Lake Wauberg",
+  "lat": 29.5309,
+  "lng": -82.2982
+ },
+ {
+  "subId": "S415536288",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 12:55",
+  "count": 1,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S415581222",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 12:56",
+  "count": 3,
+  "loc": "Watermelon Pond--Metzger Tract (Restricted Access) (use when reporting Burrowing Owls)",
+  "lat": 29.566,
+  "lng": -82.606
+ },
+ {
+  "subId": "S415563563",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 14:17",
+  "count": 1,
+  "loc": "5085\u20135199 NE 63rd Ave, Gainesville US-FL 29.71232, -82.25963",
+  "lat": 29.7123,
+  "lng": -82.2596
+ },
+ {
+  "subId": "S415640717",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 15:08",
+  "count": 22,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S415616848",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 17:34",
+  "count": 2,
+  "loc": "Deerhaven Biomass plant pond",
+  "lat": 29.7614,
+  "lng": -82.3975
+ },
+ {
+  "subId": "S415751038",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 07:19",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve State Park",
+  "lat": 29.5822,
+  "lng": -82.3076
+ },
+ {
+  "subId": "S415783407",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 07:41",
+  "count": 5,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
+ },
+ {
+  "subId": "S415782731",
+  "zone": "Chattanooga",
+  "date": "2026-12-07 08:35",
+  "count": 3,
+  "loc": "Yard Gated Community",
+  "lat": 35.071,
+  "lng": -85.3691
+ },
+ {
+  "subId": "S415708250",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 08:55",
+  "count": 1,
+  "loc": "Lochloosa, Hawthorne, Florida, US (29.532, -82.181)",
+  "lat": 29.5321,
+  "lng": -82.1812
+ },
+ {
+  "subId": "S415717917",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 09:13",
+  "count": 3,
+  "loc": "14701 County Road 325, Lochloosa.  Hawthorne, Florida, US (29.521, -82.175)",
+  "lat": 29.5213,
+  "lng": -82.1747
+ },
+ {
+  "subId": "S415718239",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 09:13",
+  "count": 20,
+  "loc": "RF (NO PUBLIC ACCESS)",
+  "lat": 29.4116,
+  "lng": -82.2018
+ },
+ {
+  "subId": "S415760892",
+  "zone": "Atlanta",
+  "date": "2026-12-07 09:55",
+  "count": 24,
+  "loc": "Chattahoochee River NRA--Cochran Shoals Unit",
+  "lat": 33.903,
+  "lng": -84.4447
+ },
+ {
+  "subId": "S415716917",
+  "zone": "Chattanooga",
+  "date": "2026-12-07 09:56",
+  "count": 25,
+  "loc": "Gracie Mac Lane, Ooltewah, Tennessee, US (35.153, -85.048)",
+  "lat": 35.1534,
+  "lng": -85.048
+ },
+ {
+  "subId": "S415724035",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 10:03",
+  "count": 3,
+  "loc": "Lochloosa Unnamed Road, Hawthorne, Florida, US (29.525, -82.169)",
+  "lat": 29.5247,
+  "lng": -82.1692
+ },
+ {
+  "subId": "S415745102",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 10:58",
+  "count": 1,
+  "loc": "5759 Avenue F, McIntosh US-FL 29.45017, -82.21866",
+  "lat": 29.4502,
+  "lng": -82.2187
+ },
+ {
+  "subId": "S415757720",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 11:37",
+  "count": 1,
+  "loc": "Gainesville, 3763 SW Williston RdSweetwater",
+  "lat": 29.62,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S415782788",
+  "zone": "Chattanooga",
+  "date": "2026-12-07 15:00",
+  "count": 30,
+  "loc": "Tennessee Riverwalk--Robinson Bridge",
+  "lat": 35.0989,
+  "lng": -85.2501
+ },
+ {
+  "subId": "S415774089",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 15:35",
+  "count": 2,
+  "loc": "Ocala Preserve",
+  "lat": 29.2271,
+  "lng": -82.2079
+ },
+ {
+  "subId": "S415797370",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-07 16:15",
+  "count": 2,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20976, -82.26150",
+  "lat": 29.2098,
+  "lng": -82.2615
+ },
+ {
+  "subId": "S415904835",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 07:06",
+  "count": 6,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S415940914",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 07:23",
+  "count": 2,
+  "loc": "Lochloosa WMA",
+  "lat": 29.4904,
+  "lng": -82.1256
+ },
+ {
+  "subId": "S415917310",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 07:36",
+  "count": 5,
+  "loc": "Santa Fe Springs Conservation Area",
+  "lat": 29.8195,
+  "lng": -82.5467
+ },
+ {
+  "subId": "S415892850",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 08:02",
+  "count": 6,
+  "loc": "Crones Cradle Conserve",
+  "lat": 29.4673,
+  "lng": -82.0522
+ },
+ {
+  "subId": "S415908377",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 08:02",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
+  "subId": "S415917646",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 08:40",
+  "count": null,
+  "loc": "Home - Silver Lane, Collegedale",
+  "lat": 35.0452,
+  "lng": -85.0238
+ },
+ {
+  "subId": "S415934863",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 09:26",
+  "count": 1,
+  "loc": "Bella Terra (Private property)",
+  "lat": 29.8164,
+  "lng": -82.4734
+ },
+ {
+  "subId": "S415919447",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 10:27",
+  "count": 200,
+  "loc": "7264 Georgetown Rd NW, Cleveland US-TN 35.26939, -84.92728",
+  "lat": 35.2694,
+  "lng": -84.9273
+ },
+ {
+  "subId": "S415936691",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 10:34",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S415935978",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 10:42",
+  "count": 3,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20973, -82.26197 Big Pond",
+  "lat": 29.2097,
+  "lng": -82.262
+ },
+ {
+  "subId": "S415938299",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 10:54",
+  "count": 40,
+  "loc": "Standifer Gap Marsh",
+  "lat": 35.0645,
+  "lng": -85.1661
+ },
+ {
+  "subId": "S415948648",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 10:56",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S415937697",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 11:02",
+  "count": 5,
+  "loc": "Santa Fe Springs CA",
+  "lat": 29.8166,
+  "lng": -82.5446
+ },
+ {
+  "subId": "S415930917",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 11:06",
+  "count": 13,
+  "loc": "Harrison Bay SP--Day Use Area",
+  "lat": 35.1588,
+  "lng": -85.1073
+ },
+ {
+  "subId": "S415926143",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 11:07",
+  "count": 150,
+  "loc": "2201 Buchanan Road Southeast, Cleveland, Tennessee, US (35.131, -84.87)",
+  "lat": 35.1311,
+  "lng": -84.8695
+ },
+ {
+  "subId": "S415927867",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 11:18",
+  "count": 20,
+  "loc": "Southern Adventist University--Student Park/Goliath Wall",
+  "lat": 35.0492,
+  "lng": -85.0465
+ },
+ {
+  "subId": "S415930522",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 11:34",
+  "count": null,
+  "loc": "351\u2013399 Spruce St, Chattanooga US-TN 35.03880, -85.28456",
+  "lat": 35.0388,
+  "lng": -85.2846
+ },
+ {
+  "subId": "S415939210",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 11:38",
+  "count": 2,
+  "loc": "Harrison Bay SP--Duck Point",
+  "lat": 35.1775,
+  "lng": -85.1256
+ },
+ {
+  "subId": "S415980068",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 12:01",
+  "count": 3,
+  "loc": "Progress Blvd \"Sparrow Fields\"",
+  "lat": 29.7739,
+  "lng": -82.4845
+ },
+ {
+  "subId": "S415935437",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 12:05",
+  "count": 8,
+  "loc": "6741 Ringgold Road, Chattanooga, Tennessee, US (34.989, -85.193)",
+  "lat": 34.989,
+  "lng": -85.1927
+ },
+ {
+  "subId": "S415938802",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 12:25",
+  "count": 30,
+  "loc": "58-998 Valley Head Church Road, LaFayette, Georgia, US (34.756, -85.324)",
+  "lat": 34.7558,
+  "lng": -85.3238
+ },
+ {
+  "subId": "S415941401",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 12:33",
+  "count": 30,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
+ },
+ {
+  "subId": "S415991691",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 12:34",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S415951710",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 13:00",
+  "count": 2,
+  "loc": "3225 NW 108th Blvd, Gainesville US-FL 29.68350, -82.45663",
+  "lat": 29.6835,
+  "lng": -82.4566
+ },
+ {
+  "subId": "S415946837",
+  "zone": "Kennesaw State",
+  "date": "2026-12-08 13:16",
+  "count": 27,
+  "loc": "Hiram Way, Hiram, Georgia, US (33.873, -84.82)",
+  "lat": 33.8739,
+  "lng": -84.8197
+ },
+ {
+  "subId": "S415952935",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 13:42",
+  "count": 250,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S415958860",
+  "zone": "Kennesaw State",
+  "date": "2026-12-08 13:50",
+  "count": 1000,
+  "loc": "HOME, Sunset Drive, Dallas, Georgia, US (33.913, -84.804)",
+  "lat": 33.9151,
+  "lng": -84.8039
+ },
+ {
+  "subId": "S415979363",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 14:30",
+  "count": 25,
+  "loc": "Chester Frost Park",
+  "lat": 35.1797,
+  "lng": -85.1565
+ },
+ {
+  "subId": "S415960975",
+  "zone": "Kennesaw State",
+  "date": "2026-12-08 14:55",
+  "count": 100,
+  "loc": "711 Registry Run NW, Kennesaw US-GA 33.97417, -84.69278",
+  "lat": 33.9742,
+  "lng": -84.6928
+ },
+ {
+  "subId": "S415978828",
+  "zone": "Atlanta",
+  "date": "2026-12-08 16:42",
+  "count": null,
+  "loc": "Poplar Home",
+  "lat": 33.725,
+  "lng": -84.7197
+ },
+ {
+  "subId": "S415985633",
+  "zone": "Chattanooga",
+  "date": "2026-12-08 16:46",
+  "count": 8,
+  "loc": "Booker T. Boat Ramp and Gull Platform",
+  "lat": 35.1093,
+  "lng": -85.1823
+ },
+ {
+  "subId": "S415980414",
+  "zone": "Atlanta",
+  "date": "2026-12-08 16:50",
+  "count": 40,
+  "loc": "Lake Horton",
+  "lat": 33.3251,
+  "lng": -84.4161
+ }
+]
