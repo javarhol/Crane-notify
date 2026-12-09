@@ -1,23 +1,23 @@
-name: Sandhill Crane Alert
+# File name kept as crane_alert.yml: the external cron-job.org timer calls it by this name.
+name: Collect Sandhill Crane sightings
 
 on:
   schedule:
-    # Every 15 min from 10:00 AM to 5:59 PM EST (15:00-22:59 UTC), on minutes
-    # away from :00 to dodge peak load. GitHub may still delay or skip these;
-    # an external timer calling workflow_dispatch is the reliable trigger.
-    - cron: '7,22,37,52 15-22 * * *'
+    # Hourly, off the top of the hour. GitHub may delay or skip scheduled runs;
+    # the external timer calling workflow_dispatch covers the gaps.
+    - cron: '17 * * * *'
   workflow_dispatch: # Manual runs, and the external timer
 
-# Never let two runs overlap (they'd both alert and then clash on the push)
+# Never let two runs overlap (they'd clash when pushing the data file)
 concurrency:
-  group: crane-alert
+  group: crane-sightings
   cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
-  check-cranes:
+  collect:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,20 +29,17 @@ jobs:
       - name: Install requests
         run: pip install requests
 
-      - name: Run crane alert script
+      - name: Fetch recent sightings from eBird
         env:
           EBIRD_API_KEY: ${{ secrets.EBIRD_API_KEY }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          HOME_LAT: ${{ secrets.HOME_LAT }}
-          HOME_LNG: ${{ secrets.HOME_LNG }}
-        run: python crane_alert.py
+        run: python collect_sightings.py
 
-      - name: Save seen and recorded sightings
+      - name: Save sightings
         run: |
-          if [ -n "$(git status --porcelain seen_cranes.json docs/data)" ]; then
+          if [ -n "$(git status --porcelain docs/data)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add seen_cranes.json docs/data
+            git add docs/data
             git commit -m "Update crane sightings"
             git pull --rebase
             git push
