@@ -10,8 +10,10 @@ EBIRD_API_KEY = os.environ["EBIRD_API_KEY"]
 NTFY_TOPIC = os.environ["NTFY_TOPIC"]
 
 SPECIES_CODE = "sancra"  # Sandhill Crane
-DAYS_BACK = 7  # Look back a week; seen_cranes.json prevents repeat alerts
+DAYS_BACK = 30  # Fetch window (eBird's max); every sighting is saved for the website
+ALERT_DAYS = 7  # Only alert on sightings this recent; seen_cranes.json prevents repeats
 STATE_FILE = Path(__file__).with_name("seen_cranes.json")
+SIGHTINGS_FILE = Path(__file__).parent / "docs" / "data" / "sightings.json"
 
 # Home location, read from GitHub secrets so it stays out of this public repo.
 # If either is missing, alerts are sent without distance/direction/ETA.
@@ -38,6 +40,45 @@ def load_seen() -> set[str]:
 
 def save_seen(seen: set[str]) -> None:
     STATE_FILE.write_text(json.dumps(sorted(seen), indent=2))
+
+
+def parse_obs_date(obs: dict) -> datetime | None:
+    for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(obs.get("obsDt", ""), fmt)
+        except ValueError:
+            pass
+    return None
+
+
+def record_sightings(new: list[tuple[str, dict]]) -> int:
+    """Merge observations into the website's data file, keyed by checklist.
+
+    eBird's recent-sightings feed only reaches back 30 days, so this file is
+    what builds the season's history over time. Returns how many were new.
+    """
+    existing = json.loads(SIGHTINGS_FILE.read_text()) if SIGHTINGS_FILE.exists() else []
+    by_id = {s["subId"]: s for s in existing}
+    added = 0
+    for zone, obs in new:
+        sub_id = obs.get("subId")
+        if not sub_id or "lat" not in obs:
+            continue
+        if sub_id not in by_id:
+            added += 1
+        by_id[sub_id] = {
+            "subId": sub_id,
+            "zone": zone,
+            "date": obs.get("obsDt"),
+            "count": obs.get("howMany"),  # missing when the observer only noted presence
+            "loc": obs.get("locName"),
+            "lat": round(obs["lat"], 4),
+            "lng": round(obs["lng"], 4),
+        }
+    SIGHTINGS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    rows = sorted(by_id.values(), key=lambda s: (s["date"] or "", s["subId"]))
+    SIGHTINGS_FILE.write_text(json.dumps(rows, indent=1) + "\n")
+    return added
 
 
 def fetch_recent_cranes(lat: float, lng: float, dist: int) -> list[dict]:
@@ -132,12 +173,18 @@ def send_alert(obs: dict, zone_name: str) -> None:
 def main() -> None:
     seen = load_seen()
     sent_count = 0
+    collected = []
+    alert_cutoff = datetime.now() - timedelta(days=ALERT_DAYS)
 
     for wp in WATCHPOINTS:
         observations = fetch_recent_cranes(wp["lat"], wp["lng"], wp["dist"])
-        print(f"{wp['name']}: {len(observations)} observation(s) in the last {DAYS_BACK} day(s)")
+        print(f"{wp['name']}: {len(observations)} observation(s) in the last {DAYS_BACK} days")
         for obs in observations:
+            collected.append((wp["name"], obs))
             sub_id = obs.get("subId")
+            obs_date = parse_obs_date(obs)
+            if obs_date and obs_date < alert_cutoff:
+                continue  # too old to be worth an alert, but still saved below
             if sub_id and sub_id not in seen:
                 send_alert(obs, wp["name"])
                 print(f"  Alert sent: {obs.get('howMany', '?')} at {obs.get('locName', '?')} ({sub_id})")
@@ -147,6 +194,7 @@ def main() -> None:
     print(f"Total alerts sent: {sent_count}")
     if sent_count:
         save_seen(seen)
+    print(f"New sightings saved for website: {record_sightings(collected)}")
 
 
 if __name__ == "__main__":

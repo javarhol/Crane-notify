@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandhill Cranes near Acworth &amp; Chattanooga</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<style>
+  :root {
+    color-scheme: light;
+    --surface-0: #f6f6f4;
+    --surface-1: #ffffff;
+    --border: #e2e2de;
+    --grid: #ececea;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --series-1: #257de0; /* Acworth */
+    --series-2: #f47230; /* Chattanooga */
+    --age-1: #0b4f9c;    /* seen in the last 2 days */
+    --age-2: #4f97e6;    /* 3-7 days */
+    --age-3: #a9cdf3;    /* older */
+    --accent: #257de0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --surface-0: #111111;
+      --surface-1: #191919;
+      --border: #2e2e2e;
+      --grid: #262626;
+      --text-primary: #efefef;
+      --text-secondary: #9c9c9c;
+      --series-1: #338ced;
+      --series-2: #e76624;
+      --accent: #338ced;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+         background: var(--surface-0); color: var(--text-primary); }
+  main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.35rem; margin: 4px 0 2px; }
+  h2 { font-size: 1.05rem; margin: 0 0 8px; }
+  .muted { color: var(--text-secondary); font-size: .875rem; }
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px;
+          padding: 14px; margin-top: 14px; }
+  .hero { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
+  .hero .big { font-size: 1.9rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; }
+  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .seg button, .btn { font: inherit; font-size: .875rem; padding: 6px 12px; border: 0;
+          background: var(--surface-1); color: var(--text-primary); cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--border); }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .btn { border: 1px solid var(--border); border-radius: 8px; }
+  #map { height: 440px; border-radius: 8px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; font-size: .8125rem;
+            color: var(--text-secondary); align-items: center; }
+  .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px;
+        vertical-align: -1px; }
+  .sw.line { width: 14px; height: 2px; border-radius: 1px; vertical-align: 3px; }
+  .chart-wrap { position: relative; }
+  svg text { fill: var(--text-secondary); font-size: 11px; }
+  .tip { position: absolute; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+         border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; font-size: .8125rem;
+         box-shadow: 0 2px 8px rgba(0,0,0,.15); white-space: nowrap; display: none; }
+  table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); }
+  th { color: var(--text-secondary); font-weight: 600; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  details summary { cursor: pointer; color: var(--text-secondary); font-size: .875rem; margin-top: 8px; }
+  a { color: var(--accent); }
+  .empty { padding: 24px; text-align: center; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sandhill Cranes near Acworth &amp; Chattanooga</h1>
+  <div class="muted" id="updated">Loading sightings…</div>
+
+  <section class="card hero" id="hero" aria-live="polite"></section>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Time range">
+      <button data-days="7" aria-pressed="false">7 days</button>
+      <button data-days="30" aria-pressed="true">30 days</button>
+      <button data-days="season" aria-pressed="false">This season</button>
+    </div>
+    <button class="btn" id="locate">Use my location</button>
+    <span class="muted" id="locStatus"></span>
+  </div>
+
+  <section class="card">
+    <h2>Map</h2>
+    <div id="map" role="region" aria-label="Map of crane sightings"></div>
+    <div class="legend">
+      <span><span class="sw" style="background:var(--age-1)"></span>Last 2 days</span>
+      <span><span class="sw" style="background:var(--age-2)"></span>3–7 days</span>
+      <span><span class="sw" style="background:var(--age-3)"></span>Older</span>
+      <span>Circle size = flock size · dashed rings = 50 km watch areas</span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>This season, week by week</h2>
+    <div class="muted">Checklists reporting Sandhill Cranes per week (Oct–Apr)</div>
+    <div class="chart-wrap" id="chartWrap"></div>
+    <div class="legend">
+      <span><span class="sw line" style="background:var(--series-1)"></span>Acworth area</span>
+      <span><span class="sw line" style="background:var(--series-2)"></span>Chattanooga area</span>
+    </div>
+    <details><summary>Show as table</summary><div id="weekTable"></div></details>
+    <p class="muted">History builds up from Dec 2026 onward; earlier weeks only include what eBird's
+      30-day feed still had when recording started. Past seasons will appear here once loaded.</p>
+  </section>
+
+  <section class="card">
+    <h2>Sightings</h2>
+    <div id="list"></div>
+  </section>
+
+  <p class="muted">Data: <a href="https://ebird.org">eBird</a> (Cornell Lab of Ornithology), including
+    unreviewed reports. Your location stays in this browser and is never uploaded.
+    Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+</main>
+
+<div class="tip" id="tip"></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script>
+const WATCHPOINTS = [
+  { name: "Acworth", lat: 34.07, lng: -84.68, cls: "series-1" },
+  { name: "Chattanooga / I-75 North", lat: 35.05, lng: -85.31, cls: "series-2" },
+];
+const DAY = 864e5;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue("--" + n).trim();
+const state = { days: 30, me: JSON.parse(localStorage.getItem("craneMe") || "null"), data: [] };
+
+// ---------- geometry ----------
+const COMPASS = ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"];
+function distDir(a, b) {
+  const r = Math.PI / 180, p1 = a.lat * r, p2 = b.lat * r, dl = (b.lng - a.lng) * r;
+  const h = Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+  const mi = 3958.8 * 2 * Math.asin(Math.sqrt(h));
+  const y = Math.sin(dl) * Math.cos(p2), x = Math.cos(p1) * Math.sin(p2) - Math.sin(p1) * Math.cos(p2) * Math.cos(dl);
+  const deg = (Math.atan2(y, x) / r + 360) % 360;
+  return { mi, dir: COMPASS[Math.round(deg / 22.5) % 16] };
+}
+
+// ---------- dates ----------
+const parseDate = s => s ? new Date(s.length > 10 ? s.replace(" ", "T") : s + "T12:00") : null;
+const ageDays = s => (Date.now() - parseDate(s)) / DAY;
+function seasonStart(d = new Date()) { // seasons run Jul 1 – Jun 30
+  return new Date(d.getMonth() >= 6 ? d.getFullYear() : d.getFullYear() - 1, 6, 1);
+}
+const fmtDate = s => { const d = parseDate(s); return d.toLocaleDateString(undefined, { month: "short", day: "numeric" })
+  + (s.length > 10 ? " " + d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : ""); };
+const ago = s => { // calendar days, so last night reads "yesterday"
+  const d = parseDate(s), t = new Date();
+  const n = Math.round((new Date(t.getFullYear(), t.getMonth(), t.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / DAY);
+  return n <= 0 ? "today" : n === 1 ? "yesterday" : n + " days ago"; };
+const birds = c => c == null ? "Present (no count)" : c.toLocaleString() + (c === 1 ? " bird" : " birds");
+
+// ---------- map ----------
+const map = L.map("map", { scrollWheelZoom: false }).setView([34.55, -85.0], 8);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  { maxZoom: 15, attribution: "© OpenStreetMap" }).addTo(map);
+WATCHPOINTS.forEach(w => L.circle([w.lat, w.lng], { radius: 50000, color: css(w.cls), weight: 1.5,
+  dashArray: "5 6", fill: false, interactive: false }).addTo(map));
+const markers = L.layerGroup().addTo(map);
+let meMarker = null;
+
+function inRange(s) {
+  if (state.days === "season") return parseDate(s.date) >= seasonStart();
+  return ageDays(s.date) <= state.days;
+}
+
+function render() {
+  const rows = state.data.filter(inRange).sort((a, b) => parseDate(b.date) - parseDate(a.date));
+  renderHero(rows);
+  renderMap(rows);
+  renderList(rows);
+}
+
+function renderHero(rows) {
+  const hero = document.getElementById("hero");
+  if (!state.data.length) { hero.innerHTML = '<div class="muted">No sightings recorded yet. They appear after the next check runs.</div>'; return; }
+  const latest = [...state.data].sort((a, b) => parseDate(b.date) - parseDate(a.date))[0];
+  const total = rows.reduce((n, s) => n + (s.count || 0), 0);
+  let near = "";
+  if (state.me) {
+    const closest = rows.map(s => ({ s, ...distDir(state.me, s) })).sort((a, b) => a.mi - b.mi)[0];
+    if (closest) near = `<div><div class="muted">Closest to you in this range</div><div class="big">${closest.mi.toFixed(0)} mi ${closest.dir}</div>
+      <div class="muted">${birds(closest.s.count)} · ${ago(closest.s.date)}</div></div>`;
+  }
+  hero.innerHTML = `
+    <div><div class="muted">Latest report</div><div class="big">${ago(latest.date)}</div>
+      <div class="muted">${birds(latest.count)} · ${latest.loc}</div></div>
+    <div><div class="muted">Checklists in range</div><div class="big">${rows.length}</div>
+      <div class="muted">${total.toLocaleString()} birds counted</div></div>${near}`;
+}
+
+function ageColor(s) { const a = ageDays(s.date); return css(a <= 2 ? "age-1" : a <= 7 ? "age-2" : "age-3"); }
+
+function renderMap(rows) {
+  markers.clearLayers();
+  [...rows].reverse().forEach(s => { // newest drawn last, on top
+    const r = 5 + Math.sqrt(s.count || 1) * 1.1;
+    L.circleMarker([s.lat, s.lng], { radius: Math.min(r, 30), color: "#ffffff", weight: 2,
+      fillColor: ageColor(s), fillOpacity: .9 })
+      .bindPopup(`<b>${birds(s.count)}</b><br>${s.loc}<br>${fmtDate(s.date)} (${ago(s.date)})` +
+        (state.me ? `<br>${distDir(state.me, s).mi.toFixed(0)} mi ${distDir(state.me, s).dir} of you` : "") +
+        `<br><a href="https://ebird.org/checklist/${s.subId}" target="_blank" rel="noopener">eBird checklist</a>`)
+      .addTo(markers);
+  });
+}
+
+function renderList(rows) {
+  const el = document.getElementById("list");
+  if (!rows.length) { el.innerHTML = '<div class="empty">No sightings in this time range.</div>'; return; }
+  el.innerHTML = `<table><thead><tr><th>When</th><th class="num">Birds</th><th>Where</th><th>Area</th>
+    ${state.me ? '<th class="num">From you</th>' : ""}</tr></thead><tbody>${rows.map(s => `<tr>
+    <td>${fmtDate(s.date)}</td><td class="num">${s.count == null ? "–" : s.count.toLocaleString()}</td>
+    <td><a href="https://ebird.org/checklist/${s.subId}" target="_blank" rel="noopener">${s.loc}</a></td>
+    <td>${s.zone.split(" /")[0]}</td>
+    ${state.me ? `<td class="num">${(d => d.mi.toFixed(0) + " mi " + d.dir)(distDir(state.me, s))}</td>` : ""}</tr>`).join("")}
+    </tbody></table>`;
+}
+
+// ---------- weekly season chart ----------
+function weekly() {
+  const now = new Date(), start = seasonStart(now);
+  const first = new Date(start.getFullYear(), 9, 1), last = new Date(start.getFullYear() + 1, 3, 30); // Oct 1 – Apr 30
+  const weeks = [];
+  for (let t = first; t <= last; t = new Date(t.getTime() + 7 * DAY)) weeks.push({ start: t, a: 0, c: 0, future: t > now });
+  state.data.forEach(s => {
+    const i = Math.floor((parseDate(s.date) - first) / (7 * DAY));
+    if (i >= 0 && i < weeks.length) weeks[i][s.zone === "Acworth" ? "a" : "c"]++;
+  });
+  return weeks;
+}
+
+function renderChart() {
+  const weeks = weekly(), wrap = document.getElementById("chartWrap");
+  const W = Math.max(wrap.clientWidth, 320), H = 220, m = { t: 12, r: 12, b: 26, l: 34 };
+  const iw = W - m.l - m.r, ih = H - m.t - m.b;
+  const firstData = weeks.findIndex(w => w.a || w.c);
+  const past = weeks.filter(w => !w.future);
+  const drawn = firstData < 0 ? [] : past.slice(firstData);
+  const max = Math.max(4, ...past.map(w => Math.max(w.a, w.c)));
+  const step = max <= 10 ? 2 : max <= 25 ? 5 : 10, top = Math.ceil(max / step) * step;
+  const x = i => m.l + (i / (weeks.length - 1)) * iw, y = v => m.t + ih - (v / top) * ih;
+  let g = "";
+  for (let v = 0; v <= top; v += step)
+    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${css(v ? "grid" : "border")}"/>
+          <text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  weeks.forEach((w, i) => { if (w.start.getDate() <= 7)
+    g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${w.start.toLocaleDateString(undefined, { month: "short" })}</text>`; });
+  const line = (k, c) => {
+    const pts = drawn.map((w, i) => `${x(i + firstData)},${y(w[k])}`).join(" ");
+    return `<polyline points="${pts}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+  };
+  wrap.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="Weekly checklists reporting cranes, by area">
+    ${g}${line("a", css("series-1"))}${line("c", css("series-2"))}
+    <line id="xh" y1="${m.t}" y2="${m.t + ih}" stroke="${css("text-secondary")}" stroke-dasharray="3 3" visibility="hidden"/>
+    <circle id="da" r="4" fill="${css("series-1")}" stroke="${css("surface-1")}" stroke-width="2" visibility="hidden"/>
+    <circle id="dc" r="4" fill="${css("series-2")}" stroke="${css("surface-1")}" stroke-width="2" visibility="hidden"/>
+    <rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" id="hit"/></svg>`;
+  const svg = wrap.querySelector("svg"), tip = document.getElementById("tip");
+  const show = (vis) => ["xh", "da", "dc"].forEach(id => svg.getElementById(id).setAttribute("visibility", vis));
+  svg.getElementById("hit").addEventListener("pointermove", e => {
+    const bx = svg.getBoundingClientRect();
+    const i = Math.round(((e.clientX - bx.left - m.l) / iw) * (weeks.length - 1));
+    const w = weeks[Math.max(Math.max(firstData, 0), Math.min(past.length - 1, i))];
+    if (!w) return;
+    const k = weeks.indexOf(w);
+    show("visible");
+    svg.getElementById("xh").setAttribute("x1", x(k)); svg.getElementById("xh").setAttribute("x2", x(k));
+    svg.getElementById("da").setAttribute("cx", x(k)); svg.getElementById("da").setAttribute("cy", y(w.a));
+    svg.getElementById("dc").setAttribute("cx", x(k)); svg.getElementById("dc").setAttribute("cy", y(w.c));
+    tip.innerHTML = `<b>Week of ${w.start.toLocaleDateString(undefined, { month: "short", day: "numeric" })}</b><br>
+      <span class="sw line" style="background:${css("series-1")}"></span>Acworth: ${w.a}<br>
+      <span class="sw line" style="background:${css("series-2")}"></span>Chattanooga: ${w.c}`;
+    tip.style.display = "block";
+    tip.style.left = Math.min(e.pageX + 12, window.scrollX + innerWidth - tip.offsetWidth - 8) + "px";
+    tip.style.top = e.pageY - tip.offsetHeight - 10 + "px";
+  });
+  svg.getElementById("hit").addEventListener("pointerleave", () => { show("hidden"); tip.style.display = "none"; });
+  document.getElementById("weekTable").innerHTML = `<table><thead><tr><th>Week of</th><th class="num">Acworth</th>
+    <th class="num">Chattanooga</th></tr></thead><tbody>${past.map(w => `<tr><td>${w.start.toLocaleDateString(undefined,
+    { month: "short", day: "numeric" })}</td><td class="num">${w.a}</td><td class="num">${w.c}</td></tr>`).join("")}</tbody></table>`;
+}
+
+// ---------- controls ----------
+document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".seg button").forEach(o => o.setAttribute("aria-pressed", o === b));
+  state.days = b.dataset.days === "season" ? "season" : +b.dataset.days;
+  render();
+}));
+
+function setMe(me) {
+  state.me = me;
+  if (meMarker) meMarker.remove();
+  if (me) {
+    meMarker = L.circleMarker([me.lat, me.lng], { radius: 7, color: "#ffffff", weight: 2,
+      fillColor: css("text-primary"), fillOpacity: 1 }).bindTooltip("You").addTo(map);
+    document.getElementById("locStatus").textContent = "Distances shown from your location.";
+    document.getElementById("locate").textContent = "Update my location";
+  }
+  render();
+}
+document.getElementById("locate").addEventListener("click", () => {
+  const st = document.getElementById("locStatus");
+  if (!navigator.geolocation) { st.textContent = "Location isn't available in this browser."; return; }
+  st.textContent = "Finding you…";
+  navigator.geolocation.getCurrentPosition(p => {
+    const me = { lat: +p.coords.latitude.toFixed(3), lng: +p.coords.longitude.toFixed(3) };
+    localStorage.setItem("craneMe", JSON.stringify(me));
+    setMe(me);
+  }, () => { st.textContent = "Couldn't get your location (permission denied or unavailable)."; },
+  { maximumAge: 10 * 60e3, timeout: 15e3 });
+});
+
+// ---------- load ----------
+fetch("data/sightings.json", { cache: "no-store" })
+  .then(r => r.ok ? r.json() : [])
+  .catch(() => [])
+  .then(data => {
+    state.data = data.filter(s => s.lat != null && s.date);
+    const latest = data.map(s => s.date).sort().pop();
+    document.getElementById("updated").textContent = data.length
+      ? `${data.length} checklists recorded · newest from ${fmtDate(latest)}` : "No sightings recorded yet.";
+    setMe(state.me);
+    renderChart();
+    addEventListener("resize", renderChart);
+  });
+</script>
+</body>
+</html>
