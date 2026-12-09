@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sandhill Crane sightings: Georgia, Tennessee &amp; Florida</title>
+<title>Sandhill Cranes: Chattanooga to Gainesville corridor</title>
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <style>
   :root {
@@ -14,10 +14,12 @@
     --grid: #ececea;
     --text-primary: #191919;
     --text-secondary: #666666;
-    --series-1: #257de0; /* watchpoint colors, in WATCHPOINTS order */
-    --series-2: #f47230;
-    --series-3: #00b894;
-    --series-4: #f2a600;
+    --corridor: #257de0;
+    --heat-1: #dcebfb; /* sequential: fewer → more checklists */
+    --heat-2: #a9cdf3;
+    --heat-3: #6aa9ec;
+    --heat-4: #257de0;
+    --heat-5: #0b4f9c;
     --age-1: #0b4f9c;    /* seen in the last 2 days */
     --age-2: #4f97e6;    /* 3-7 days */
     --age-3: #a9cdf3;    /* older */
@@ -32,10 +34,12 @@
       --grid: #262626;
       --text-primary: #efefef;
       --text-secondary: #9c9c9c;
-      --series-1: #338ced;
-      --series-2: #e76624;
-      --series-3: #00a888;
-      --series-4: #d28e05;
+      --corridor: #338ced;
+      --heat-1: #24507f;
+      --heat-2: #2f6cae;
+      --heat-3: #3f8ae0;
+      --heat-4: #7ab3f0;
+      --heat-5: #c2ddf8;
       --accent: #338ced;
     }
   }
@@ -79,7 +83,7 @@
 </head>
 <body>
 <main>
-  <h1>Sandhill Crane sightings</h1>
+  <h1>Sandhill Cranes: Chattanooga to Gainesville</h1>
   <div class="muted" id="updated">Loading sightings…</div>
 
   <section class="card hero" id="hero" aria-live="polite"></section>
@@ -101,18 +105,19 @@
       <span><span class="sw" style="background:var(--age-1)"></span>Last 2 days</span>
       <span><span class="sw" style="background:var(--age-2)"></span>3–7 days</span>
       <span><span class="sw" style="background:var(--age-3)"></span>Older</span>
-      <span>Circle size = flock size · dashed rings = 50 km watch areas</span>
+      <span>Circle size = flock size · shaded band = the corridor (31 mi either side of the line)</span>
     </div>
   </section>
 
   <section class="card">
-    <h2>This season, week by week</h2>
-    <div class="muted">Checklists reporting Sandhill Cranes per week (Oct–Apr)</div>
+    <h2>Down the corridor, week by week</h2>
+    <div class="muted">Checklists reporting Sandhill Cranes, by miles south of Chattanooga (Oct–Apr)</div>
     <div class="chart-wrap" id="chartWrap"></div>
-    <div class="legend" id="chartLegend"></div>
+    <div class="legend" id="heatLegend"></div>
     <details><summary>Show as table</summary><div id="weekTable"></div></details>
-    <p class="muted">History builds up from Dec 2026 onward; earlier weeks only include what eBird's
-      30-day feed still had when recording started. Past seasons will appear here once loaded.</p>
+    <p class="muted">Recording started Dec 8, 2026, so earlier weeks only include what eBird's 30-day
+      feed still had then. Before Dec 9 only four spots were watched (Chattanooga, Kennesaw State, Atlanta,
+      Gainesville), so blank rows in Middle and South Georgia before then mean "not searched", not "no cranes".</p>
   </section>
 
   <section class="card">
@@ -128,13 +133,17 @@
 <div class="tip" id="tip"></div>
 <script src="vendor/leaflet/leaflet.js"></script>
 <script>
-const WATCHPOINTS = [
-  // Keep in step with WATCHPOINTS in collect_sightings.py
-  { name: "Kennesaw State", lat: 34.038, lng: -84.584, cls: "series-1" },
-  { name: "Atlanta", lat: 33.749, lng: -84.388, cls: "series-2" },
-  { name: "Chattanooga", lat: 35.05, lng: -85.31, cls: "series-3" },
-  { name: "Univ. of Florida", lat: 29.644, lng: -82.356, cls: "series-4" },
-];
+// Keep in step with CORRIDOR_* in collect_sightings.py
+const CORRIDOR = { start: { lat: 35.05, lng: -85.31 }, end: { lat: 29.644, lng: -82.356 }, halfWidthKm: 50 };
+const BAND_MI = 50; // rows of the chart
+// Reference points for labels only ("near Macon"); approximate town centers
+const TOWNS = [
+  ["Chattanooga", 35.05, -85.31], ["Dalton", 34.77, -84.97], ["Cartersville", 34.17, -84.80],
+  ["Kennesaw", 34.02, -84.62], ["Atlanta", 33.75, -84.39], ["Griffin", 33.25, -84.26],
+  ["Macon", 32.84, -83.63], ["Perry", 32.46, -83.73], ["Cordele", 31.96, -83.78],
+  ["Tifton", 31.45, -83.51], ["Valdosta", 30.83, -83.28], ["Lake City", 30.19, -82.64],
+  ["Gainesville", 29.65, -82.32],
+].map(([name, lat, lng]) => ({ name, lat, lng }));
 const DAY = 864e5;
 const css = n => getComputedStyle(document.documentElement).getPropertyValue("--" + n).trim();
 const state = { days: 30, me: JSON.parse(localStorage.getItem("craneMe") || "null"), data: [] };
@@ -149,6 +158,17 @@ function distDir(a, b) {
   const deg = (Math.atan2(y, x) / r + 360) % 360;
   return { mi, dir: COMPASS[Math.round(deg / 22.5) % 16] };
 }
+
+// Flat projection, fine at this scale: miles along the corridor and off its center line
+const KX = 111.32 * Math.cos((CORRIDOR.start.lat + CORRIDOR.end.lat) / 2 * Math.PI / 180), KY = 110.57;
+function alongCorridor(p) {
+  const ax = CORRIDOR.start.lng * KX, ay = CORRIDOR.start.lat * KY, bx = CORRIDOR.end.lng * KX, by = CORRIDOR.end.lat * KY;
+  const px = p.lng * KX, py = p.lat * KY, L2 = (bx - ax) ** 2 + (by - ay) ** 2;
+  const t = ((px - ax) * (bx - ax) + (py - ay) * (by - ay)) / L2, tc = Math.max(0, Math.min(1, t));
+  return { mi: Math.max(0, t) * Math.sqrt(L2) / 1.609, offKm: Math.hypot(px - (ax + tc * (bx - ax)), py - (ay + tc * (by - ay))) };
+}
+const CORRIDOR_MI = alongCorridor(CORRIDOR.end).mi;
+const nearTown = p => TOWNS.reduce((best, t) => (d => d < best.d ? { t, d } : best)(distDir(p, t).mi), { d: Infinity }).t.name;
 
 // ---------- dates ----------
 const parseDate = s => s ? new Date(s.length > 10 ? s.replace(" ", "T") : s + "T12:00") : null;
@@ -168,10 +188,17 @@ const birds = c => c == null ? "Present (no count)" : c.toLocaleString() + (c ==
 const map = L.map("map", { scrollWheelZoom: false });
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
   { maxZoom: 15, attribution: "© OpenStreetMap" }).addTo(map);
-map.fitBounds(WATCHPOINTS.reduce((b, w) => b.extend(L.latLng(w.lat, w.lng).toBounds(100000)), L.latLngBounds([])),
-  { padding: [10, 10] });
-const rings = WATCHPOINTS.map(w => L.circle([w.lat, w.lng], { radius: 50000, color: css(w.cls), weight: 2,
-  dashArray: "5 6", fill: false }).bindTooltip(w.name).addTo(map));
+(() => { // corridor band: the center line widened by halfWidthKm, with rounded ends
+  const ax = CORRIDOR.start.lng * KX, ay = CORRIDOR.start.lat * KY, bx = CORRIDOR.end.lng * KX, by = CORRIDOR.end.lat * KY;
+  const ang = Math.atan2(by - ay, bx - ax), w = CORRIDOR.halfWidthKm, pts = [];
+  const arc = (cx, cy, from) => { for (let k = 0; k <= 12; k++) { const a = from + Math.PI * k / 12;
+    pts.push([(cy + w * Math.sin(a)) / KY, (cx + w * Math.cos(a)) / KX]); } };
+  arc(bx, by, ang - Math.PI / 2); arc(ax, ay, ang + Math.PI / 2);
+  const band = L.polygon(pts, { color: css("corridor"), weight: 1, dashArray: "5 6", fillOpacity: .06, interactive: false }).addTo(map);
+  L.polyline([[CORRIDOR.start.lat, CORRIDOR.start.lng], [CORRIDOR.end.lat, CORRIDOR.end.lng]],
+    { color: css("corridor"), weight: 1, opacity: .5, interactive: false }).addTo(map);
+  map.fitBounds(band.getBounds(), { padding: [6, 6] });
+})();
 const markers = L.layerGroup().addTo(map);
 let meMarker = null;
 
@@ -214,6 +241,7 @@ function renderMap(rows) {
     L.circleMarker([s.lat, s.lng], { radius: Math.min(r, 16), color: "#ffffff", weight: 1.5,
       fillColor: ageColor(s), fillOpacity: .9 })
       .bindPopup(`<b>${birds(s.count)}</b><br>${s.loc}<br>${fmtDate(s.date)} (${ago(s.date)})` +
+        `<br>Mile ${alongCorridor(s).mi.toFixed(0)} of ${CORRIDOR_MI.toFixed(0)} south of Chattanooga` +
         (state.me ? `<br>${distDir(state.me, s).mi.toFixed(0)} mi ${distDir(state.me, s).dir} of you` : "") +
         `<br><a href="https://ebird.org/checklist/${s.subId}" target="_blank" rel="noopener">eBird checklist</a>`)
       .addTo(markers);
@@ -223,77 +251,81 @@ function renderMap(rows) {
 function renderList(rows) {
   const el = document.getElementById("list");
   if (!rows.length) { el.innerHTML = '<div class="empty">No sightings in this time range.</div>'; return; }
-  el.innerHTML = `<table><thead><tr><th>When</th><th class="num">Birds</th><th>Where</th><th>Area</th>
+  el.innerHTML = `<table><thead><tr><th>When</th><th class="num">Birds</th><th>Where</th><th>Along corridor</th>
     ${state.me ? '<th class="num">From you</th>' : ""}</tr></thead><tbody>${rows.map(s => `<tr>
     <td>${fmtDate(s.date)}</td><td class="num">${s.count == null ? "–" : s.count.toLocaleString()}</td>
     <td><a href="https://ebird.org/checklist/${s.subId}" target="_blank" rel="noopener">${s.loc}</a></td>
-    <td>${s.zone}</td>
+    <td>mi ${alongCorridor(s).mi.toFixed(0)} · near ${nearTown(s)}</td>
     ${state.me ? `<td class="num">${(d => d.mi.toFixed(0) + " mi " + d.dir)(distDir(state.me, s))}</td>` : ""}</tr>`).join("")}
     </tbody></table>`;
 }
 
-// ---------- weekly season chart ----------
-function weekly() {
+// ---------- corridor × week heatmap ----------
+const wkLabel = d => d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
+
+function grid() {
   const now = new Date(), start = seasonStart(now);
   const first = new Date(start.getFullYear(), 9, 1), last = new Date(start.getFullYear() + 1, 3, 30); // Oct 1 – Apr 30
   const weeks = [];
-  for (let t = first; t <= last; t = new Date(t.getTime() + 7 * DAY))
-    weeks.push({ start: t, n: WATCHPOINTS.map(() => 0), future: t > now });
+  for (let t = first; t <= last; t = new Date(t.getTime() + 7 * DAY)) weeks.push({ start: t, future: t > now });
+  const bands = [];
+  for (let m = 0; m < CORRIDOR_MI; m += BAND_MI) {
+    const towns = TOWNS.filter(t => { const a = alongCorridor(t).mi; return a >= m && a < m + BAND_MI; }).map(t => t.name);
+    bands.push({ from: m, to: Math.min(m + BAND_MI, Math.ceil(CORRIDOR_MI)), towns });
+  }
+  const n = bands.map(() => weeks.map(() => 0));
   state.data.forEach(s => {
-    const i = Math.floor((parseDate(s.date) - first) / (7 * DAY)), z = WATCHPOINTS.findIndex(w => w.name === s.zone);
-    if (i >= 0 && i < weeks.length && z >= 0) weeks[i].n[z]++;
+    const i = Math.floor((parseDate(s.date) - first) / (7 * DAY));
+    const r = Math.min(bands.length - 1, Math.floor(alongCorridor(s).mi / BAND_MI));
+    if (i >= 0 && i < weeks.length) n[r][i]++;
   });
-  return weeks;
+  return { weeks, bands, n };
 }
 
-const wkLabel = d => d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
-
 function renderChart() {
-  const weeks = weekly(), wrap = document.getElementById("chartWrap");
-  const W = Math.max(wrap.clientWidth, 320), H = 220, m = { t: 12, r: 12, b: 26, l: 34 };
-  const iw = W - m.l - m.r, ih = H - m.t - m.b;
-  const firstData = weeks.findIndex(w => w.n.some(Boolean));
-  const past = weeks.filter(w => !w.future);
-  const drawn = firstData < 0 ? [] : past.slice(firstData);
-  const max = Math.max(4, ...past.flatMap(w => w.n));
-  const step = max <= 10 ? 2 : max <= 25 ? 5 : 10, top = Math.ceil(max / step) * step;
-  const x = i => m.l + (i / (weeks.length - 1)) * iw, y = v => m.t + ih - (v / top) * ih;
+  const { weeks, bands, n } = grid(), wrap = document.getElementById("chartWrap");
+  const W = Math.max(wrap.clientWidth, 320), labelW = W < 560 ? 92 : 150;
+  const m = { t: 6, r: 4, b: 22, l: labelW }, rowH = 26;
+  const iw = W - m.l - m.r, cw = iw / weeks.length, H = m.t + bands.length * rowH + m.b;
+  const max = Math.max(1, ...n.flat());
+  const steps = [1, 2, 3, 4, 5].map(k => Math.max(1, Math.round(max * k / 5)));
+  const heat = v => css("heat-" + (steps.findIndex(t => v <= t) + 1));
   let g = "";
-  for (let v = 0; v <= top; v += step)
-    g += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${css(v ? "grid" : "border")}"/>
-          <text x="${m.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
-  weeks.forEach((w, i) => { if (w.start.getDate() <= 7)
-    g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle">${w.start.toLocaleDateString(undefined, { month: "short" })}</text>`; });
-  const lines = WATCHPOINTS.map((wp, z) => `<polyline points="${drawn.map((w, i) => `${x(i + firstData)},${y(w.n[z])}`).join(" ")}"
-    fill="none" stroke="${css(wp.cls)}" stroke-width="2" stroke-linejoin="round"/>`).join("");
-  const dots = WATCHPOINTS.map((wp, z) => `<circle class="dot" data-z="${z}" r="4" fill="${css(wp.cls)}"
-    stroke="${css("surface-1")}" stroke-width="2" visibility="hidden"/>`).join("");
-  wrap.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="Weekly checklists reporting cranes, by area">
-    ${g}${lines}<line id="xh" y1="${m.t}" y2="${m.t + ih}" stroke="${css("text-secondary")}" stroke-dasharray="3 3" visibility="hidden"/>
-    ${dots}<rect x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent" id="hit"/></svg>`;
-  const svg = wrap.querySelector("svg"), tip = document.getElementById("tip"), xh = svg.getElementById("xh");
-  const marks = [xh, ...svg.querySelectorAll(".dot")];
-  svg.getElementById("hit").addEventListener("pointermove", e => {
-    if (firstData < 0) return;
-    const bx = svg.getBoundingClientRect();
-    const k = Math.max(firstData, Math.min(past.length - 1, Math.round(((e.clientX - bx.left - m.l) / iw) * (weeks.length - 1))));
-    const w = weeks[k];
-    marks.forEach(el => el.setAttribute("visibility", "visible"));
-    xh.setAttribute("x1", x(k)); xh.setAttribute("x2", x(k));
-    svg.querySelectorAll(".dot").forEach(d => { d.setAttribute("cx", x(k)); d.setAttribute("cy", y(w.n[d.dataset.z])); });
-    tip.innerHTML = `<b>Week of ${wkLabel(w.start)}</b>` + WATCHPOINTS.map((wp, z) =>
-      `<br><span class="sw line" style="background:${css(wp.cls)}"></span>${wp.name}: ${w.n[z]}`).join("");
-    tip.style.display = "block";
-    tip.style.left = Math.min(e.pageX + 12, window.scrollX + innerWidth - tip.offsetWidth - 8) + "px";
-    tip.style.top = e.pageY - tip.offsetHeight - 10 + "px";
+  bands.forEach((b, r) => {
+    const y = m.t + r * rowH;
+    g += `<text x="${m.l - 8}" y="${y + rowH / 2 + 4}" text-anchor="end">${W < 560 ? `mi ${b.from}–${b.to}`
+      : `${b.towns[0] || "—"} · ${b.from}–${b.to}`}</text>`;
+    weeks.forEach((w, i) => {
+      const v = n[r][i], x = m.l + i * cw;
+      g += `<rect x="${x + 1}" y="${y + 1}" width="${Math.max(cw - 2, 1)}" height="${rowH - 2}" rx="2"
+        fill="${w.future ? "transparent" : v ? heat(v) : css("grid")}" data-r="${r}" data-i="${i}"/>`;
+    });
   });
-  svg.getElementById("hit").addEventListener("pointerleave", () => {
-    marks.forEach(el => el.setAttribute("visibility", "hidden")); tip.style.display = "none"; });
-  document.getElementById("chartLegend").innerHTML = WATCHPOINTS.map(wp =>
-    `<span><span class="sw line" style="background:var(--${wp.cls})"></span>${wp.name}</span>`).join("");
-  document.getElementById("weekTable").innerHTML = `<table><thead><tr><th>Week of</th>${WATCHPOINTS.map(wp =>
-    `<th class="num">${wp.name}</th>`).join("")}</tr></thead><tbody>${past.map(w => `<tr><td>${wkLabel(w.start)}</td>${
-    w.n.map(v => `<td class="num">${v}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+  weeks.forEach((w, i) => { if (w.start.getDate() <= 7)
+    g += `<text x="${m.l + i * cw}" y="${H - 6}">${w.start.toLocaleDateString(undefined, { month: "short" })}</text>`; });
+  wrap.innerHTML = `<svg width="${W}" height="${H}" role="img"
+    aria-label="Checklists reporting cranes by week and by distance south along the corridor">${g}</svg>`;
+  const tip = document.getElementById("tip");
+  wrap.querySelectorAll("rect[data-r]").forEach(el => {
+    const r = +el.dataset.r, i = +el.dataset.i, w = weeks[i], b = bands[r];
+    if (w.future) return;
+    el.addEventListener("pointerenter", () => el.setAttribute("stroke", css("text-primary")));
+    el.addEventListener("pointermove", e => {
+      tip.innerHTML = `<b>Week of ${wkLabel(w.start)}</b><br>Miles ${b.from}–${b.to}${b.towns.length ? " (" + b.towns.join(", ") + ")" : ""}
+        <br>${n[r][i]} checklist${n[r][i] === 1 ? "" : "s"}`;
+      tip.style.display = "block";
+      tip.style.left = Math.min(e.pageX + 12, window.scrollX + innerWidth - tip.offsetWidth - 8) + "px";
+      tip.style.top = e.pageY - tip.offsetHeight - 10 + "px";
+    });
+    el.addEventListener("pointerleave", () => { el.removeAttribute("stroke"); tip.style.display = "none"; });
+  });
+  const ranges = steps.map((t, k) => [k ? steps[k - 1] + 1 : 1, t]).filter(([a, b], k) => a <= b && (k === 0 || steps[k] !== steps[k - 1]));
+  document.getElementById("heatLegend").innerHTML = `<span><span class="sw" style="border-radius:2px;background:${css("grid")}"></span>None</span>` +
+    ranges.map(([a, b]) => `<span><span class="sw" style="border-radius:2px;background:${heat(b)}"></span>${a === b ? a : a + "–" + b}</span>`).join("");
+  const past = weeks.map((w, i) => [w, i]).filter(([w]) => !w.future);
+  document.getElementById("weekTable").innerHTML = `<table><thead><tr><th>Week of</th>${bands.map(b =>
+    `<th class="num">mi ${b.from}–${b.to}</th>`).join("")}</tr></thead><tbody>${past.map(([w, i]) =>
+    `<tr><td>${wkLabel(w.start)}</td>${bands.map((b, r) => `<td class="num">${n[r][i]}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
 }
 
 // ---------- controls ----------
@@ -331,7 +363,7 @@ fetch("data/sightings.json", { cache: "no-store" })
   .then(r => r.ok ? r.json() : [])
   .catch(() => [])
   .then(data => {
-    state.data = data.filter(s => s.lat != null && s.date);
+    state.data = data.filter(s => s.lat != null && s.date && alongCorridor(s).offKm <= CORRIDOR.halfWidthKm);
     const latest = data.map(s => s.date).sort().pop();
     document.getElementById("updated").textContent = data.length
       ? `${data.length} checklists recorded · newest from ${fmtDate(latest)}` : "No sightings recorded yet.";
