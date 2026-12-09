@@ -1782,6 +1782,15 @@
   "lng": -84.6928
  },
  {
+  "subId": "S416018213",
+  "zone": "Atlanta",
+  "date": "2026-12-08 16:15",
+  "count": 50,
+  "loc": "Yard at Fountain Head, PTC",
+  "lat": 33.3941,
+  "lng": -84.5613
+ },
+ {
   "subId": "S415978828",
   "zone": "Atlanta",
   "date": "2026-12-08 16:42",
