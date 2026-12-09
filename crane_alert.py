@@ -26,9 +26,13 @@ HOME = (float(HOME_LAT), float(HOME_LNG)) if HOME_LAT and HOME_LNG else None
 ASSUMED_SPEED_MPH = 40
 
 # Watchpoints along the I-75 flyway (50 km is the eBird API max radius)
+# High-priority alerts come from the first watchpoint. Circles may overlap
+# (Kennesaw State and Atlanta do); a checklist is filed under the nearest one.
 WATCHPOINTS = [
-    {"name": "Acworth", "lat": 34.07, "lng": -84.68, "dist": 50},
-    {"name": "Chattanooga / I-75 North", "lat": 35.05, "lng": -85.31, "dist": 50},
+    {"name": "Kennesaw State", "lat": 34.038, "lng": -84.584, "dist": 50},
+    {"name": "Atlanta", "lat": 33.749, "lng": -84.388, "dist": 50},
+    {"name": "Chattanooga", "lat": 35.05, "lng": -85.31, "dist": 50},
+    {"name": "Univ. of Florida", "lat": 29.644, "lng": -82.356, "dist": 50},
 ]
 
 
@@ -51,6 +55,10 @@ def parse_obs_date(obs: dict) -> datetime | None:
     return None
 
 
+def nearest_watchpoint(lat: float, lng: float) -> str:
+    return min(WATCHPOINTS, key=lambda w: distance_and_bearing(w["lat"], w["lng"], lat, lng)[0])["name"]
+
+
 def record_sightings(new: list[tuple[str, dict]]) -> int:
     """Merge observations into the website's data file, keyed by checklist.
 
@@ -64,6 +72,7 @@ def record_sightings(new: list[tuple[str, dict]]) -> int:
         sub_id = obs.get("subId")
         if not sub_id or "lat" not in obs:
             continue
+        zone = nearest_watchpoint(obs["lat"], obs["lng"])
         if sub_id not in by_id:
             added += 1
         by_id[sub_id] = {
@@ -156,7 +165,7 @@ def send_alert(obs: dict, zone_name: str) -> None:
 
     headers = {
         "Title": title,
-        "Priority": "high" if zone_name == "Acworth" else "default",
+        "Priority": "high" if zone_name == WATCHPOINTS[0]["name"] else "default",
         "Tags": "bird",
     }
     if checklist_url:
