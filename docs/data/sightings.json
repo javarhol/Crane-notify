@@ -1746,6 +1746,15 @@
   "lng": -84.8197
  },
  {
+  "subId": "S416187442",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-08 13:26",
+  "count": 28,
+  "loc": "Marr Harbor, Gainesville (Private Residence)",
+  "lat": 29.6482,
+  "lng": -82.4347
+ },
+ {
   "subId": "S415952935",
   "zone": "Chattanooga",
   "date": "2026-12-08 13:42",
@@ -1852,6 +1861,15 @@
   "loc": "Watermelon Pond (boat launch area)",
   "lat": 29.5561,
   "lng": -82.6064
+ },
+ {
+  "subId": "S416183675",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 09:00",
+  "count": 8,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
  },
  {
   "subId": "S416138285",
