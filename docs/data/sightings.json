@@ -1836,6 +1836,15 @@
   "lng": -82.444
  },
  {
+  "subId": "S416179838",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 08:21",
+  "count": 2,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
   "subId": "S416089990",
   "zone": "Univ. of Florida",
   "date": "2026-12-09 08:32",
@@ -1843,6 +1852,15 @@
   "loc": "Watermelon Pond (boat launch area)",
   "lat": 29.5561,
   "lng": -82.6064
+ },
+ {
+  "subId": "S416138285",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 09:43",
+  "count": 2,
+  "loc": "San Felasco Hammock Preserve SP",
+  "lat": 29.7392,
+  "lng": -82.4463
  },
  {
   "subId": "S416111062",
@@ -1899,6 +1917,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S416137730",
+  "zone": "Atlanta",
+  "date": "2026-12-09 11:52",
+  "count": 1,
+  "loc": "Lambert-Sewell Property, DeKalb County",
+  "lat": 33.8684,
+  "lng": -84.2014
+ },
+ {
   "subId": "S416126603",
   "zone": "Chattanooga",
   "date": "2026-12-09 12:12",
@@ -1906,5 +1933,68 @@
   "loc": "6601\u20136603 Blythe Ferry Ln, Birchwood US-TN 35.40926, -85.00862",
   "lat": 35.4093,
   "lng": -85.0086
+ },
+ {
+  "subId": "S416134363",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 12:23",
+  "count": 2,
+  "loc": "Heagy Burry Park",
+  "lat": 29.427,
+  "lng": -82.2082
+ },
+ {
+  "subId": "S416130414",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 12:45",
+  "count": 30,
+  "loc": "Chickamauga Lake--Blythe Ferry Boat Ramp",
+  "lat": 35.4095,
+  "lng": -85.0088
+ },
+ {
+  "subId": "S416134296",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 13:33",
+  "count": 150,
+  "loc": "Blythe Ferry Ln. Bridge",
+  "lat": 35.3439,
+  "lng": -84.9365
+ },
+ {
+  "subId": "S416154754",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 15:31",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S416155058",
+  "zone": "Chattanooga",
+  "date": "2026-12-09 15:44",
+  "count": 240,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416159476",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 15:45",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S416170495",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-09 16:30",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
