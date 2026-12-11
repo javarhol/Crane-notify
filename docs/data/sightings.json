@@ -2124,6 +2124,15 @@
   "lng": -84.6256
  },
  {
+  "subId": "S416375241",
+  "zone": "Atlanta",
+  "date": "2026-12-10 10:00",
+  "count": 50,
+  "loc": "Jimbo's wildlife habitat",
+  "lat": 33.8941,
+  "lng": -84.3752
+ },
+ {
   "subId": "S416276203",
   "zone": "Kennesaw State",
   "date": "2026-12-10 10:18",
