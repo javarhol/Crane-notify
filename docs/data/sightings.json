@@ -522,6 +522,15 @@
   "lng": -84.6763
  },
  {
+  "subId": "S416321657",
+  "zone": "Chattanooga",
+  "date": "2026-11-24 12:28",
+  "count": 25,
+  "loc": "Woodpecker Hill",
+  "lat": 35.0725,
+  "lng": -84.9751
+ },
+ {
   "subId": "S413106628",
   "zone": "Chattanooga",
   "date": "2026-11-25 08:12",
@@ -2145,7 +2154,7 @@
   "subId": "S416273961",
   "zone": "Atlanta",
   "date": "2026-12-10 10:49",
-  "count": 165,
+  "count": 250,
   "loc": "Clyde Shepherd Nature Preserve",
   "lat": 33.8063,
   "lng": -84.2843
@@ -2185,5 +2194,140 @@
   "loc": "Arrow Creek Park",
   "lat": 33.8709,
   "lng": -84.2953
+ },
+ {
+  "subId": "S416297267",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 12:55",
+  "count": 53,
+  "loc": "5343 Northwest 35th Drive, Gainesville, Florida, US (29.704, -82.376)",
+  "lat": 29.7044,
+  "lng": -82.3759
+ },
+ {
+  "subId": "S416305708",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 13:35",
+  "count": 2,
+  "loc": "Marjorie A. Hoy Memorial Park at Orange Lake Overlook",
+  "lat": 29.4389,
+  "lng": -82.2181
+ },
+ {
+  "subId": "S416310185",
+  "zone": "Chattanooga",
+  "date": "2026-12-10 13:45",
+  "count": 16,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
+ },
+ {
+  "subId": "S416303955",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 13:54",
+  "count": 4,
+  "loc": "University of Florida, Gainesville US-FL (29.6348,-82.3535)",
+  "lat": 29.6348,
+  "lng": -82.3535
+ },
+ {
+  "subId": "S416345794",
+  "zone": "Kennesaw State",
+  "date": "2026-12-10 14:15",
+  "count": 100,
+  "loc": "Cottages of Roswell",
+  "lat": 34.0455,
+  "lng": -84.3644
+ },
+ {
+  "subId": "S416310142",
+  "zone": "Kennesaw State",
+  "date": "2026-12-10 14:23",
+  "count": 24,
+  "loc": "Sweet Apple Park",
+  "lat": 34.0699,
+  "lng": -84.3628
+ },
+ {
+  "subId": "S416309973",
+  "zone": "Kennesaw State",
+  "date": "2026-12-10 14:27",
+  "count": 50,
+  "loc": "Home",
+  "lat": 34.225,
+  "lng": -84.5059
+ },
+ {
+  "subId": "S416328981",
+  "zone": "Atlanta",
+  "date": "2026-12-10 14:29",
+  "count": 20,
+  "loc": "Murphey Candler Park",
+  "lat": 33.9102,
+  "lng": -84.3223
+ },
+ {
+  "subId": "S416310099",
+  "zone": "Atlanta",
+  "date": "2026-12-10 14:32",
+  "count": 40,
+  "loc": "Dyson Dr.",
+  "lat": 33.7793,
+  "lng": -84.3151
+ },
+ {
+  "subId": "S416335662",
+  "zone": "Kennesaw State",
+  "date": "2026-12-10 14:45",
+  "count": 65,
+  "loc": "Mountain Trace",
+  "lat": 34.0247,
+  "lng": -84.4097
+ },
+ {
+  "subId": "S416322764",
+  "zone": "Atlanta",
+  "date": "2026-12-10 15:14",
+  "count": 20,
+  "loc": "Kodiak Garden",
+  "lat": 33.8333,
+  "lng": -84.2981
+ },
+ {
+  "subId": "S416334362",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 15:17",
+  "count": 18,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S416316965",
+  "zone": "Atlanta",
+  "date": "2026-12-10 15:22",
+  "count": null,
+  "loc": "Diamond Head Cir",
+  "lat": 33.823,
+  "lng": -84.2791
+ },
+ {
+  "subId": "S416335499",
+  "zone": "Chattanooga",
+  "date": "2026-12-10 15:30",
+  "count": 300,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416342292",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 17:35",
+  "count": 3,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
  }
 ]
