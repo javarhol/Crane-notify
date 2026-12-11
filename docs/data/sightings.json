@@ -2356,5 +2356,95 @@
   "loc": "Paynes Prairie Preserve SP--La Chua Trail",
   "lat": 29.6069,
   "lng": -82.3031
+ },
+ {
+  "subId": "S416436053",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 06:56",
+  "count": 5,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S416445612",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 07:57",
+  "count": 5,
+  "loc": "Pithlachocco Trail East",
+  "lat": 29.6612,
+  "lng": -82.2542
+ },
+ {
+  "subId": "S416445347",
+  "zone": "Chattanooga",
+  "date": "2026-12-11 08:29",
+  "count": 200,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416468558",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 09:00",
+  "count": 3,
+  "loc": "Newnans Lake SF--East Trail (Pithlachocco Trail)",
+  "lat": 29.6612,
+  "lng": -82.2545
+ },
+ {
+  "subId": "S416438196",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 09:04",
+  "count": 2,
+  "loc": "Horseshoe Pond, Newberry US-FL 29.57649, -82.60926",
+  "lat": 29.5765,
+  "lng": -82.6093
+ },
+ {
+  "subId": "S416452490",
+  "zone": "Chattanooga",
+  "date": "2026-12-11 10:15",
+  "count": 4,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
+ },
+ {
+  "subId": "S416479269",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 11:44",
+  "count": 1,
+  "loc": "3225 NW 108th Blvd, Gainesville US-FL 29.68350, -82.45663",
+  "lat": 29.6835,
+  "lng": -82.4566
+ },
+ {
+  "subId": "S416477338",
+  "zone": "Atlanta",
+  "date": "2026-12-11 11:54",
+  "count": 40,
+  "loc": "Panola Mountain SP--Alexander Lakes Area",
+  "lat": 33.633,
+  "lng": -84.1478
+ },
+ {
+  "subId": "S416476452",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 12:10",
+  "count": 5,
+  "loc": "Rowan house",
+  "lat": 29.672,
+  "lng": -82.3047
+ },
+ {
+  "subId": "S416478035",
+  "zone": "Kennesaw State",
+  "date": "2026-12-11 12:41",
+  "count": 18,
+  "loc": "310 Summerstone Ct, Canton US-GA (34.1776,-84.5748)",
+  "lat": 34.1776,
+  "lng": -84.5748
  }
 ]
