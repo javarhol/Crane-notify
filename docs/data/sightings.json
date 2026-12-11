@@ -2115,6 +2115,15 @@
   "lng": -82.3062
  },
  {
+  "subId": "S416363228",
+  "zone": "Kennesaw State",
+  "date": "2026-12-10 09:48",
+  "count": 88,
+  "loc": "West Cobb Funeral Home",
+  "lat": 33.9011,
+  "lng": -84.6256
+ },
+ {
   "subId": "S416276203",
   "zone": "Kennesaw State",
   "date": "2026-12-10 10:18",
@@ -2320,6 +2329,15 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S416354783",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 17:30",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
  },
  {
   "subId": "S416342292",
