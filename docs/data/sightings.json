@@ -2446,5 +2446,68 @@
   "loc": "310 Summerstone Ct, Canton US-GA (34.1776,-84.5748)",
   "lat": 34.1776,
   "lng": -84.5748
+ },
+ {
+  "subId": "S416490656",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 13:30",
+  "count": 6,
+  "loc": "Casa de las numerosas tortugas",
+  "lat": 29.6168,
+  "lng": -82.4491
+ },
+ {
+  "subId": "S416492990",
+  "zone": "Atlanta",
+  "date": "2026-12-11 13:46",
+  "count": 3,
+  "loc": "Lake Horton",
+  "lat": 33.3251,
+  "lng": -84.4161
+ },
+ {
+  "subId": "S416511023",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 13:59",
+  "count": 8,
+  "loc": "Smith Lake Preserve",
+  "lat": 29.8052,
+  "lng": -81.9308
+ },
+ {
+  "subId": "S416493152",
+  "zone": "Atlanta",
+  "date": "2026-12-11 14:14",
+  "count": 45,
+  "loc": "Suburban Backyard",
+  "lat": 33.6797,
+  "lng": -84.4649
+ },
+ {
+  "subId": "S416501467",
+  "zone": "Kennesaw State",
+  "date": "2026-12-11 14:42",
+  "count": 10,
+  "loc": "My neighborhood",
+  "lat": 33.8542,
+  "lng": -84.6625
+ },
+ {
+  "subId": "S416526010",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 16:04",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S416523042",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-11 16:54",
+  "count": 50,
+  "loc": "Yardbirds Extension - cul de sac",
+  "lat": 29.6651,
+  "lng": -82.4049
  }
 ]
