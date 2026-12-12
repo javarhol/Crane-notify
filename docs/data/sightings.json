@@ -2196,6 +2196,15 @@
   "lng": -84.7054
  },
  {
+  "subId": "S416646611",
+  "zone": "Chattanooga",
+  "date": "2026-12-10 11:14",
+  "count": 25,
+  "loc": "139\u2013147 NW Paul Huff Pkwy, Cleveland US-TN (35.2022,-84.8474)",
+  "lat": 35.2022,
+  "lng": -84.8474
+ },
+ {
   "subId": "S416277933",
   "zone": "Atlanta",
   "date": "2026-12-10 11:19",
@@ -2518,5 +2527,113 @@
   "loc": "Yardbirds Extension - cul de sac",
   "lat": 29.6651,
   "lng": -82.4049
+ },
+ {
+  "subId": "S416675586",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 07:49",
+  "count": 11,
+  "loc": "Standifer Gap Marsh",
+  "lat": 35.0645,
+  "lng": -85.1661
+ },
+ {
+  "subId": "S416663252",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 08:27",
+  "count": 7,
+  "loc": "Paynes Prairie Preserve State Park",
+  "lat": 29.5822,
+  "lng": -82.3076
+ },
+ {
+  "subId": "S416695319",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 08:34",
+  "count": 32,
+  "loc": "Paynes Prairie - Cones Dike",
+  "lat": 29.5782,
+  "lng": -82.2656
+ },
+ {
+  "subId": "S416670106",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 08:42",
+  "count": null,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S416660794",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 08:48",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61902, -82.32628",
+  "lat": 29.619,
+  "lng": -82.3263
+ },
+ {
+  "subId": "S416689587",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 08:59",
+  "count": 2,
+  "loc": "Newnans Lake SF--West Trail",
+  "lat": 29.6638,
+  "lng": -82.2523
+ },
+ {
+  "subId": "S416676474",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 10:02",
+  "count": 400,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416687273",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 10:21",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S416699769",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 10:38",
+  "count": 6,
+  "loc": "Booker T. Boat Ramp and Gull Platform",
+  "lat": 35.1093,
+  "lng": -85.1823
+ },
+ {
+  "subId": "S416697439",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 11:10",
+  "count": 20,
+  "loc": "Boulware Springs Park",
+  "lat": 29.6221,
+  "lng": -82.308
+ },
+ {
+  "subId": "S416697932",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 11:35",
+  "count": 1,
+  "loc": "Booker T Washington",
+  "lat": 35.1141,
+  "lng": -85.1728
+ },
+ {
+  "subId": "S416701274",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 11:44",
+  "count": 2,
+  "loc": "32609, Gainesville US-FL (29.6685,-82.2563)",
+  "lat": 29.6685,
+  "lng": -82.2563
  }
 ]
