@@ -2610,6 +2610,15 @@
   "lng": -85.1823
  },
  {
+  "subId": "S416796030",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 10:47",
+  "count": 2,
+  "loc": "Buck Bay Flatwoods Preserve",
+  "lat": 29.7133,
+  "lng": -82.2804
+ },
+ {
   "subId": "S416697439",
   "zone": "Univ. of Florida",
   "date": "2026-12-12 11:10",
@@ -2646,6 +2655,15 @@
   "lng": -82.3043
  },
  {
+  "subId": "S416811419",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 13:45",
+  "count": 25,
+  "loc": "Retirement Home for Horses",
+  "lat": 29.8356,
+  "lng": -82.5206
+ },
+ {
   "subId": "S416725380",
   "zone": "Chattanooga",
   "date": "2026-12-12 14:03",
@@ -2664,6 +2682,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S416809907",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 14:27",
+  "count": 2,
+  "loc": "9263\u20139513 SW 250th St, Newberry US-FL 29.56618, -82.60621",
+  "lat": 29.5662,
+  "lng": -82.6062
+ },
+ {
   "subId": "S416736897",
   "zone": "Univ. of Florida",
   "date": "2026-12-12 14:37",
@@ -2680,6 +2707,15 @@
   "loc": "Tuscawilla Prairie",
   "lat": 29.5003,
   "lng": -82.2685
+ },
+ {
+  "subId": "S416811134",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 15:45",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  },
  {
   "subId": "S416763535",
