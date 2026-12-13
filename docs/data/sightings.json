@@ -2511,6 +2511,15 @@
   "lng": -84.6625
  },
  {
+  "subId": "S416923429",
+  "zone": "Kennesaw State",
+  "date": "2026-12-11 15:09",
+  "count": 25,
+  "loc": "Dogwood Golf Club, Austell US-GA 33.85116, -84.63117",
+  "lat": 33.8512,
+  "lng": -84.6312
+ },
+ {
   "subId": "S416526010",
   "zone": "Univ. of Florida",
   "date": "2026-12-11 16:04",
@@ -2761,5 +2770,113 @@
   "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
   "lat": 29.5741,
   "lng": -82.335
+ },
+ {
+  "subId": "S416921638",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 07:03",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62015, -82.32824",
+  "lat": 29.6201,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S416944854",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 07:19",
+  "count": 8,
+  "loc": "Watermelon Pond WEA",
+  "lat": 29.5804,
+  "lng": -82.6071
+ },
+ {
+  "subId": "S416877111",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 07:27",
+  "count": 12,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S416886613",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 07:37",
+  "count": 4,
+  "loc": "Gainesville-Hawthorne State Trail, MM2.0-5.0",
+  "lat": 29.6078,
+  "lng": -82.2892
+ },
+ {
+  "subId": "S416930435",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 08:02",
+  "count": 2,
+  "loc": "Black Lake Preserve",
+  "lat": 29.7136,
+  "lng": -82.0833
+ },
+ {
+  "subId": "S416935602",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 08:39",
+  "count": 2,
+  "loc": "Gainesville-Hawthorne State Trail, Gainesville, Florida, US (29.622, -82.308)",
+  "lat": 29.6224,
+  "lng": -82.3085
+ },
+ {
+  "subId": "S416932599",
+  "zone": "Chattanooga",
+  "date": "2026-12-13 09:50",
+  "count": 600,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416951590",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 10:22",
+  "count": 8,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S416950799",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 10:38",
+  "count": 2,
+  "loc": "Lake Lochloosa Boat Ramp",
+  "lat": 29.5171,
+  "lng": -82.1038
+ },
+ {
+  "subId": "S416957752",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 10:44",
+  "count": 2,
+  "loc": "Hague Dairy (UF Dairy Unit)",
+  "lat": 29.7786,
+  "lng": -82.4163
+ },
+ {
+  "subId": "S416968669",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 11:57",
+  "count": 2,
+  "loc": "5759 Avenue F, McIntosh US-FL 29.45017, -82.21866",
+  "lat": 29.4502,
+  "lng": -82.2187
+ },
+ {
+  "subId": "S416960872",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 12:19",
+  "count": 1,
+  "loc": "9350 Florida 121, Williston, Florida, US (29.47, -82.415)",
+  "lat": 29.4699,
+  "lng": -82.4149
  }
 ]
