@@ -2635,5 +2635,86 @@
   "loc": "32609, Gainesville US-FL (29.6685,-82.2563)",
   "lat": 29.6685,
   "lng": -82.2563
+ },
+ {
+  "subId": "S416767943",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 12:22",
+  "count": 2,
+  "loc": "La Chua Trail, Gainesville, Florida, US (29.61, -82.304)",
+  "lat": 29.6096,
+  "lng": -82.3043
+ },
+ {
+  "subId": "S416725380",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 14:03",
+  "count": 62,
+  "loc": "Blythe Ferry Ln. Bridge",
+  "lat": 35.3439,
+  "lng": -84.9365
+ },
+ {
+  "subId": "S416766099",
+  "zone": "Chattanooga",
+  "date": "2026-12-12 14:27",
+  "count": 2000,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S416736897",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 14:37",
+  "count": 8,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S416749740",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 15:29",
+  "count": 3,
+  "loc": "Tuscawilla Prairie",
+  "lat": 29.5003,
+  "lng": -82.2685
+ },
+ {
+  "subId": "S416763535",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 15:57",
+  "count": null,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S416769545",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 16:48",
+  "count": 2,
+  "loc": "Casa de las numerosas tortugas",
+  "lat": 29.6168,
+  "lng": -82.4491
+ },
+ {
+  "subId": "S416769499",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 16:56",
+  "count": 1,
+  "loc": "Heagy Burry Park",
+  "lat": 29.427,
+  "lng": -82.2082
+ },
+ {
+  "subId": "S416765553",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 16:59",
+  "count": 35,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
  }
 ]
