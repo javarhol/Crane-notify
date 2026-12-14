@@ -2826,6 +2826,15 @@
   "lng": -82.3085
  },
  {
+  "subId": "S417034699",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 09:36",
+  "count": 37,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
   "subId": "S416932599",
   "zone": "Chattanooga",
   "date": "2026-12-13 09:50",
@@ -2862,6 +2871,15 @@
   "lng": -82.4163
  },
  {
+  "subId": "S416984196",
+  "zone": "Chattanooga",
+  "date": "2026-12-13 11:20",
+  "count": 4,
+  "loc": "Chickamauga Lake--Blythe Ferry Boat Ramp",
+  "lat": 35.4095,
+  "lng": -85.0088
+ },
+ {
   "subId": "S416968669",
   "zone": "Univ. of Florida",
   "date": "2026-12-13 11:57",
@@ -2878,5 +2896,77 @@
   "loc": "9350 Florida 121, Williston, Florida, US (29.47, -82.415)",
   "lat": 29.4699,
   "lng": -82.4149
+ },
+ {
+  "subId": "S417025582",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 14:26",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--Lake Wauberg",
+  "lat": 29.5309,
+  "lng": -82.2982
+ },
+ {
+  "subId": "S417007523",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 15:43",
+  "count": 3,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S417015313",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 15:43",
+  "count": 20,
+  "loc": "University of Florida--Beef Teaching Unit",
+  "lat": 29.6175,
+  "lng": -82.3551
+ },
+ {
+  "subId": "S417013817",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 16:11",
+  "count": 10,
+  "loc": "2985 CR-318, Citra US-FL 29.41092, -82.17714",
+  "lat": 29.4109,
+  "lng": -82.1771
+ },
+ {
+  "subId": "S417016223",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 16:21",
+  "count": 2,
+  "loc": "Deerhaven Biomass plant pond",
+  "lat": 29.7614,
+  "lng": -82.3975
+ },
+ {
+  "subId": "S417027056",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 16:45",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417036645",
+  "zone": "Chattanooga",
+  "date": "2026-12-13 17:05",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S417030117",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-13 17:11",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
  }
 ]
