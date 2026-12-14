@@ -2835,6 +2835,15 @@
   "lng": -81.9619
  },
  {
+  "subId": "S417154382",
+  "zone": "Chattanooga",
+  "date": "2026-12-13 09:39",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge--Hiwassee Island",
+  "lat": 35.4149,
+  "lng": -85.0006
+ },
+ {
   "subId": "S416932599",
   "zone": "Chattanooga",
   "date": "2026-12-13 09:50",
@@ -2977,5 +2986,14 @@
   "loc": "Paynes Prairie Preserve SP--La Chua Trail",
   "lat": 29.6069,
   "lng": -82.3031
+ },
+ {
+  "subId": "S417127045",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-14 07:31",
+  "count": 2,
+  "loc": "Moccasin Pond (private)",
+  "lat": 29.6456,
+  "lng": -82.2495
  }
 ]
