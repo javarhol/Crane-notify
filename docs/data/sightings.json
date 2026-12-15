@@ -3004,5 +3004,104 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S417317522",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 07:01",
+  "count": 8,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S417315997",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 07:21",
+  "count": 3,
+  "loc": "Turkey Creek Preserve",
+  "lat": 29.7395,
+  "lng": -82.4103
+ },
+ {
+  "subId": "S417307855",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 08:09",
+  "count": null,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S417345998",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 08:20",
+  "count": 70,
+  "loc": "RF (NO PUBLIC ACCESS)",
+  "lat": 29.4116,
+  "lng": -82.2018
+ },
+ {
+  "subId": "S417341483",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 08:24",
+  "count": 11,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417323922",
+  "zone": "Chattanooga",
+  "date": "2026-12-15 08:39",
+  "count": 3,
+  "loc": "DeFriese Road",
+  "lat": 35.3584,
+  "lng": -84.9863
+ },
+ {
+  "subId": "S417339234",
+  "zone": "Kennesaw State",
+  "date": "2026-12-15 10:07",
+  "count": 70,
+  "loc": "Etowah River Park",
+  "lat": 34.2462,
+  "lng": -84.4766
+ },
+ {
+  "subId": "S417330960",
+  "zone": "Kennesaw State",
+  "date": "2026-12-15 11:01",
+  "count": 6,
+  "loc": "US-Georgia-Roswell-11220 Hembree Springs Drive - 34.053x-84.343",
+  "lat": 34.0533,
+  "lng": -84.3427
+ },
+ {
+  "subId": "S417334748",
+  "zone": "Atlanta",
+  "date": "2026-12-15 11:20",
+  "count": 80,
+  "loc": "Menlo Way",
+  "lat": 33.8769,
+  "lng": -84.2216
+ },
+ {
+  "subId": "S417347350",
+  "zone": "Atlanta",
+  "date": "2026-12-15 11:30",
+  "count": 64,
+  "loc": "My Yard in Tucker",
+  "lat": 33.8665,
+  "lng": -84.2123
+ },
+ {
+  "subId": "S417345492",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 11:44",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61880, -82.32105",
+  "lat": 29.6188,
+  "lng": -82.3211
  }
 ]
