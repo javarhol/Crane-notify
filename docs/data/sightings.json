@@ -2995,5 +2995,14 @@
   "loc": "Moccasin Pond (private)",
   "lat": 29.6456,
   "lng": -82.2495
+ },
+ {
+  "subId": "S417220135",
+  "zone": "Chattanooga",
+  "date": "2026-12-14 11:00",
+  "count": 500,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
