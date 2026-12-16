@@ -3166,5 +3166,14 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S417447309",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 02:14",
+  "count": 20,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
  }
 ]
