@@ -3069,6 +3069,15 @@
   "lng": -84.4766
  },
  {
+  "subId": "S417359867",
+  "zone": "Kennesaw State",
+  "date": "2026-12-15 10:45",
+  "count": null,
+  "loc": "Chattahoochee Nature Center",
+  "lat": 34.0048,
+  "lng": -84.3822
+ },
+ {
   "subId": "S417330960",
   "zone": "Kennesaw State",
   "date": "2026-12-15 11:01",
@@ -3103,5 +3112,50 @@
   "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61880, -82.32105",
   "lat": 29.6188,
   "lng": -82.3211
+ },
+ {
+  "subId": "S417361969",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 13:38",
+  "count": 2,
+  "loc": "Watermelon Pond WEA",
+  "lat": 29.5804,
+  "lng": -82.6071
+ },
+ {
+  "subId": "S417377102",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 15:29",
+  "count": 2,
+  "loc": "University of Florida--Museum Ponds",
+  "lat": 29.637,
+  "lng": -82.3717
+ },
+ {
+  "subId": "S417406012",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 15:53",
+  "count": 2,
+  "loc": "Newnans Lake--Palm Point Park",
+  "lat": 29.6364,
+  "lng": -82.2382
+ },
+ {
+  "subId": "S417395643",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-15 15:59",
+  "count": 2,
+  "loc": "Shiloh\u2019s Ridge (restricted access)",
+  "lat": 29.4797,
+  "lng": -82.3014
+ },
+ {
+  "subId": "S417396069",
+  "zone": "Chattanooga",
+  "date": "2026-12-15 17:38",
+  "count": 300,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
