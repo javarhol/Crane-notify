@@ -3175,5 +3175,347 @@
   "loc": "Robinson/Vanderah Yard",
   "lat": 29.4823,
   "lng": -82.2639
+ },
+ {
+  "subId": "S417467947",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 06:21",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Alachua Co.",
+  "lat": 29.4596,
+  "lng": -82.0737
+ },
+ {
+  "subId": "S417510424",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 06:43",
+  "count": 37,
+  "loc": "Right Arm Lochloosa Lake, Hawthorne US-FL (29.4882,-82.1539)",
+  "lat": 29.4882,
+  "lng": -82.1539
+ },
+ {
+  "subId": "S417487769",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 06:57",
+  "count": 5,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S417495083",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:00",
+  "count": 30,
+  "loc": "Lochloosa WMA, SW peninsula (29.468, -82.149)",
+  "lat": 29.4684,
+  "lng": -82.1494
+ },
+ {
+  "subId": "S417492873",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:06",
+  "count": 8,
+  "loc": "Marjorie A. Hoy Memorial Park at Orange Lake Overlook",
+  "lat": 29.4389,
+  "lng": -82.2181
+ },
+ {
+  "subId": "S417471802",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:14",
+  "count": 5,
+  "loc": "NE Cypress section",
+  "lat": 29.4636,
+  "lng": -82.0502
+ },
+ {
+  "subId": "S417470999",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:17",
+  "count": 22,
+  "loc": "32113, Citra US-FL 29.40799, -82.15633",
+  "lat": 29.408,
+  "lng": -82.1563
+ },
+ {
+  "subId": "S417475445",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:25",
+  "count": 6,
+  "loc": "NW Tenth Circle pastures, Citra, FL",
+  "lat": 29.3832,
+  "lng": -82.1501
+ },
+ {
+  "subId": "S417475050",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:33",
+  "count": 2,
+  "loc": "Iron skillet",
+  "lat": 29.4094,
+  "lng": -82.2459
+ },
+ {
+  "subId": "S417478609",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:57",
+  "count": 30,
+  "loc": "South cypress section",
+  "lat": 29.4612,
+  "lng": -82.0495
+ },
+ {
+  "subId": "S417482073",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:03",
+  "count": 4,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S417517761",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:09",
+  "count": 4,
+  "loc": "Lake Lochloosa",
+  "lat": 29.5173,
+  "lng": -82.1258
+ },
+ {
+  "subId": "S417499988",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:21",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6194,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S417486016",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:27",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Marion Co.",
+  "lat": 29.4376,
+  "lng": -82.0606
+ },
+ {
+  "subId": "S417486213",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:39",
+  "count": 5,
+  "loc": "Sw cypress section",
+  "lat": 29.4609,
+  "lng": -82.0534
+ },
+ {
+  "subId": "S417506381",
+  "zone": "Chattanooga",
+  "date": "2026-12-16 08:45",
+  "count": 1,
+  "loc": "Standifer Gap Marsh",
+  "lat": 35.0645,
+  "lng": -85.1661
+ },
+ {
+  "subId": "S417490528",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:46",
+  "count": 3,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S417507936",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:59",
+  "count": 86,
+  "loc": "Old field prairie",
+  "lat": 29.4781,
+  "lng": -82.2586
+ },
+ {
+  "subId": "S417494480",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:11",
+  "count": 23,
+  "loc": "Tuscawilla Prairie",
+  "lat": 29.5003,
+  "lng": -82.2685
+ },
+ {
+  "subId": "S417494621",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:25",
+  "count": 3,
+  "loc": "Western edge of cypress",
+  "lat": 29.4624,
+  "lng": -82.0547
+ },
+ {
+  "subId": "S417487735",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:32",
+  "count": 4,
+  "loc": "16320 CR-225, Reddick US-FL 29.38620, -82.25175",
+  "lat": 29.3862,
+  "lng": -82.2517
+ },
+ {
+  "subId": "S417492974",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:39",
+  "count": 2,
+  "loc": "6860 W Highway 329 Ponds",
+  "lat": 29.3485,
+  "lng": -82.2218
+ },
+ {
+  "subId": "S417515478",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:40",
+  "count": 2,
+  "loc": "Lake Santa Fe",
+  "lat": 29.7393,
+  "lng": -82.0765
+ },
+ {
+  "subId": "S417493066",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:55",
+  "count": 2,
+  "loc": "22643\u201322899 SE 219th Ave, Hawthorne US-FL 29.45963, -82.06415",
+  "lat": 29.4596,
+  "lng": -82.0642
+ },
+ {
+  "subId": "S417499704",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:56",
+  "count": 2,
+  "loc": "Highway 316 Sheriff's Office, Citra, FL",
+  "lat": 29.3675,
+  "lng": -82.1511
+ },
+ {
+  "subId": "S417505616",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:07",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417520610",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:18",
+  "count": 1,
+  "loc": "Heagy Burry Park",
+  "lat": 29.427,
+  "lng": -82.2082
+ },
+ {
+  "subId": "S417502468",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:20",
+  "count": 38,
+  "loc": "32113, Citra US-FL (29.4094,-82.1646)",
+  "lat": 29.4094,
+  "lng": -82.1646
+ },
+ {
+  "subId": "S417524452",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:22",
+  "count": 35,
+  "loc": "RF (NO PUBLIC ACCESS)",
+  "lat": 29.4116,
+  "lng": -82.2018
+ },
+ {
+  "subId": "S417503193",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:24",
+  "count": 1,
+  "loc": "Millwood Cemetary",
+  "lat": 29.3891,
+  "lng": -82.2078
+ },
+ {
+  "subId": "S417500870",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:39",
+  "count": 1,
+  "loc": "24703 SE 193rd Ave, Hawthorne US-FL 29.47835, -82.06379",
+  "lat": 29.4784,
+  "lng": -82.0638
+ },
+ {
+  "subId": "S417522737",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:54",
+  "count": 23,
+  "loc": "Orange Lake",
+  "lat": 29.4597,
+  "lng": -82.1756
+ },
+ {
+  "subId": "S417512442",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 11:03",
+  "count": 1,
+  "loc": "Mt. Zion Cemetery",
+  "lat": 29.3844,
+  "lng": -82.2097
+ },
+ {
+  "subId": "S417509418",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 11:09",
+  "count": 21,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S417523980",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 11:33",
+  "count": 6,
+  "loc": "Dupree Island (Private)",
+  "lat": 29.3741,
+  "lng": -82.0817
+ },
+ {
+  "subId": "S417519394",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:10",
+  "count": 4,
+  "loc": "21210\u201321536 SE 177th Ave, Hawthorne US-FL 29.49578, -82.09180",
+  "lat": 29.4958,
+  "lng": -82.0918
+ },
+ {
+  "subId": "S417521219",
+  "zone": "Kennesaw State",
+  "date": "2026-12-16 12:46",
+  "count": 15,
+  "loc": "161 Siniard Rd NW - private",
+  "lat": 34.3974,
+  "lng": -84.874
+ },
+ {
+  "subId": "S417523894",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:47",
+  "count": 4,
+  "loc": "32113, Citra US-FL (29.4042,-82.1498)",
+  "lat": 29.4042,
+  "lng": -82.1498
  }
 ]
