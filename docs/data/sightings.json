@@ -3751,5 +3751,41 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S417673284",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 08:00",
+  "count": 3,
+  "loc": "Butler Plaza Retention Ponds",
+  "lat": 29.6297,
+  "lng": -82.385
+ },
+ {
+  "subId": "S417666015",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 08:13",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6194,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S417669624",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 09:29",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Rocky Point (restricted access)",
+  "lat": 29.6132,
+  "lng": -82.3366
+ },
+ {
+  "subId": "S417673257",
+  "zone": "Chattanooga",
+  "date": "2026-12-17 10:35",
+  "count": 31,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
  }
 ]
