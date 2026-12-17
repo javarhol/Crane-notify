@@ -3294,6 +3294,15 @@
   "lng": -82.1258
  },
  {
+  "subId": "S417593361",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:20",
+  "count": 4,
+  "loc": "6411 Northeast 217th Place, Citra, Florida, US (29.466, -82.053)",
+  "lat": 29.4664,
+  "lng": -82.0527
+ },
+ {
   "subId": "S417499988",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 08:21",
@@ -3375,6 +3384,15 @@
   "lng": -82.2685
  },
  {
+  "subId": "S417593378",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:15",
+  "count": 8,
+  "loc": "6431 Northeast 217th Place, Citra, Florida, US (29.467, -82.051)",
+  "lat": 29.4668,
+  "lng": -82.0511
+ },
+ {
   "subId": "S417494621",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 09:25",
@@ -3382,6 +3400,15 @@
   "loc": "Western edge of cypress",
   "lat": 29.4624,
   "lng": -82.0547
+ },
+ {
+  "subId": "S417593395",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:30",
+  "count": 1,
+  "loc": "6419 Northeast 217th Place, Citra, Florida, US (29.467, -82.049)",
+  "lat": 29.4669,
+  "lng": -82.0485
  },
  {
   "subId": "S417487735",
@@ -3409,6 +3436,24 @@
   "loc": "Lake Santa Fe",
   "lat": 29.7393,
   "lng": -82.0765
+ },
+ {
+  "subId": "S417583248",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:50",
+  "count": 6,
+  "loc": "Watson Prairie",
+  "lat": 29.5372,
+  "lng": -82.166
+ },
+ {
+  "subId": "S417593405",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:50",
+  "count": 2,
+  "loc": "6419 Northeast 217th Place, Citra, Florida, US (29.467, -82.047)",
+  "lat": 29.4665,
+  "lng": -82.0471
  },
  {
   "subId": "S417493066",
@@ -3447,6 +3492,15 @@
   "lng": -82.3286
  },
  {
+  "subId": "S417593453",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:14",
+  "count": 2,
+  "loc": "6419 Northeast 217th Place, Citra, Florida, US (29.469, -82.049)",
+  "lat": 29.4687,
+  "lng": -82.0492
+ },
+ {
   "subId": "S417520610",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 10:18",
@@ -3472,6 +3526,15 @@
   "loc": "RF (NO PUBLIC ACCESS)",
   "lat": 29.4116,
   "lng": -82.2018
+ },
+ {
+  "subId": "S417573993",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 10:23",
+  "count": 3,
+  "loc": "Orange Lake--Sportsmans Cove",
+  "lat": 29.4493,
+  "lng": -82.2096
  },
  {
   "subId": "S417503193",
@@ -3661,6 +3724,24 @@
   "loc": "22788\u201322798 NW 60th Ave, Micanopy US-FL 29.48123, -82.22291",
   "lat": 29.4812,
   "lng": -82.2229
+ },
+ {
+  "subId": "S417573141",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 16:20",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417582493",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 16:52",
+  "count": 13,
+  "loc": "2556 County Highway 318, Citra, Florida, US (29.41, -82.17)",
+  "lat": 29.4096,
+  "lng": -82.1697
  },
  {
   "subId": "S417562808",
