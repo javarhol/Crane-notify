@@ -3213,6 +3213,15 @@
   "lng": -82.1494
  },
  {
+  "subId": "S417541106",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 07:00",
+  "count": 14,
+  "loc": "32640, Hawthorne US-FL 29.49507, -82.19415",
+  "lat": 29.4951,
+  "lng": -82.1941
+ },
+ {
   "subId": "S417492873",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 07:06",
@@ -3312,6 +3321,15 @@
   "lng": -82.0534
  },
  {
+  "subId": "S417567963",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 08:40",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.619,
+  "lng": -82.3262
+ },
+ {
   "subId": "S417506381",
   "zone": "Chattanooga",
   "date": "2026-12-16 08:45",
@@ -3337,6 +3355,15 @@
   "loc": "Old field prairie",
   "lat": 29.4781,
   "lng": -82.2586
+ },
+ {
+  "subId": "S417530566",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:04",
+  "count": 15,
+  "loc": "Uf/ifas main building, oaks, and retention ponds",
+  "lat": 29.4096,
+  "lng": -82.1708
  },
  {
   "subId": "S417494480",
@@ -3391,6 +3418,15 @@
   "loc": "22643\u201322899 SE 219th Ave, Hawthorne US-FL 29.45963, -82.06415",
   "lat": 29.4596,
   "lng": -82.0642
+ },
+ {
+  "subId": "S417544065",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 09:55",
+  "count": 1,
+  "loc": "Crones Cradle- NW of store",
+  "lat": 29.4669,
+  "lng": -82.0545
  },
  {
   "subId": "S417499704",
@@ -3492,6 +3528,33 @@
   "lng": -82.0817
  },
  {
+  "subId": "S417524764",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 11:34",
+  "count": 2,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S417534965",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 11:35",
+  "count": 48,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S417525780",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:08",
+  "count": 2,
+  "loc": "University of Florida--Natural Area",
+  "lat": 29.6321,
+  "lng": -82.3684
+ },
+ {
   "subId": "S417519394",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 12:10",
@@ -3499,6 +3562,24 @@
   "loc": "21210\u201321536 SE 177th Ave, Hawthorne US-FL 29.49578, -82.09180",
   "lat": 29.4958,
   "lng": -82.0918
+ },
+ {
+  "subId": "S417530809",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:23",
+  "count": 3,
+  "loc": "cross creek Nadia's house",
+  "lat": 29.4902,
+  "lng": -82.1673
+ },
+ {
+  "subId": "S417572688",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:42",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Alachua Co.",
+  "lat": 29.4596,
+  "lng": -82.0737
  },
  {
   "subId": "S417521219",
@@ -3517,5 +3598,77 @@
   "loc": "32113, Citra US-FL (29.4042,-82.1498)",
   "lat": 29.4042,
   "lng": -82.1498
+ },
+ {
+  "subId": "S417539973",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:00",
+  "count": 8,
+  "loc": "Orange Lake",
+  "lat": 29.4597,
+  "lng": -82.1756
+ },
+ {
+  "subId": "S417530952",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:08",
+  "count": 4,
+  "loc": "Dupree Island (Private)",
+  "lat": 29.3741,
+  "lng": -82.0817
+ },
+ {
+  "subId": "S417532432",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:14",
+  "count": 2,
+  "loc": "Lochloosa Slough Gate 21",
+  "lat": 29.4906,
+  "lng": -82.0762
+ },
+ {
+  "subId": "S417536464",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:20",
+  "count": 8,
+  "loc": "Sun Retreats Ocala Orange Lake, Citra US-FL (29.4268,-82.2044)",
+  "lat": 29.4267,
+  "lng": -82.2044
+ },
+ {
+  "subId": "S417565021",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:51",
+  "count": 2,
+  "loc": "Orange Creek Restoration Area--Marion Co.",
+  "lat": 29.4376,
+  "lng": -82.0606
+ },
+ {
+  "subId": "S417539917",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 13:57",
+  "count": 6,
+  "loc": "Lochloosa WMA Watson Prairie Area",
+  "lat": 29.5196,
+  "lng": -82.1764
+ },
+ {
+  "subId": "S417543203",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 15:08",
+  "count": 8,
+  "loc": "22788\u201322798 NW 60th Ave, Micanopy US-FL 29.48123, -82.22291",
+  "lat": 29.4812,
+  "lng": -82.2229
+ },
+ {
+  "subId": "S417562808",
+  "zone": "Chattanooga",
+  "date": "2026-12-16 17:27",
+  "count": 300,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
