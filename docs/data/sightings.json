@@ -3877,5 +3877,212 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S417832441",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 06:53",
+  "count": 16,
+  "loc": "Black Lake Preserve",
+  "lat": 29.7136,
+  "lng": -82.0833
+ },
+ {
+  "subId": "S417833471",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 06:56",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S417873346",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:16",
+  "count": 10,
+  "loc": "5525 Christian Camp Rd, Keystone Heights US-FL 29.81023, -81.93829",
+  "lat": 29.8102,
+  "lng": -81.9383
+ },
+ {
+  "subId": "S417826159",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:20",
+  "count": 1,
+  "loc": "Moccasin Pond (private)",
+  "lat": 29.6456,
+  "lng": -82.2495
+ },
+ {
+  "subId": "S417827105",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:20",
+  "count": 1,
+  "loc": "Black tree farm",
+  "lat": 29.7554,
+  "lng": -82.108
+ },
+ {
+  "subId": "S417836936",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:41",
+  "count": 1,
+  "loc": "Alderman Road",
+  "lat": 29.7606,
+  "lng": -82.0404
+ },
+ {
+  "subId": "S417861738",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:20",
+  "count": 11,
+  "loc": "7965 Breezy Point Rd E, Melrose US-FL 29.76001, -82.03153",
+  "lat": 29.76,
+  "lng": -82.0315
+ },
+ {
+  "subId": "S417825703",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:23",
+  "count": 25,
+  "loc": "971 SR-26, Melrose US-FL 29.73755, -81.96365",
+  "lat": 29.7375,
+  "lng": -81.9637
+ },
+ {
+  "subId": "S417850432",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:32",
+  "count": 6,
+  "loc": "99 Tucker Lake Rd, Melrose US-FL 29.71927, -81.96121",
+  "lat": 29.7193,
+  "lng": -81.9612
+ },
+ {
+  "subId": "S417865317",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:40",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417877665",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:56",
+  "count": 14,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S417841734",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 09:15",
+  "count": 2,
+  "loc": "Little Lake Santa Fe Preserve",
+  "lat": 29.7761,
+  "lng": -82.1081
+ },
+ {
+  "subId": "S417861694",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 09:27",
+  "count": 17,
+  "loc": "6385 Baker Rd, Keystone Heights US-FL 29.75084, -82.01701",
+  "lat": 29.7508,
+  "lng": -82.017
+ },
+ {
+  "subId": "S417849822",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 09:37",
+  "count": 2,
+  "loc": "Little Rain Lake Park",
+  "lat": 29.8112,
+  "lng": -81.9945
+ },
+ {
+  "subId": "S417848789",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:00",
+  "count": 2,
+  "loc": "100\u2013152 Bakers Acres Rd, Hawthorne US-FL 29.65839, -82.04913",
+  "lat": 29.6584,
+  "lng": -82.0491
+ },
+ {
+  "subId": "S417854056",
+  "zone": "Chattanooga",
+  "date": "2026-12-18 10:00",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S417864252",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:23",
+  "count": 29,
+  "loc": "White Sands Lake",
+  "lat": 29.8121,
+  "lng": -81.9732
+ },
+ {
+  "subId": "S417861615",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:24",
+  "count": 4,
+  "loc": "6316 Fifth St, Keystone Heights US-FL 29.77017, -82.01125",
+  "lat": 29.7702,
+  "lng": -82.0112
+ },
+ {
+  "subId": "S417860186",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:36",
+  "count": 4,
+  "loc": "129 Ashley Lake Dr, Melrose US-FL 29.70781, -82.02243",
+  "lat": 29.7078,
+  "lng": -82.0224
+ },
+ {
+  "subId": "S417865052",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:38",
+  "count": 1,
+  "loc": "11528 NW 16th Ln, Gainesville US-FL 29.66870, -82.46606",
+  "lat": 29.6687,
+  "lng": -82.4661
+ },
+ {
+  "subId": "S417860957",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:54",
+  "count": 6,
+  "loc": "276\u2013298 Price Rd, Hawthorne US-FL 29.66099, -82.04519",
+  "lat": 29.661,
+  "lng": -82.0452
+ },
+ {
+  "subId": "S417869330",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 11:17",
+  "count": 4,
+  "loc": "145 Ashley Lake Dr, Melrose US-FL 29.70960, -82.01955",
+  "lat": 29.7096,
+  "lng": -82.0195
+ },
+ {
+  "subId": "S417874913",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 12:18",
+  "count": 2,
+  "loc": "32666, Melrose US-FL 29.69929, -81.99600",
+  "lat": 29.6993,
+  "lng": -81.996
  }
 ]
