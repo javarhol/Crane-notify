@@ -2538,6 +2538,15 @@
   "lng": -82.4049
  },
  {
+  "subId": "S417753338",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 07:00",
+  "count": 2,
+  "loc": "Hague Dairy Banding Station (UFBO) - Processing Table",
+  "lat": 29.7772,
+  "lng": -82.417
+ },
+ {
   "subId": "S416675586",
   "zone": "Chattanooga",
   "date": "2026-12-12 07:49",
@@ -3726,6 +3735,15 @@
   "lng": -82.2229
  },
  {
+  "subId": "S417750010",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 16:00",
+  "count": 2,
+  "loc": "Ranch on CR 346 near east end",
+  "lat": 29.5279,
+  "lng": -82.1927
+ },
+ {
   "subId": "S417573141",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 16:20",
@@ -3760,6 +3778,15 @@
   "loc": "Cottages of Roswell",
   "lat": 34.0455,
   "lng": -84.3644
+ },
+ {
+  "subId": "S417751303",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 07:39",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
  },
  {
   "subId": "S417673284",
@@ -3816,6 +3843,15 @@
   "lng": -81.9308
  },
  {
+  "subId": "S417751126",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 15:26",
+  "count": 4,
+  "loc": "Lake Santa Fe",
+  "lat": 29.7393,
+  "lng": -82.0765
+ },
+ {
   "subId": "S417723343",
   "zone": "Chattanooga",
   "date": "2026-12-17 15:53",
@@ -3823,6 +3859,15 @@
   "loc": "Chickamauga Lake--Blythe Ferry Boat Ramp",
   "lat": 35.4095,
   "lng": -85.0088
+ },
+ {
+  "subId": "S417750614",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-17 16:24",
+  "count": 4,
+  "loc": "Newnans Lake--Palm Point Park",
+  "lat": 29.6364,
+  "lng": -82.2382
  },
  {
   "subId": "S417739097",
