@@ -3888,6 +3888,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S417943360",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 06:52",
+  "count": 2,
+  "loc": "Melrose CBC Area 6, Florahome, Florida, US (29.737, -81.88)",
+  "lat": 29.7366,
+  "lng": -81.8795
+ },
+ {
   "subId": "S417832441",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 06:53",
@@ -4131,6 +4140,15 @@
   "lng": -82.0112
  },
  {
+  "subId": "S417948117",
+  "zone": "Chattanooga",
+  "date": "2026-12-18 10:27",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
   "subId": "S417860186",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 10:36",
@@ -4174,6 +4192,15 @@
   "loc": "145 Ashley Lake Dr, Melrose US-FL 29.70960, -82.01955",
   "lat": 29.7096,
   "lng": -82.0195
+ },
+ {
+  "subId": "S417943549",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 11:33",
+  "count": 2,
+  "loc": "Melrose CBC Area 6, Florahome, Florida, US (29.735, -81.879)",
+  "lat": 29.7348,
+  "lng": -81.8795
  },
  {
   "subId": "S417895484",
@@ -4230,6 +4257,15 @@
   "lng": -82.3366
  },
  {
+  "subId": "S417943757",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 14:05",
+  "count": 3,
+  "loc": "Melrose CBC Area 6, Keystone Heights, Florida, US (29.81, -81.912)",
+  "lat": 29.8099,
+  "lng": -81.9123
+ },
+ {
   "subId": "S417933608",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 14:25",
@@ -4255,6 +4291,15 @@
   "loc": "Maison",
   "lat": 33.9329,
   "lng": -84.6184
+ },
+ {
+  "subId": "S417946372",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 15:40",
+  "count": 3,
+  "loc": "Meister House",
+  "lat": 29.5535,
+  "lng": -82.4119
  },
  {
   "subId": "S417927022",
