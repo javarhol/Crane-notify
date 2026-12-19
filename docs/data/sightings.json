@@ -3672,6 +3672,15 @@
   "lng": -82.1498
  },
  {
+  "subId": "S417930121",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-16 12:47",
+  "count": 4,
+  "loc": "IFAS-East by Lake",
+  "lat": 29.4042,
+  "lng": -82.1498
+ },
+ {
   "subId": "S417539973",
   "zone": "Univ. of Florida",
   "date": "2026-12-16 13:00",
@@ -3897,6 +3906,42 @@
   "lng": -82.3278
  },
  {
+  "subId": "S417908629",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 06:57",
+  "count": 36,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S417919194",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:05",
+  "count": 1,
+  "loc": "32666, Melrose US-FL 29.70858, -81.89809",
+  "lat": 29.7086,
+  "lng": -81.8981
+ },
+ {
+  "subId": "S417911509",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:10",
+  "count": 5,
+  "loc": "NE 73rd Ave, Earleton US-FL (29.7207,-82.1024)",
+  "lat": 29.7207,
+  "lng": -82.1024
+ },
+ {
+  "subId": "S417898173",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:14",
+  "count": 5,
+  "loc": "Vulcan Grandin Sand Mine (Restricted Access)",
+  "lat": 29.7204,
+  "lng": -81.9446
+ },
+ {
   "subId": "S417873346",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 07:16",
@@ -3924,6 +3969,15 @@
   "lng": -82.108
  },
  {
+  "subId": "S417885401",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 07:31",
+  "count": 5,
+  "loc": "6113 County Road 352, Keystone Heights, Florida, US (29.814, -81.982)",
+  "lat": 29.8139,
+  "lng": -81.9825
+ },
+ {
   "subId": "S417836936",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 07:41",
@@ -3931,6 +3985,15 @@
   "loc": "Alderman Road",
   "lat": 29.7606,
   "lng": -82.0404
+ },
+ {
+  "subId": "S417936899",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 08:01",
+  "count": 2,
+  "loc": "101 Huckleberry Rd, Hawthorne US-FL 29.67510, -82.01349",
+  "lat": 29.6751,
+  "lng": -82.0135
  },
  {
   "subId": "S417861738",
@@ -3987,6 +4050,15 @@
   "lng": -82.1081
  },
  {
+  "subId": "S417911042",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 09:25",
+  "count": 2,
+  "loc": "32631, Earleton US-FL (29.7209,-82.0991)",
+  "lat": 29.7209,
+  "lng": -82.0991
+ },
+ {
   "subId": "S417861694",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 09:27",
@@ -4021,6 +4093,24 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S417911279",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:06",
+  "count": 2,
+  "loc": "32631, Earleton US-FL (29.7391,-82.1003)",
+  "lat": 29.7391,
+  "lng": -82.1003
+ },
+ {
+  "subId": "S417882231",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:07",
+  "count": 10,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
  },
  {
   "subId": "S417864252",
@@ -4059,6 +4149,15 @@
   "lng": -82.4661
  },
  {
+  "subId": "S417924044",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:39",
+  "count": 7,
+  "loc": "OSBS",
+  "lat": 29.6947,
+  "lng": -81.9864
+ },
+ {
   "subId": "S417860957",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 10:54",
@@ -4077,6 +4176,15 @@
   "lng": -82.0195
  },
  {
+  "subId": "S417895484",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 12:04",
+  "count": 4,
+  "loc": "Lake Geneva",
+  "lat": 29.7793,
+  "lng": -82.0265
+ },
+ {
   "subId": "S417874913",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 12:18",
@@ -4084,5 +4192,86 @@
   "loc": "32666, Melrose US-FL 29.69929, -81.99600",
   "lat": 29.6993,
   "lng": -81.996
+ },
+ {
+  "subId": "S417896360",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 12:48",
+  "count": 5,
+  "loc": "6862 SE 35th St, Keystone Heights US-FL 29.76919, -82.04629",
+  "lat": 29.7692,
+  "lng": -82.0463
+ },
+ {
+  "subId": "S417899326",
+  "zone": "Kennesaw State",
+  "date": "2026-12-18 13:15",
+  "count": 68,
+  "loc": "Etowah Indian Mounds Historic Site",
+  "lat": 34.1253,
+  "lng": -84.8053
+ },
+ {
+  "subId": "S417897239",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 13:41",
+  "count": 2,
+  "loc": "A3 Farms",
+  "lat": 29.7551,
+  "lng": -82.0436
+ },
+ {
+  "subId": "S417927076",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 14:00",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Rocky Point (restricted access)",
+  "lat": 29.6132,
+  "lng": -82.3366
+ },
+ {
+  "subId": "S417933608",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 14:25",
+  "count": 4,
+  "loc": "Lake Santa Fe",
+  "lat": 29.7393,
+  "lng": -82.0765
+ },
+ {
+  "subId": "S417916489",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 14:47",
+  "count": 2,
+  "loc": "Long Lake Rd, Hawthorne US-FL 29.66039, -81.98736",
+  "lat": 29.6604,
+  "lng": -81.9874
+ },
+ {
+  "subId": "S417919310",
+  "zone": "Kennesaw State",
+  "date": "2026-12-18 15:30",
+  "count": 30,
+  "loc": "Maison",
+  "lat": 33.9329,
+  "lng": -84.6184
+ },
+ {
+  "subId": "S417927022",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 16:03",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S417919012",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 16:27",
+  "count": 4,
+  "loc": "1705\u20131735 Baden Powell Rd, Hawthorne US-FL 29.66768, -82.02384",
+  "lat": 29.6677,
+  "lng": -82.0238
  }
 ]
