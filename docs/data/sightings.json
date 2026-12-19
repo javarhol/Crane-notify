@@ -4318,5 +4318,86 @@
   "loc": "1705\u20131735 Baden Powell Rd, Hawthorne US-FL 29.66768, -82.02384",
   "lat": 29.6677,
   "lng": -82.0238
+ },
+ {
+  "subId": "S418024449",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 07:18",
+  "count": 3,
+  "loc": "1721 NE 75th St, Gainesville US-FL (29.6687,-82.2386)",
+  "lat": 29.6687,
+  "lng": -82.2386
+ },
+ {
+  "subId": "S418086480",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 07:24",
+  "count": 6,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
+ },
+ {
+  "subId": "S418110522",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 08:02",
+  "count": 10,
+  "loc": "Barr Hammock Preserve--Levy Loop Trail",
+  "lat": 29.5166,
+  "lng": -82.3062
+ },
+ {
+  "subId": "S418120217",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 09:02",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S418061430",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 09:03",
+  "count": 3,
+  "loc": "Hague Dairy (UF Dairy Unit)",
+  "lat": 29.7786,
+  "lng": -82.4163
+ },
+ {
+  "subId": "S418117647",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 09:15",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S418062797",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 09:42",
+  "count": 1,
+  "loc": "8820 SE 64th Pl, Gainesville US-FL 29.59483, -82.22519",
+  "lat": 29.5948,
+  "lng": -82.2252
+ },
+ {
+  "subId": "S418093578",
+  "zone": "Chattanooga",
+  "date": "2026-12-19 10:58",
+  "count": 3,
+  "loc": "2026 Chattanooga CBC en route",
+  "lat": 35.103,
+  "lng": -85.1807
+ },
+ {
+  "subId": "S418121043",
+  "zone": "Kennesaw State",
+  "date": "2026-12-19 13:06",
+  "count": 6,
+  "loc": "Lake Acworth--Cauble Park",
+  "lat": 34.0599,
+  "lng": -84.683
  }
 ]
