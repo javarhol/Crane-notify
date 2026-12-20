@@ -4462,5 +4462,14 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S418316614",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-20 06:00",
+  "count": 3,
+  "loc": "10205 SW Williston Rd, Gainesville US-FL (29.5621,-82.3883)",
+  "lat": 29.5621,
+  "lng": -82.3883
  }
 ]
