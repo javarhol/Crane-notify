@@ -4320,6 +4320,15 @@
   "lng": -82.0238
  },
  {
+  "subId": "S418127797",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 07:01",
+  "count": 5,
+  "loc": "Prairie Creek Banding Station (UFBO) - Circuit Nets",
+  "lat": 29.588,
+  "lng": -82.241
+ },
+ {
   "subId": "S418024449",
   "zone": "Univ. of Florida",
   "date": "2026-12-19 07:18",
@@ -4327,6 +4336,15 @@
   "loc": "1721 NE 75th St, Gainesville US-FL (29.6687,-82.2386)",
   "lat": 29.6687,
   "lng": -82.2386
+ },
+ {
+  "subId": "S418132659",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 07:23",
+  "count": 6,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
  },
  {
   "subId": "S418086480",
@@ -4399,5 +4417,50 @@
   "loc": "Lake Acworth--Cauble Park",
   "lat": 34.0599,
   "lng": -84.683
+ },
+ {
+  "subId": "S418154384",
+  "zone": "Atlanta",
+  "date": "2026-12-19 14:21",
+  "count": 9,
+  "loc": "My Home on Windsor Dr.",
+  "lat": 33.3991,
+  "lng": -84.4301
+ },
+ {
+  "subId": "S418160690",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 14:54",
+  "count": 2,
+  "loc": "6824 NW 52nd Terr, Gainesville US-FL (29.7179,-82.3991)",
+  "lat": 29.7179,
+  "lng": -82.3991
+ },
+ {
+  "subId": "S418201039",
+  "zone": "Chattanooga",
+  "date": "2026-12-19 15:30",
+  "count": 1000,
+  "loc": "400\u2013502 Priddy Ln, Birchwood US-TN 35.39784, -84.99010 Hiawasee Wildlife Refuge",
+  "lat": 35.3978,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S418196787",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 15:43",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S418204727",
+  "zone": "Chattanooga",
+  "date": "2026-12-19 17:49",
+  "count": 500,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
