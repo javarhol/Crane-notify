@@ -4140,6 +4140,15 @@
   "lng": -82.335
  },
  {
+  "subId": "S418527612",
+  "zone": "Chattanooga",
+  "date": "2026-12-18 10:20",
+  "count": 15,
+  "loc": "(35.3436,-84.9357)",
+  "lat": 35.3436,
+  "lng": -84.9357
+ },
+ {
   "subId": "S417864252",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 10:23",
@@ -5076,6 +5085,15 @@
   "lng": -84.5602
  },
  {
+  "subId": "S418541581",
+  "zone": "Atlanta",
+  "date": "2026-12-20 16:18",
+  "count": null,
+  "loc": "Lake Horton",
+  "lat": 33.3251,
+  "lng": -84.4161
+ },
+ {
   "subId": "S418519065",
   "zone": "Univ. of Florida",
   "date": "2026-12-20 16:23",
@@ -5119,5 +5137,14 @@
   "loc": "6669\u20136841 SW 13th St, Micanopy US-FL 29.56415, -82.33269",
   "lat": 29.5641,
   "lng": -82.3327
+ },
+ {
+  "subId": "S418552792",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-20 16:50",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
