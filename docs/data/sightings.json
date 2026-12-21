@@ -5146,5 +5146,122 @@
   "loc": "Sweetwater Wetlands Park",
   "lat": 29.6193,
   "lng": -82.3286
+ },
+ {
+  "subId": "S418636517",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 06:56",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S418656603",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 08:08",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--West side of US-441",
+  "lat": 29.5739,
+  "lng": -82.3356
+ },
+ {
+  "subId": "S418659148",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 08:14",
+  "count": 2,
+  "loc": "5759 Avenue F, McIntosh US-FL 29.45017, -82.21866",
+  "lat": 29.4502,
+  "lng": -82.2187
+ },
+ {
+  "subId": "S418631622",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 08:30",
+  "count": 7,
+  "loc": "Paynes Prairie Preserve SP--Lake Wauberg",
+  "lat": 29.5309,
+  "lng": -82.2982
+ },
+ {
+  "subId": "S418639378",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 09:11",
+  "count": null,
+  "loc": "SE 160th Ave, Morriston US-FL 29.28823, -82.50557",
+  "lat": 29.2882,
+  "lng": -82.5056
+ },
+ {
+  "subId": "S418670325",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 09:34",
+  "count": 4,
+  "loc": "Cones Dike Trail, Micanopy, Florida, US (29.547, -82.291)",
+  "lat": 29.5484,
+  "lng": -82.2905
+ },
+ {
+  "subId": "S418680318",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 10:59",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S418662968",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 11:08",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S418680865",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 11:27",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62018, -82.32780",
+  "lat": 29.6202,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S418667867",
+  "zone": "Chattanooga",
+  "date": "2026-12-21 11:33",
+  "count": 100,
+  "loc": "Cleveland, TN",
+  "lat": 35.1702,
+  "lng": -84.9277
+ },
+ {
+  "subId": "S418680266",
+  "zone": "Chattanooga",
+  "date": "2026-12-21 11:33",
+  "count": 200,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S418679844",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 11:50",
+  "count": null,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S418671241",
+  "zone": "Chattanooga",
+  "date": "2026-12-21 11:58",
+  "count": 4,
+  "loc": "Hidden Hills Farm",
+  "lat": 35.0838,
+  "lng": -85.0024
  }
 ]
