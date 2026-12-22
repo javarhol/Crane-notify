@@ -4455,6 +4455,15 @@
   "lng": -84.683
  },
  {
+  "subId": "S418706893",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-19 13:42",
+  "count": 2,
+  "loc": "SE 25th Avenue",
+  "lat": 29.601,
+  "lng": -82.7648
+ },
+ {
   "subId": "S418154384",
   "zone": "Atlanta",
   "date": "2026-12-19 14:21",
@@ -5157,6 +5166,15 @@
   "lng": -82.3278
  },
  {
+  "subId": "S418732028",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 07:58",
+  "count": 4,
+  "loc": "Lochloosa WMA",
+  "lat": 29.4904,
+  "lng": -82.1256
+ },
+ {
   "subId": "S418656603",
   "zone": "Univ. of Florida",
   "date": "2026-12-21 08:08",
@@ -5200,6 +5218,15 @@
   "loc": "Cones Dike Trail, Micanopy, Florida, US (29.547, -82.291)",
   "lat": 29.5484,
   "lng": -82.2905
+ },
+ {
+  "subId": "S418751323",
+  "zone": "Kennesaw State",
+  "date": "2026-12-21 10:52",
+  "count": 1,
+  "loc": "home",
+  "lat": 34.4177,
+  "lng": -84.8527
  },
  {
   "subId": "S418680318",
@@ -5263,5 +5290,32 @@
   "loc": "Hidden Hills Farm",
   "lat": 35.0838,
   "lng": -85.0024
+ },
+ {
+  "subId": "S418695405",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 12:45",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S418732787",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 16:03",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
+  "subId": "S418739897",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-21 16:09",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
