@@ -5326,5 +5326,113 @@
   "loc": "Sweetwater Wetlands Park",
   "lat": 29.6193,
   "lng": -82.3286
+ },
+ {
+  "subId": "S418870747",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 07:00",
+  "count": 3,
+  "loc": "Boulware Springs Park",
+  "lat": 29.6221,
+  "lng": -82.308
+ },
+ {
+  "subId": "S418860061",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 07:01",
+  "count": 3,
+  "loc": "Turkey Creek Preserve",
+  "lat": 29.7395,
+  "lng": -82.4103
+ },
+ {
+  "subId": "S418855900",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 08:04",
+  "count": 5,
+  "loc": "5759 Avenue F, McIntosh US-FL 29.45017, -82.21866",
+  "lat": 29.4502,
+  "lng": -82.2187
+ },
+ {
+  "subId": "S418873620",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 08:07",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S418908435",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 08:41",
+  "count": 2,
+  "loc": "Barr Hammock Preserve--Woodland Trails",
+  "lat": 29.492,
+  "lng": -82.3192
+ },
+ {
+  "subId": "S418892107",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 08:49",
+  "count": 4,
+  "loc": "Sweet water Wetlands Park",
+  "lat": 29.62,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S418867025",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 09:24",
+  "count": 2,
+  "loc": "Butler Plaza Retention Ponds",
+  "lat": 29.6297,
+  "lng": -82.385
+ },
+ {
+  "subId": "S418878461",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 10:03",
+  "count": 1,
+  "loc": "Camp Kulaqua",
+  "lat": 29.8507,
+  "lng": -82.5922
+ },
+ {
+  "subId": "S418909822",
+  "zone": "Chattanooga",
+  "date": "2026-12-22 10:22",
+  "count": 300,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S418885201",
+  "zone": "Kennesaw State",
+  "date": "2026-12-22 10:24",
+  "count": 121,
+  "loc": "Overlook Park",
+  "lat": 34.0599,
+  "lng": -84.692
+ },
+ {
+  "subId": "S418898156",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 11:09",
+  "count": 2,
+  "loc": "133 Southwest Marynik Drive, High Springs, Florida, US (29.887, -82.611)",
+  "lat": 29.8869,
+  "lng": -82.6114
+ },
+ {
+  "subId": "S418911893",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 11:39",
+  "count": 4,
+  "loc": "Half Moon Lake",
+  "lat": 29.7374,
+  "lng": -81.9898
  }
 ]
