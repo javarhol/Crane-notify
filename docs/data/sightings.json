@@ -5364,6 +5364,15 @@
   "lng": -82.2187
  },
  {
+  "subId": "S419010336",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 08:05",
+  "count": 26,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
   "subId": "S418873620",
   "zone": "Univ. of Florida",
   "date": "2026-12-22 08:07",
@@ -5479,5 +5488,14 @@
   "loc": "22503\u201322599 N US Highway 441, Micanopy US-FL 29.47719, -82.23340",
   "lat": 29.4772,
   "lng": -82.2334
+ },
+ {
+  "subId": "S419016715",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 16:45",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
