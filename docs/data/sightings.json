@@ -5328,6 +5328,15 @@
   "lng": -82.3286
  },
  {
+  "subId": "S418985171",
+  "zone": "Kennesaw State",
+  "date": "2026-12-22",
+  "count": 50,
+  "loc": "power-line woods near lucy drive",
+  "lat": 33.9942,
+  "lng": -84.5855
+ },
+ {
   "subId": "S418870747",
   "zone": "Univ. of Florida",
   "date": "2026-12-22 07:00",
@@ -5434,5 +5443,41 @@
   "loc": "Half Moon Lake",
   "lat": 29.7374,
   "lng": -81.9898
+ },
+ {
+  "subId": "S418934025",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 13:55",
+  "count": 1,
+  "loc": "Hague Dairy (UF Dairy Unit)",
+  "lat": 29.7786,
+  "lng": -82.4163
+ },
+ {
+  "subId": "S418946213",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 14:41",
+  "count": 2,
+  "loc": "Infinite Energy",
+  "lat": 29.6307,
+  "lng": -82.4181
+ },
+ {
+  "subId": "S418989438",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 15:22",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S418955835",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-22 15:30",
+  "count": 2,
+  "loc": "22503\u201322599 N US Highway 441, Micanopy US-FL 29.47719, -82.23340",
+  "lat": 29.4772,
+  "lng": -82.2334
  }
 ]
