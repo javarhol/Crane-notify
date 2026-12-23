@@ -4122,6 +4122,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S419136147",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-18 10:02",
+  "count": 4,
+  "loc": "56th Avenue Walk",
+  "lat": 29.7071,
+  "lng": -82.4905
+ },
+ {
   "subId": "S417911279",
   "zone": "Univ. of Florida",
   "date": "2026-12-18 10:06",
@@ -5497,5 +5506,77 @@
   "loc": "Sweetwater Wetlands Park",
   "lat": 29.6193,
   "lng": -82.3286
+ },
+ {
+  "subId": "S419101859",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 06:58",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S419131422",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 08:15",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6151,
+  "lng": -82.3254
+ },
+ {
+  "subId": "S419113409",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 08:21",
+  "count": 2,
+  "loc": "Gold head branch",
+  "lat": 29.8432,
+  "lng": -81.954
+ },
+ {
+  "subId": "S419144521",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 08:21",
+  "count": 2,
+  "loc": "Gold Branch",
+  "lat": 29.833,
+  "lng": -81.9461
+ },
+ {
+  "subId": "S419123790",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 08:31",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62018, -82.32780",
+  "lat": 29.6202,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S419130124",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 08:56",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419149018",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 10:12",
+  "count": 13,
+  "loc": "Paynes Prairie Preserve SP--West side of US-441",
+  "lat": 29.5739,
+  "lng": -82.3356
+ },
+ {
+  "subId": "S419147492",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 10:20",
+  "count": 11,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
  }
 ]
