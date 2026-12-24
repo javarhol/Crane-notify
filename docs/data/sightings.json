@@ -5578,5 +5578,32 @@
   "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
   "lat": 29.5653,
   "lng": -82.2805
+ },
+ {
+  "subId": "S419180274",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 12:39",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419192879",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 15:40",
+  "count": 12,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
+  "subId": "S419211957",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 17:25",
+  "count": 1,
+  "loc": "Moccasin Pond (private)",
+  "lat": 29.6456,
+  "lng": -82.2495
  }
 ]
