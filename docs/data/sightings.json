@@ -5310,6 +5310,15 @@
   "lng": -82.3031
  },
  {
+  "subId": "S419327076",
+  "zone": "Chattanooga",
+  "date": "2026-12-21 15:00",
+  "count": 75,
+  "loc": "Hiwassee Wildlife Refuge--Hiwassee Island",
+  "lat": 35.4149,
+  "lng": -85.0006
+ },
+ {
   "subId": "S418732787",
   "zone": "Univ. of Florida",
   "date": "2026-12-21 16:03",
@@ -5614,5 +5623,41 @@
   "loc": "Moccasin Pond (private)",
   "lat": 29.6456,
   "lng": -82.2495
+ },
+ {
+  "subId": "S419333483",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-24 07:00",
+  "count": 6,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419314414",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-24 07:07",
+  "count": 2,
+  "loc": "Chapmans Pond and Nature Trails",
+  "lat": 29.6185,
+  "lng": -82.4188
+ },
+ {
+  "subId": "S419348027",
+  "zone": "Chattanooga",
+  "date": "2026-12-24 09:44",
+  "count": 150,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S419361708",
+  "zone": "Kennesaw State",
+  "date": "2026-12-24 10:18",
+  "count": 10,
+  "loc": "Chattahoochee River NRA--Gold Branch Unit",
+  "lat": 33.9804,
+  "lng": -84.38
  }
 ]
