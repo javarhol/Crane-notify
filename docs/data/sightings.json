@@ -5704,5 +5704,59 @@
   "loc": "2005 Northwest 36th Drive",
   "lat": 29.6713,
   "lng": -82.3778
+ },
+ {
+  "subId": "S419560346",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 06:58",
+  "count": 6,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S419581999",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 08:29",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419599253",
+  "zone": "Atlanta",
+  "date": "2026-12-25 08:48",
+  "count": 49,
+  "loc": "Georgia Tech Campus",
+  "lat": 33.779,
+  "lng": -84.4009
+ },
+ {
+  "subId": "S419604232",
+  "zone": "Atlanta",
+  "date": "2026-12-25 10:00",
+  "count": 1,
+  "loc": "Lullwater Preserve, Emory President's Estate",
+  "lat": 33.7982,
+  "lng": -84.317
+ },
+ {
+  "subId": "S419619932",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 10:48",
+  "count": 2,
+  "loc": "Smith Lake/Florida Trail",
+  "lat": 29.8057,
+  "lng": -81.946
+ },
+ {
+  "subId": "S419597221",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 11:21",
+  "count": 10,
+  "loc": "4310 SE 185th Ave, Micanopy US-FL 29.48800, -82.27261",
+  "lat": 29.488,
+  "lng": -82.2726
  }
 ]
