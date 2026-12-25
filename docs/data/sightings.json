@@ -5652,6 +5652,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S419394404",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-24 10:17",
+  "count": 1,
+  "loc": "114 SW 34th St, Gainesville US-FL 29.65060, -82.37293",
+  "lat": 29.6506,
+  "lng": -82.3729
+ },
+ {
   "subId": "S419361708",
   "zone": "Kennesaw State",
   "date": "2026-12-24 10:18",
@@ -5659,5 +5668,32 @@
   "loc": "Chattahoochee River NRA--Gold Branch Unit",
   "lat": 33.9804,
   "lng": -84.38
+ },
+ {
+  "subId": "S419403459",
+  "zone": "Atlanta",
+  "date": "2026-12-24 12:45",
+  "count": 45,
+  "loc": "203 Mimosa Drive, Decatur, Georgia, US (33.761, -84.291)",
+  "lat": 33.7606,
+  "lng": -84.291
+ },
+ {
+  "subId": "S419394856",
+  "zone": "Chattanooga",
+  "date": "2026-12-24 14:19",
+  "count": 400,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S419422610",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-24 16:30",
+  "count": 11,
+  "loc": "2005 Northwest 36th Drive",
+  "lat": 29.6713,
+  "lng": -82.3778
  }
 ]
