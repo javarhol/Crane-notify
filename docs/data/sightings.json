@@ -5857,5 +5857,59 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S419841697",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 06:53",
+  "count": 9,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S419861088",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 08:18",
+  "count": 2,
+  "loc": "Butler Plaza Retention Ponds",
+  "lat": 29.6297,
+  "lng": -82.385
+ },
+ {
+  "subId": "S419899619",
+  "zone": "Chattanooga",
+  "date": "2026-12-26 10:10",
+  "count": 1200,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S419895604",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 10:50",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61873, -82.32845",
+  "lat": 29.6187,
+  "lng": -82.3285
+ },
+ {
+  "subId": "S419870577",
+  "zone": "Chattanooga",
+  "date": "2026-12-26 11:21",
+  "count": null,
+  "loc": "Cherokee Trail of Tears SP",
+  "lat": 35.4084,
+  "lng": -85.006
+ },
+ {
+  "subId": "S419896437",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 11:29",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
