@@ -5751,6 +5751,15 @@
   "lng": -81.946
  },
  {
+  "subId": "S419676673",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 10:55",
+  "count": 2,
+  "loc": "San Felasco Hammock Preserve SP--US 441 trailhead",
+  "lat": 29.7717,
+  "lng": -82.4716
+ },
+ {
   "subId": "S419597221",
   "zone": "Univ. of Florida",
   "date": "2026-12-25 11:21",
@@ -5758,5 +5767,77 @@
   "loc": "4310 SE 185th Ave, Micanopy US-FL 29.48800, -82.27261",
   "lat": 29.488,
   "lng": -82.2726
+ },
+ {
+  "subId": "S419662021",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 12:39",
+  "count": 24,
+  "loc": "San Felasco Hammock Preserve SP--Yellow Trail",
+  "lat": 29.7181,
+  "lng": -82.4636
+ },
+ {
+  "subId": "S419654298",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 13:15",
+  "count": 65,
+  "loc": "Mike Roess Gold Head State Park, Keystone Heights US-FL 29.82262, -81.94422",
+  "lat": 29.8226,
+  "lng": -81.9442
+ },
+ {
+  "subId": "S419644717",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 13:45",
+  "count": 2,
+  "loc": "7132 Pinon Road, Keystone Heights, Florida, US (29.807, -81.937)",
+  "lat": 29.8071,
+  "lng": -81.9374
+ },
+ {
+  "subId": "S419635795",
+  "zone": "Chattanooga",
+  "date": "2026-12-25 13:55",
+  "count": 8,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
+ },
+ {
+  "subId": "S419680433",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 15:37",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419692335",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 15:55",
+  "count": 20,
+  "loc": "Newnans Lake--Palm Point Park",
+  "lat": 29.6364,
+  "lng": -82.2382
+ },
+ {
+  "subId": "S419690559",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-25 16:56",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S419688627",
+  "zone": "Chattanooga",
+  "date": "2026-12-25 16:58",
+  "count": 50,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
