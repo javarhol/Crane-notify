@@ -5904,6 +5904,15 @@
   "lng": -82.385
  },
  {
+  "subId": "S420172256",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 09:08",
+  "count": 2,
+  "loc": "3165 West Highway 318, Citra, Florida, US (29.413, -82.18)",
+  "lat": 29.4128,
+  "lng": -82.1799
+ },
+ {
   "subId": "S419899619",
   "zone": "Chattanooga",
   "date": "2026-12-26 10:10",
@@ -6028,5 +6037,59 @@
   "loc": "Mike Roess Gold Head Branch SP",
   "lat": 29.8475,
   "lng": -81.9619
+ },
+ {
+  "subId": "S420179554",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 06:57",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S420176049",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 08:19",
+  "count": null,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
+ },
+ {
+  "subId": "S420193309",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 09:58",
+  "count": 2,
+  "loc": "Butler Plaza North, Gainesville US-FL (29.62641, -82.38652)",
+  "lat": 29.6264,
+  "lng": -82.3865
+ },
+ {
+  "subId": "S420232460",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 10:07",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S420249338",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 11:25",
+  "count": 2,
+  "loc": "Hague Dairy (UF Dairy Unit)",
+  "lat": 29.7786,
+  "lng": -82.4163
+ },
+ {
+  "subId": "S420255881",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 12:07",
+  "count": 2,
+  "loc": "15762\u201316084 CR-225, Reddick US-FL 29.38155, -82.25157",
+  "lat": 29.3815,
+  "lng": -82.2516
  }
 ]
