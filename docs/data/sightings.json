@@ -2349,6 +2349,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S419983630",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-10 17:14",
+  "count": 3,
+  "loc": "83rd St Bike Trails, Gainesville, FL",
+  "lat": 29.6958,
+  "lng": -82.4345
+ },
+ {
   "subId": "S416354783",
   "zone": "Univ. of Florida",
   "date": "2026-12-10 17:30",
@@ -5895,6 +5904,15 @@
   "lng": -82.3285
  },
  {
+  "subId": "S420007763",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 10:50",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
   "subId": "S419870577",
   "zone": "Chattanooga",
   "date": "2026-12-26 11:21",
@@ -5911,5 +5929,77 @@
   "loc": "Sweetwater Wetlands Park",
   "lat": 29.6193,
   "lng": -82.3286
+ },
+ {
+  "subId": "S419940990",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 12:02",
+  "count": 6,
+  "loc": "Barr Hammock Preserve--Levy Loop Trail",
+  "lat": 29.5166,
+  "lng": -82.3062
+ },
+ {
+  "subId": "S419906316",
+  "zone": "Chattanooga",
+  "date": "2026-12-26 12:17",
+  "count": 2,
+  "loc": "Chickamauga Lake--North Blythe Ferry Landing",
+  "lat": 35.4145,
+  "lng": -85.0116
+ },
+ {
+  "subId": "S419918863",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 13:15",
+  "count": 1,
+  "loc": "Boulware Springs Park",
+  "lat": 29.6221,
+  "lng": -82.308
+ },
+ {
+  "subId": "S419916719",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 13:58",
+  "count": 4,
+  "loc": "Tuscawilla Prairie",
+  "lat": 29.5003,
+  "lng": -82.2685
+ },
+ {
+  "subId": "S419979476",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 14:15",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61961, -82.32725",
+  "lat": 29.6196,
+  "lng": -82.3273
+ },
+ {
+  "subId": "S419987847",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 14:55",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S419971013",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 15:51",
+  "count": 40,
+  "loc": "Depot Park",
+  "lat": 29.6426,
+  "lng": -82.3231
+ },
+ {
+  "subId": "S419980405",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 16:08",
+  "count": 2,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
  }
 ]
