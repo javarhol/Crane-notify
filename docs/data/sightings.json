@@ -1332,6 +1332,15 @@
   "lng": -82.503
  },
  {
+  "subId": "S420021805",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-06 08:36",
+  "count": 6,
+  "loc": "In front of the Visitor Center 700 Savannah Boulevard, Micanopy, Florida, US (29.547, -82.293)",
+  "lat": 29.5472,
+  "lng": -82.2926
+ },
+ {
   "subId": "S415502752",
   "zone": "Univ. of Florida",
   "date": "2026-12-06 08:46",
@@ -2716,6 +2725,15 @@
   "loc": "9263\u20139513 SW 250th St, Newberry US-FL 29.56618, -82.60621",
   "lat": 29.5662,
   "lng": -82.6062
+ },
+ {
+  "subId": "S420021248",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-12 14:28",
+  "count": 2,
+  "loc": "Santa Fe Springs CA",
+  "lat": 29.8166,
+  "lng": -82.5446
  },
  {
   "subId": "S416736897",
