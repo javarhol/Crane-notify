@@ -6048,6 +6048,15 @@
   "lng": -81.9619
  },
  {
+  "subId": "S420407088",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 06:53",
+  "count": 15,
+  "loc": "Prairie Creek Banding Station (UFBO) - Circuit Nets",
+  "lat": 29.588,
+  "lng": -82.241
+ },
+ {
   "subId": "S420179554",
   "zone": "Univ. of Florida",
   "date": "2026-12-27 06:57",
@@ -6145,6 +6154,15 @@
   "loc": "Amazon Retention Pond",
   "lat": 29.2283,
   "lng": -82.1803
+ },
+ {
+  "subId": "S420398071",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 16:04",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  },
  {
   "subId": "S420368336",
