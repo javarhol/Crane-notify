@@ -6172,5 +6172,104 @@
   "loc": "Hiwassee Wildlife Refuge",
   "lat": 35.4001,
   "lng": -84.9901
+ },
+ {
+  "subId": "S420590032",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 07:16",
+  "count": 2,
+  "loc": "San Felasco Hammock Preserve SP--Yellow Trail",
+  "lat": 29.7181,
+  "lng": -82.4636
+ },
+ {
+  "subId": "S420579306",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 08:31",
+  "count": 5,
+  "loc": "Lake alice conservation area",
+  "lat": 29.6201,
+  "lng": -82.328
+ },
+ {
+  "subId": "S420573249",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 08:43",
+  "count": 4,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S420545276",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 08:46",
+  "count": 8,
+  "loc": "World Equestrian Center, Ocala US-FL (29.2107,-82.2598)",
+  "lat": 29.2107,
+  "lng": -82.2598
+ },
+ {
+  "subId": "S420553739",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 09:14",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S420584052",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 09:15",
+  "count": 1,
+  "loc": "Barr Hammock Preserve--Levy Loop Trail",
+  "lat": 29.5166,
+  "lng": -82.3062
+ },
+ {
+  "subId": "S420539925",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 09:27",
+  "count": 20,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S420583621",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 09:52",
+  "count": 6,
+  "loc": "32667, Micanopy US-FL 29.51517, -82.31066",
+  "lat": 29.5152,
+  "lng": -82.3107
+ },
+ {
+  "subId": "S420568140",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 10:16",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S420574421",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 10:36",
+  "count": 18,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S420600500",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 12:06",
+  "count": 2,
+  "loc": "32667, Micanopy US-FL 29.51894, -82.32516",
+  "lat": 29.5189,
+  "lng": -82.3252
  }
 ]
