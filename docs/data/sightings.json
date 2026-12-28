@@ -5607,6 +5607,15 @@
   "lng": -82.3286
  },
  {
+  "subId": "S420269852",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-23 09:14",
+  "count": 4,
+  "loc": "Sweetwater Park",
+  "lat": 29.6506,
+  "lng": -82.3202
+ },
+ {
   "subId": "S419149018",
   "zone": "Univ. of Florida",
   "date": "2026-12-23 10:12",
@@ -6066,6 +6075,15 @@
   "lng": -82.3865
  },
  {
+  "subId": "S420339222",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 10:04",
+  "count": 27,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
   "subId": "S420232460",
   "zone": "Univ. of Florida",
   "date": "2026-12-27 10:07",
@@ -6084,6 +6102,24 @@
   "lng": -82.4163
  },
  {
+  "subId": "S420291526",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 11:35",
+  "count": 5,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S420281220",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 11:59",
+  "count": 14,
+  "loc": "325 Southwest Williston Road, Gainesville, Florida, US (29.619, -82.329)",
+  "lat": 29.6193,
+  "lng": -82.3294
+ },
+ {
   "subId": "S420255881",
   "zone": "Univ. of Florida",
   "date": "2026-12-27 12:07",
@@ -6091,5 +6127,32 @@
   "loc": "15762\u201316084 CR-225, Reddick US-FL 29.38155, -82.25157",
   "lat": 29.3815,
   "lng": -82.2516
+ },
+ {
+  "subId": "S420297401",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 14:16",
+  "count": 2,
+  "loc": "112 Half Moon Trail, Melrose US-FL 29.73729, -81.98980",
+  "lat": 29.7373,
+  "lng": -81.9898
+ },
+ {
+  "subId": "S420328284",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-27 15:28",
+  "count": 2,
+  "loc": "Amazon Retention Pond",
+  "lat": 29.2283,
+  "lng": -82.1803
+ },
+ {
+  "subId": "S420368336",
+  "zone": "Chattanooga",
+  "date": "2026-12-27 17:31",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
