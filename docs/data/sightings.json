@@ -6397,5 +6397,32 @@
   "loc": "Watermelon Pond--Metzger Tract (Restricted Access) (use when reporting Burrowing Owls)",
   "lat": 29.566,
   "lng": -82.606
+ },
+ {
+  "subId": "S420819833",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-29 07:32",
+  "count": 3,
+  "loc": "Little Lake Santa Fe Preserve",
+  "lat": 29.7761,
+  "lng": -82.1081
+ },
+ {
+  "subId": "S420880705",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-29 07:40",
+  "count": 4,
+  "loc": "Longleaf Flatwoods Reserve",
+  "lat": 29.5654,
+  "lng": -82.189
+ },
+ {
+  "subId": "S420916722",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-29 11:13",
+  "count": null,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
  }
 ]
