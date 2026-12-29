@@ -6264,6 +6264,15 @@
   "lng": -82.2924
  },
  {
+  "subId": "S420680192",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 11:40",
+  "count": 10,
+  "loc": "Gainesville-Hawthorne Trail--La Chua to Prairie Creek section",
+  "lat": 29.5961,
+  "lng": -82.2858
+ },
+ {
   "subId": "S420600500",
   "zone": "Univ. of Florida",
   "date": "2026-12-28 12:06",
@@ -6271,5 +6280,104 @@
   "loc": "32667, Micanopy US-FL 29.51894, -82.32516",
   "lat": 29.5189,
   "lng": -82.3252
+ },
+ {
+  "subId": "S420614164",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 12:49",
+  "count": 20,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S420625960",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 13:11",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S420679789",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 13:48",
+  "count": 3,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S420636556",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 13:57",
+  "count": 75,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S420644487",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 14:00",
+  "count": 13,
+  "loc": "Watermelon Pond WEA",
+  "lat": 29.5804,
+  "lng": -82.6071
+ },
+ {
+  "subId": "S420661615",
+  "zone": "Chattanooga",
+  "date": "2026-12-28 14:42",
+  "count": 3,
+  "loc": "TN--Cumberland Trail Rock Creek Section",
+  "lat": 35.4117,
+  "lng": -85.1767
+ },
+ {
+  "subId": "S420650757",
+  "zone": "Chattanooga",
+  "date": "2026-12-28 14:57",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S420658142",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 15:37",
+  "count": 3,
+  "loc": "8028\u20139256 SW 250th St, Newberry US-FL 29.57708, -82.60640",
+  "lat": 29.5771,
+  "lng": -82.6064
+ },
+ {
+  "subId": "S420650816",
+  "zone": "Chattanooga",
+  "date": "2026-12-28 15:52",
+  "count": 25,
+  "loc": "Stone Fort Climbing Area",
+  "lat": 35.2499,
+  "lng": -85.219
+ },
+ {
+  "subId": "S420652210",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 15:56",
+  "count": 2,
+  "loc": "19352\u201319356 US-301 S, Starke US-FL 29.99537, -82.09462",
+  "lat": 29.9954,
+  "lng": -82.0946
+ },
+ {
+  "subId": "S420666573",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 16:30",
+  "count": 2,
+  "loc": "Watermelon Pond--Metzger Tract (Restricted Access) (use when reporting Burrowing Owls)",
+  "lat": 29.566,
+  "lng": -82.606
  }
 ]
