@@ -6363,6 +6363,15 @@
   "lng": -82.3062
  },
  {
+  "subId": "S421020608",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-28 15:17",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6194,
+  "lng": -82.3278
+ },
+ {
   "subId": "S420658142",
   "zone": "Univ. of Florida",
   "date": "2026-12-28 15:37",
@@ -6451,6 +6460,15 @@
   "loc": "Chester Frost Park",
   "lat": 35.1797,
   "lng": -85.1565
+ },
+ {
+  "subId": "S421029795",
+  "zone": "Chattanooga",
+  "date": "2026-12-29 14:00",
+  "count": 30,
+  "loc": "Basham Birds",
+  "lat": 35.282,
+  "lng": -85.4628
  },
  {
   "subId": "S420975317",
