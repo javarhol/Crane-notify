@@ -6487,5 +6487,95 @@
   "loc": "Long Lake, Hawthorne US-FL 29.66881, -81.99549",
   "lat": 29.6688,
   "lng": -81.9955
+ },
+ {
+  "subId": "S421157793",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 06:57",
+  "count": null,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S421154619",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 07:29",
+  "count": 2,
+  "loc": "Oak Hammock at the University of Florida",
+  "lat": 29.6045,
+  "lng": -82.3609
+ },
+ {
+  "subId": "S421185785",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 08:18",
+  "count": 2,
+  "loc": "Butler Plaza Retention Ponds",
+  "lat": 29.6297,
+  "lng": -82.385
+ },
+ {
+  "subId": "S421207575",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 08:36",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6194,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S421165282",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 08:45",
+  "count": 11,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S421179289",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 09:10",
+  "count": 1,
+  "loc": "4900\u20134906 CR-214, Keystone Heights US-FL (29.8058,-81.9308)",
+  "lat": 29.8058,
+  "lng": -81.9308
+ },
+ {
+  "subId": "S421225366",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 11:10",
+  "count": 1,
+  "loc": "Huntington Neighborhood",
+  "lat": 29.6933,
+  "lng": -82.3983
+ },
+ {
+  "subId": "S421215834",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 11:30",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421231887",
+  "zone": "Chattanooga",
+  "date": "2026-12-30 11:58",
+  "count": 550,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S421222352",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 12:29",
+  "count": 43,
+  "loc": "Maison",
+  "lat": 33.9329,
+  "lng": -84.6184
  }
 ]
