@@ -6426,6 +6426,15 @@
   "lng": -82.189
  },
  {
+  "subId": "S421477683",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-29 07:40",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Preserve",
+  "lat": 29.6197,
+  "lng": -82.3297
+ },
+ {
   "subId": "S420927926",
   "zone": "Univ. of Florida",
   "date": "2026-12-29 09:06",
@@ -6838,5 +6847,131 @@
   "loc": "Meister House",
   "lat": 29.5535,
   "lng": -82.4119
+ },
+ {
+  "subId": "S421508793",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 07:49",
+  "count": 1,
+  "loc": "San Felasco Hammock Preserve SP--Blue Trail",
+  "lat": 29.718,
+  "lng": -82.4564
+ },
+ {
+  "subId": "S421503976",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 08:20",
+  "count": 3,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421513151",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 08:53",
+  "count": 17,
+  "loc": "San Felasco Hammock Preserve SP--US 441 trailhead",
+  "lat": 29.7717,
+  "lng": -82.4716
+ },
+ {
+  "subId": "S421464685",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 09:01",
+  "count": 8,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
+ },
+ {
+  "subId": "S421483737",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 09:35",
+  "count": 120,
+  "loc": "Paynes Prairie Preserve State Park",
+  "lat": 29.5822,
+  "lng": -82.3076
+ },
+ {
+  "subId": "S421465122",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 09:50",
+  "count": 103,
+  "loc": "Overlook Park",
+  "lat": 34.0599,
+  "lng": -84.6922
+ },
+ {
+  "subId": "S421485385",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 09:50",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
+  "subId": "S421499102",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 10:13",
+  "count": 18,
+  "loc": "Barr Hammock Preserve--Levy Loop Trail",
+  "lat": 29.5166,
+  "lng": -82.3062
+ },
+ {
+  "subId": "S421478025",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 10:48",
+  "count": 3,
+  "loc": "Southwest 45th Avenue, Gainesville",
+  "lat": 29.6134,
+  "lng": -82.4158
+ },
+ {
+  "subId": "S421487376",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 11:11",
+  "count": 12,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S421505894",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 11:12",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--Chacala Trail",
+  "lat": 29.5268,
+  "lng": -82.2873
+ },
+ {
+  "subId": "S421498684",
+  "zone": "Chattanooga",
+  "date": "2026-12-31 11:17",
+  "count": 400,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S421510788",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 11:47",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S421513673",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 12:03",
+  "count": 12,
+  "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
+  "lat": 29.3411,
+  "lng": -82.503
  }
 ]
