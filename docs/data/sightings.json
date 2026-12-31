@@ -6543,6 +6543,15 @@
   "lng": -81.9308
  },
  {
+  "subId": "S421362011",
+  "zone": "Atlanta",
+  "date": "2026-12-30 09:40",
+  "count": 90,
+  "loc": "Kiser - Schoel Dr.",
+  "lat": 33.8055,
+  "lng": -84.2868
+ },
+ {
   "subId": "S421328418",
   "zone": "Chattanooga",
   "date": "2026-12-30 11:00",
