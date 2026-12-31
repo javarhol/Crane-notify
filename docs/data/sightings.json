@@ -6552,6 +6552,15 @@
   "lng": -82.3983
  },
  {
+  "subId": "S421299104",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 11:17",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Lake Wauberg",
+  "lat": 29.5309,
+  "lng": -82.2982
+ },
+ {
   "subId": "S421215834",
   "zone": "Univ. of Florida",
   "date": "2026-12-30 11:30",
@@ -6577,5 +6586,221 @@
   "loc": "Maison",
   "lat": 33.9329,
   "lng": -84.6184
+ },
+ {
+  "subId": "S421244122",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 12:55",
+  "count": 50,
+  "loc": "Mike Roess Gold Head Branch SP",
+  "lat": 29.8475,
+  "lng": -81.9619
+ },
+ {
+  "subId": "S421257608",
+  "zone": "Chattanooga",
+  "date": "2026-12-30 12:59",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S421233052",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 13:01",
+  "count": 160,
+  "loc": "Shiloh Valley",
+  "lat": 34.0006,
+  "lng": -84.5664
+ },
+ {
+  "subId": "S421271177",
+  "zone": "Atlanta",
+  "date": "2026-12-30 13:14",
+  "count": null,
+  "loc": "Truscott Home - Private Property",
+  "lat": 33.4575,
+  "lng": -84.4943
+ },
+ {
+  "subId": "S421257775",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 13:16",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
+ },
+ {
+  "subId": "S421259281",
+  "zone": "Chattanooga",
+  "date": "2026-12-30 13:19",
+  "count": 10,
+  "loc": "Chickamauga Lake--Blythe Ferry Boat Ramp",
+  "lat": 35.4095,
+  "lng": -85.0088
+ },
+ {
+  "subId": "S421237043",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 13:20",
+  "count": 50,
+  "loc": "Purple Home",
+  "lat": 34.072,
+  "lng": -84.5314
+ },
+ {
+  "subId": "S421237479",
+  "zone": "Chattanooga",
+  "date": "2026-12-30 13:22",
+  "count": 25,
+  "loc": "Woodpecker Hill",
+  "lat": 35.0725,
+  "lng": -84.9751
+ },
+ {
+  "subId": "S421267175",
+  "zone": "Atlanta",
+  "date": "2026-12-30 13:49",
+  "count": 48,
+  "loc": "Constitution Lakes",
+  "lat": 33.6826,
+  "lng": -84.3445
+ },
+ {
+  "subId": "S421301615",
+  "zone": "Chattanooga",
+  "date": "2026-12-30 13:50",
+  "count": 80,
+  "loc": "Dalton Golf",
+  "lat": 34.8039,
+  "lng": -84.9494
+ },
+ {
+  "subId": "S421248474",
+  "zone": "Atlanta",
+  "date": "2026-12-30 13:59",
+  "count": 75,
+  "loc": "Stroud Dr SE, Mableton US-GA",
+  "lat": 33.7962,
+  "lng": -84.5513
+ },
+ {
+  "subId": "S421282046",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 13:59",
+  "count": 30,
+  "loc": "Lake Acworth--Cauble Park",
+  "lat": 34.0599,
+  "lng": -84.683
+ },
+ {
+  "subId": "S421249819",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 14:05",
+  "count": 25,
+  "loc": "Green Meadows Preserve",
+  "lat": 33.9514,
+  "lng": -84.6658
+ },
+ {
+  "subId": "S421263563",
+  "zone": "Atlanta",
+  "date": "2026-12-30 14:15",
+  "count": 50,
+  "loc": "Murphey Candler Park",
+  "lat": 33.9102,
+  "lng": -84.3223
+ },
+ {
+  "subId": "S421314549",
+  "zone": "Atlanta",
+  "date": "2026-12-30 14:16",
+  "count": 75,
+  "loc": "Sweetwater Creek SP--Hiking Trails",
+  "lat": 33.7517,
+  "lng": -84.6271
+ },
+ {
+  "subId": "S421255574",
+  "zone": "Atlanta",
+  "date": "2026-12-30 14:33",
+  "count": 40,
+  "loc": "Azalea Circle",
+  "lat": 33.8153,
+  "lng": -84.3015
+ },
+ {
+  "subId": "S421285453",
+  "zone": "Atlanta",
+  "date": "2026-12-30 14:47",
+  "count": 1,
+  "loc": "Constitution Lakes",
+  "lat": 33.6828,
+  "lng": -84.3375
+ },
+ {
+  "subId": "S421273100",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 14:48",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61901, -82.32654",
+  "lat": 29.619,
+  "lng": -82.3265
+ },
+ {
+  "subId": "S421264598",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 15:08",
+  "count": 42,
+  "loc": "Martin Ridge",
+  "lat": 33.9489,
+  "lng": -84.6147
+ },
+ {
+  "subId": "S421294075",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 15:18",
+  "count": 2,
+  "loc": "Lake Kanapaha, Gainesville US-FL (29.6188,-82.4039)",
+  "lat": 29.6188,
+  "lng": -82.4039
+ },
+ {
+  "subId": "S421304722",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 15:48",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421291881",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 16:25",
+  "count": 36,
+  "loc": "Hawthorn Prairie (roadside viewing), Citra FL",
+  "lat": 29.4127,
+  "lng": -82.1589
+ },
+ {
+  "subId": "S421301788",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 16:54",
+  "count": 33,
+  "loc": "Chapmans Pond and Nature Trails",
+  "lat": 29.6185,
+  "lng": -82.4188
+ },
+ {
+  "subId": "S421312410",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 17:29",
+  "count": 2,
+  "loc": "Meister House",
+  "lat": 29.5535,
+  "lng": -82.4119
  }
 ]
