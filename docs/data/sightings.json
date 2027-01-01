@@ -6057,6 +6057,15 @@
   "lng": -81.9619
  },
  {
+  "subId": "S421617288",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-26 16:29",
+  "count": 60,
+  "loc": "Mike Roess Gold Head Branch State Park, Keystone Heights US-FL (29.8226,-81.9442) big lake Johnson",
+  "lat": 29.8226,
+  "lng": -81.9442
+ },
+ {
   "subId": "S420407088",
   "zone": "Univ. of Florida",
   "date": "2026-12-27 06:53",
@@ -6624,6 +6633,15 @@
   "lng": -84.6184
  },
  {
+  "subId": "S421604861",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-30 12:30",
+  "count": 8,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6183,
+  "lng": -82.3264
+ },
+ {
   "subId": "S421244122",
   "zone": "Univ. of Florida",
   "date": "2026-12-30 12:55",
@@ -6813,6 +6831,15 @@
   "lng": -82.4039
  },
  {
+  "subId": "S421525212",
+  "zone": "Atlanta",
+  "date": "2026-12-30 15:40",
+  "count": 70,
+  "loc": "Sweetwater Creek SP--Hiking Trails",
+  "lat": 33.7517,
+  "lng": -84.6271
+ },
+ {
   "subId": "S421304722",
   "zone": "Univ. of Florida",
   "date": "2026-12-30 15:48",
@@ -6894,6 +6921,15 @@
   "lng": -82.3076
  },
  {
+  "subId": "S421558124",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 09:39",
+  "count": 6,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
   "subId": "S421465122",
   "zone": "Kennesaw State",
   "date": "2026-12-31 09:50",
@@ -6919,6 +6955,15 @@
   "loc": "Barr Hammock Preserve--Levy Loop Trail",
   "lat": 29.5166,
   "lng": -82.3062
+ },
+ {
+  "subId": "S421571271",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 10:20",
+  "count": 34,
+  "loc": "San Felasco Hammock Preserve SP",
+  "lat": 29.7392,
+  "lng": -82.4463
  },
  {
   "subId": "S421478025",
@@ -6966,6 +7011,15 @@
   "lng": -82.2924
  },
  {
+  "subId": "S421524683",
+  "zone": "Chattanooga",
+  "date": "2026-12-31 12:01",
+  "count": 3,
+  "loc": "Harrison Bay SP",
+  "lat": 35.1671,
+  "lng": -85.1263
+ },
+ {
   "subId": "S421513673",
   "zone": "Univ. of Florida",
   "date": "2026-12-31 12:03",
@@ -6973,5 +7027,194 @@
   "loc": "751 NE 160th Ave, Williston US-FL 29.34111, -82.50304",
   "lat": 29.3411,
   "lng": -82.503
+ },
+ {
+  "subId": "S421559659",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 12:59",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61882, -82.32832",
+  "lat": 29.6188,
+  "lng": -82.3283
+ },
+ {
+  "subId": "S421519833",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 13:11",
+  "count": 48,
+  "loc": "765 Blalock Road Southeast, Adairsville, Georgia, US (34.418, -84.853)",
+  "lat": 34.4177,
+  "lng": -84.8527
+ },
+ {
+  "subId": "S421583971",
+  "zone": "Atlanta",
+  "date": "2026-12-31 13:25",
+  "count": null,
+  "loc": "10979 Hutchesons Ferry Road, Palmetto, Georgia, US (33.532, -84.743)",
+  "lat": 33.5315,
+  "lng": -84.7426
+ },
+ {
+  "subId": "S421552214",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 13:31",
+  "count": 250,
+  "loc": "Lake Acworth--Cauble Park",
+  "lat": 34.0599,
+  "lng": -84.683
+ },
+ {
+  "subId": "S421526082",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 13:35",
+  "count": 45,
+  "loc": "Red Top Mountain SP",
+  "lat": 34.1499,
+  "lng": -84.7108
+ },
+ {
+  "subId": "S421557815",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 13:56",
+  "count": null,
+  "loc": "Etowah Indian Mounds Historic Site",
+  "lat": 34.1253,
+  "lng": -84.8053
+ },
+ {
+  "subId": "S421543318",
+  "zone": "Chattanooga",
+  "date": "2026-12-31 14:00",
+  "count": null,
+  "loc": "Harrison Bay SP--North Day Use Area",
+  "lat": 35.2028,
+  "lng": -85.0998
+ },
+ {
+  "subId": "S421555114",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 14:07",
+  "count": 6,
+  "loc": "Smith Lake, Keystone Heights US-FL 29.80458, -81.94459",
+  "lat": 29.8046,
+  "lng": -81.9446
+ },
+ {
+  "subId": "S421618055",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 14:43",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61814, -82.32737",
+  "lat": 29.6181,
+  "lng": -82.3274
+ },
+ {
+  "subId": "S421573372",
+  "zone": "Kennesaw State",
+  "date": "2026-12-31 15:30",
+  "count": 80,
+  "loc": "Eagle Watch",
+  "lat": 34.1357,
+  "lng": -84.564
+ },
+ {
+  "subId": "S421593612",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:06",
+  "count": 4,
+  "loc": "10014 NW 59th Terr, Gainesville US-FL 29.74621, -82.40682",
+  "lat": 29.7462,
+  "lng": -82.4068
+ },
+ {
+  "subId": "S421593241",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:08",
+  "count": 2,
+  "loc": "Sweetwater Wetland Park",
+  "lat": 29.6175,
+  "lng": -82.322
+ },
+ {
+  "subId": "S421583764",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:29",
+  "count": 82,
+  "loc": "Newberry Chickadee Conservation Area (private residence)",
+  "lat": 29.6443,
+  "lng": -82.6079
+ },
+ {
+  "subId": "S421582900",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:30",
+  "count": 3,
+  "loc": "Countryside At The University, Gainesville US-FL 29.61420, -82.35516",
+  "lat": 29.6142,
+  "lng": -82.3552
+ },
+ {
+  "subId": "S421587579",
+  "zone": "Atlanta",
+  "date": "2026-12-31 16:40",
+  "count": 5,
+  "loc": "Churchwell Home",
+  "lat": 33.8622,
+  "lng": -84.236
+ },
+ {
+  "subId": "S421599402",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:40",
+  "count": 6,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421591399",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 16:45",
+  "count": 2,
+  "loc": "Casa de las numerosas tortugas",
+  "lat": 29.6168,
+  "lng": -82.4491
+ },
+ {
+  "subId": "S421607700",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 17:09",
+  "count": 420,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S421600570",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 17:40",
+  "count": 2,
+  "loc": "21562\u201321692 Carretera 301 S, Hawthorne US-FL 29.45696, -82.10936",
+  "lat": 29.457,
+  "lng": -82.1094
+ },
+ {
+  "subId": "S421602676",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 17:40",
+  "count": 6,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20916, -82.25942",
+  "lat": 29.2092,
+  "lng": -82.2594
+ },
+ {
+  "subId": "S421601941",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 17:44",
+  "count": 3,
+  "loc": "Payne\u2019s Prairie 441 Causeway",
+  "lat": 29.5772,
+  "lng": -82.3349
  }
 ]
