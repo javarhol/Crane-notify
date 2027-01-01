@@ -6624,6 +6624,15 @@
   "lng": -84.9901
  },
  {
+  "subId": "S421655804",
+  "zone": "Kennesaw State",
+  "date": "2026-12-30 12:08",
+  "count": 60,
+  "loc": "zGA-COBB-20261230-01",
+  "lat": 34.0207,
+  "lng": -84.6403
+ },
+ {
   "subId": "S421222352",
   "zone": "Kennesaw State",
   "date": "2026-12-30 12:29",
@@ -7081,6 +7090,15 @@
   "loc": "Etowah Indian Mounds Historic Site",
   "lat": 34.1253,
   "lng": -84.8053
+ },
+ {
+  "subId": "S421626544",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 13:57",
+  "count": 43,
+  "loc": "Kenwood Neighborhood",
+  "lat": 29.6162,
+  "lng": -82.4266
  },
  {
   "subId": "S421543318",
