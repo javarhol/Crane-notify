@@ -7038,6 +7038,15 @@
   "lng": -82.503
  },
  {
+  "subId": "S421732623",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 12:39",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
   "subId": "S421559659",
   "zone": "Univ. of Florida",
   "date": "2026-12-31 12:59",
@@ -7234,5 +7243,266 @@
   "loc": "Payne\u2019s Prairie 441 Causeway",
   "lat": 29.5772,
   "lng": -82.3349
+ },
+ {
+  "subId": "S421778492",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 06:54",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.62079, -82.32780",
+  "lat": 29.6208,
+  "lng": -82.3278
+ },
+ {
+  "subId": "S421762737",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 07:05",
+  "count": 4,
+  "loc": "Sweetwater Wetlands Park, Gainesville US-FL 29.61973, -82.32821",
+  "lat": 29.6197,
+  "lng": -82.3282
+ },
+ {
+  "subId": "S421886001",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 07:08",
+  "count": 2,
+  "loc": "Sweetwater Wetlands",
+  "lat": 29.6185,
+  "lng": -82.3257
+ },
+ {
+  "subId": "S421779269",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 07:20",
+  "count": 3,
+  "loc": "Moccasin Pond (private)",
+  "lat": 29.6456,
+  "lng": -82.2495
+ },
+ {
+  "subId": "S421741453",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 07:34",
+  "count": 4,
+  "loc": "Marjorie A. Hoy Memorial Park at Orange Lake Overlook",
+  "lat": 29.4389,
+  "lng": -82.2181
+ },
+ {
+  "subId": "S421758089",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 08:16",
+  "count": 2,
+  "loc": "Heagy Burry Park",
+  "lat": 29.427,
+  "lng": -82.2082
+ },
+ {
+  "subId": "S421854932",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 08:19",
+  "count": 14,
+  "loc": "Mike Roess Gold Head Branch State Park, Keystone Heights US-FL 29.84712, -81.95737",
+  "lat": 29.8471,
+  "lng": -81.9574
+ },
+ {
+  "subId": "S421873299",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 09:16",
+  "count": 5,
+  "loc": "Newnans Lake SF--West Trail",
+  "lat": 29.6638,
+  "lng": -82.2523
+ },
+ {
+  "subId": "S421791133",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 09:46",
+  "count": 1,
+  "loc": "New Fort Micanopy",
+  "lat": 29.4997,
+  "lng": -82.2833
+ },
+ {
+  "subId": "S421874635",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 09:59",
+  "count": 27,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
+  "subId": "S421820564",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:20",
+  "count": 1,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20567, -82.25540",
+  "lat": 29.2057,
+  "lng": -82.2554
+ },
+ {
+  "subId": "S421874470",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:34",
+  "count": 2,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421815942",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:39",
+  "count": 3,
+  "loc": "1721 NE 75th St, Gainesville US-FL (29.6687,-82.2386)",
+  "lat": 29.6687,
+  "lng": -82.2386
+ },
+ {
+  "subId": "S421816955",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 10:43",
+  "count": 3,
+  "loc": "Swamp Area",
+  "lat": 35.1437,
+  "lng": -85.0566
+ },
+ {
+  "subId": "S421841087",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:44",
+  "count": 20,
+  "loc": "WEC Northwest Pond (Milo's)",
+  "lat": 29.2093,
+  "lng": -82.2667
+ },
+ {
+  "subId": "S421845585",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:47",
+  "count": 37,
+  "loc": "Kanapaha Prairie (restricted access)",
+  "lat": 29.5506,
+  "lng": -82.4293
+ },
+ {
+  "subId": "S421853064",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:47",
+  "count": 1,
+  "loc": "Turkey Creek Preserve",
+  "lat": 29.7395,
+  "lng": -82.4103
+ },
+ {
+  "subId": "S421829062",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 10:56",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
+ },
+ {
+  "subId": "S421877287",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:59",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve SP--Lake Trail",
+  "lat": 29.5376,
+  "lng": -82.2938
+ },
+ {
+  "subId": "S421852132",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:01",
+  "count": 18,
+  "loc": "Paynes Prairie Preserve SP--VC (Wacahoota Trail)",
+  "lat": 29.5491,
+  "lng": -82.2924
+ },
+ {
+  "subId": "S421865198",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:02",
+  "count": 2,
+  "loc": "Cellon Creek Blvd.",
+  "lat": 29.7744,
+  "lng": -82.4515
+ },
+ {
+  "subId": "S421877083",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:02",
+  "count": 1,
+  "loc": "Paynes Prairie Preserve State Park, Micanopy US-FL 29.54952, -82.29186",
+  "lat": 29.5495,
+  "lng": -82.2919
+ },
+ {
+  "subId": "S421835934",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:14",
+  "count": 3,
+  "loc": "Amazon Retention Pond",
+  "lat": 29.2283,
+  "lng": -82.1803
+ },
+ {
+  "subId": "S421887420",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 11:17",
+  "count": 398,
+  "loc": "Hiwassee Wildlife Refuge--Hiwassee Island",
+  "lat": 35.4149,
+  "lng": -85.0006
+ },
+ {
+  "subId": "S421860129",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:38",
+  "count": 15,
+  "loc": "World Equestrian Center, Ocala US-FL 29.20975, -82.26191",
+  "lat": 29.2098,
+  "lng": -82.2619
+ },
+ {
+  "subId": "S421851869",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 11:39",
+  "count": 40,
+  "loc": "Hiwassee Highway, Birchwood, Tennessee, US (35.412, -85.021)",
+  "lat": 35.4123,
+  "lng": -85.0207
+ },
+ {
+  "subId": "S421883202",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:58",
+  "count": 1,
+  "loc": "A.N.N.E. Park",
+  "lat": 29.7125,
+  "lng": -82.3655
+ },
+ {
+  "subId": "S421869305",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 12:12",
+  "count": 50,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S421872653",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 12:33",
+  "count": 35,
+  "loc": "Blythe Ferry Ln. Bridge",
+  "lat": 35.3439,
+  "lng": -84.9365
  }
 ]
