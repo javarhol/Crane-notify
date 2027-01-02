@@ -7074,6 +7074,15 @@
   "lng": -84.7426
  },
  {
+  "subId": "S421972459",
+  "zone": "Univ. of Florida",
+  "date": "2026-12-31 13:30",
+  "count": null,
+  "loc": "Sweetwater Wetlands",
+  "lat": 29.6197,
+  "lng": -82.3297
+ },
+ {
   "subId": "S421552214",
   "zone": "Kennesaw State",
   "date": "2026-12-31 13:31",
@@ -7117,6 +7126,15 @@
   "loc": "Harrison Bay SP--North Day Use Area",
   "lat": 35.2028,
   "lng": -85.0998
+ },
+ {
+  "subId": "S422021256",
+  "zone": "Chattanooga",
+  "date": "2026-12-31 14:00",
+  "count": 1,
+  "loc": "Standifer Gap Marsh",
+  "lat": 35.0645,
+  "lng": -85.1661
  },
  {
   "subId": "S421555114",
@@ -7245,6 +7263,15 @@
   "lng": -82.3349
  },
  {
+  "subId": "S422008428",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 06:45",
+  "count": 11,
+  "loc": "Paynes Prairie Preserve SP--Lake Wauberg",
+  "lat": 29.5309,
+  "lng": -82.2982
+ },
+ {
   "subId": "S421778492",
   "zone": "Univ. of Florida",
   "date": "2027-01-01 06:54",
@@ -7290,6 +7317,15 @@
   "lng": -82.2181
  },
  {
+  "subId": "S422005404",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 08:10",
+  "count": 89,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail",
+  "lat": 29.5653,
+  "lng": -82.2805
+ },
+ {
   "subId": "S421758089",
   "zone": "Univ. of Florida",
   "date": "2027-01-01 08:16",
@@ -7315,6 +7351,15 @@
   "loc": "Newnans Lake SF--West Trail",
   "lat": 29.6638,
   "lng": -82.2523
+ },
+ {
+  "subId": "S421890961",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 09:38",
+  "count": 9,
+  "loc": "San Felasco Hammock Preserve State Park, Gainesville US-FL 29.72846, -82.46238",
+  "lat": 29.7285,
+  "lng": -82.4624
  },
  {
   "subId": "S421791133",
@@ -7344,6 +7389,15 @@
   "lng": -82.2554
  },
  {
+  "subId": "S422017801",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:28",
+  "count": 2,
+  "loc": "8810 Southwest 115th Avenue, Gainesville, Florida, US (29.55, -82.437)",
+  "lat": 29.5496,
+  "lng": -82.4366
+ },
+ {
   "subId": "S421874470",
   "zone": "Univ. of Florida",
   "date": "2027-01-01 10:34",
@@ -7360,6 +7414,15 @@
   "loc": "1721 NE 75th St, Gainesville US-FL (29.6687,-82.2386)",
   "lat": 29.6687,
   "lng": -82.2386
+ },
+ {
+  "subId": "S421956547",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 10:42",
+  "count": 1,
+  "loc": "San Felasco Hammock Preserve SP",
+  "lat": 29.7392,
+  "lng": -82.4463
  },
  {
   "subId": "S421816955",
@@ -7461,6 +7524,15 @@
   "lng": -85.0006
  },
  {
+  "subId": "S421922623",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 11:24",
+  "count": 7,
+  "loc": "Paynes Prairie Preserve SP--La Chua Trail",
+  "lat": 29.6069,
+  "lng": -82.3031
+ },
+ {
   "subId": "S421860129",
   "zone": "Univ. of Florida",
   "date": "2027-01-01 11:38",
@@ -7504,5 +7576,158 @@
   "loc": "Blythe Ferry Ln. Bridge",
   "lat": 35.3439,
   "lng": -84.9365
+ },
+ {
+  "subId": "S421961831",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 12:47",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--Cones Dike Trail North Access",
+  "lat": 29.5784,
+  "lng": -82.2695
+ },
+ {
+  "subId": "S421929311",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 12:54",
+  "count": 1,
+  "loc": "San Felasco Hammock Preserve SP--US 441 trailhead",
+  "lat": 29.7717,
+  "lng": -82.4716
+ },
+ {
+  "subId": "S421919922",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 13:10",
+  "count": 4,
+  "loc": "Paynes Prairie Preserve SP--Bolen Bluff Trail",
+  "lat": 29.5588,
+  "lng": -82.3245
+ },
+ {
+  "subId": "S421913964",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 13:22",
+  "count": 2,
+  "loc": "Newnans Lake--Earl P. Powers Park",
+  "lat": 29.618,
+  "lng": -82.2512
+ },
+ {
+  "subId": "S421922141",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 13:38",
+  "count": null,
+  "loc": "3564 Standifer Gap Road, Chattanooga, Tennessee, US (35.058, -85.171) Bridge Powerline Rightaway",
+  "lat": 35.0579,
+  "lng": -85.1709
+ },
+ {
+  "subId": "S421908361",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 13:40",
+  "count": 2,
+  "loc": "Robinson/Vanderah Yard",
+  "lat": 29.4823,
+  "lng": -82.2639
+ },
+ {
+  "subId": "S421920746",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 14:10",
+  "count": 13,
+  "loc": "Chapmans Pond and Nature Trails",
+  "lat": 29.6185,
+  "lng": -82.4188
+ },
+ {
+  "subId": "S422019418",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 14:22",
+  "count": 50,
+  "loc": "Paynes Prairie Preserve State Park",
+  "lat": 29.5822,
+  "lng": -82.3076
+ },
+ {
+  "subId": "S421977259",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 14:40",
+  "count": 1,
+  "loc": "Sweetwater Wetlands Park",
+  "lat": 29.6193,
+  "lng": -82.3286
+ },
+ {
+  "subId": "S421969818",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 14:46",
+  "count": 1,
+  "loc": "San Felasco City Park",
+  "lat": 29.7157,
+  "lng": -82.3925
+ },
+ {
+  "subId": "S422034744",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 14:46",
+  "count": 10,
+  "loc": "Turkey Creek Preserve",
+  "lat": 29.7395,
+  "lng": -82.4103
+ },
+ {
+  "subId": "S421975235",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 15:12",
+  "count": 4,
+  "loc": "5628 NW 57th Way, Gainesville US-FL 29.70713, -82.40452",
+  "lat": 29.7071,
+  "lng": -82.4045
+ },
+ {
+  "subId": "S421980789",
+  "zone": "Kennesaw State",
+  "date": "2027-01-01 15:26",
+  "count": 29,
+  "loc": "Lake Allatoona--Dallas Landing Park",
+  "lat": 34.0681,
+  "lng": -84.7031
+ },
+ {
+  "subId": "S422032027",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 15:38",
+  "count": 4,
+  "loc": "Booker T. Washington SP--Boat Ramp and Gull Platform",
+  "lat": 35.1093,
+  "lng": -85.1823
+ },
+ {
+  "subId": "S421999549",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 16:21",
+  "count": 2,
+  "loc": "Paynes Prairie Preserve SP--US-441 observation deck",
+  "lat": 29.5741,
+  "lng": -82.335
+ },
+ {
+  "subId": "S422030385",
+  "zone": "Univ. of Florida",
+  "date": "2027-01-01 16:26",
+  "count": 3,
+  "loc": "Newnans Lake--Palm Point Park",
+  "lat": 29.6364,
+  "lng": -82.2382
+ },
+ {
+  "subId": "S422006055",
+  "zone": "Chattanooga",
+  "date": "2027-01-01 17:03",
+  "count": null,
+  "loc": "Hiwassee Wildlife Refuge",
+  "lat": 35.4001,
+  "lng": -84.9901
  }
 ]
